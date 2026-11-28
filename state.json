@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "history": [
   {
    "mode": "levels",
@@ -12,6 +12,14 @@
    "bghue": "0.434",
    "song": "elise",
    "time": "2026-11-28 10:20"
+  },
+  {
+   "mode": "escape",
+   "seed": 94,
+   "bghue": "0.547",
+   "balls": "4",
+   "rings": "3",
+   "time": "2026-11-28 16:09"
   }
  ]
 }
