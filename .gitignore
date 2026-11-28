@@ -1,0 +1,7 @@
+gen/out.mp4
+gen/caption.txt
+gen/*.wav
+gen/v*_video.mp4
+gen/*.part.mp4
+gen/prev_*.png
+__pycache__/

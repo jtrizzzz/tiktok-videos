@@ -1,0 +1,62 @@
+"""Render one unique physics video.
+
+Usage: python3 run.py
+Writes out.mp4 and caption.txt in this folder and updates ../state.json.
+Rotates through the four formats and randomizes everything else.
+"""
+import json, os, random, subprocess, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = os.path.join(HERE, "..", "state.json")
+
+MODES = ["levels", "notes", "escape", "multiply"]
+SONGS = ["mountain", "ode", "elise", "twinkle", "turca"]
+TAGS = {
+    "notes": "#fyp #satisfying #music #classical #oddlysatisfying",
+    "escape": "#fyp #satisfying #challenge #physics #oddlysatisfying",
+    "multiply": "#fyp #satisfying #oddlysatisfying #physics #asmr",
+    "levels": "#fyp #satisfying #oddlysatisfying #physics #asmr",
+}
+
+state = {"count": 0, "history": []}
+if os.path.exists(STATE):
+    state = json.load(open(STATE))
+
+mode = MODES[state["count"] % len(MODES)]
+seed = int(time.time()) % 100000
+rnd = random.Random(seed)
+env = dict(os.environ, SEED=str(seed), BGHUE=f"{rnd.random():.3f}", OUT="out.mp4")
+params = {"mode": mode, "seed": seed, "bghue": env["BGHUE"]}
+
+if mode == "notes":
+    used = [h.get("song") for h in state["history"] if h.get("mode") == "notes"]
+    choices = [s for s in SONGS if s not in used[-(len(SONGS) - 1):]] or SONGS
+    env["SONG"] = params["song"] = rnd.choice(choices)
+    cmd = ["python3", "v1_notes.py"]
+elif mode == "escape":
+    env["BALLS"] = params["balls"] = str(rnd.choice([4, 4, 5, 6]))
+    env["RINGS"] = params["rings"] = str(rnd.choice([3, 3, 4]))
+    env["SEED"] = str(seed % 97)
+    cmd = ["python3", "v2_escape.py", "auto"]
+elif mode == "multiply":
+    env["CAP"] = params["cap"] = str(rnd.choice([300, 500, 777, 1000]))
+    env["GRAV"] = params["grav"] = str(rnd.choice([700, 900, 1100]))
+    cmd = ["python3", "v3_multiply.py"]
+else:
+    cmd = ["python3", "v4_loops.py"]
+
+print("rendering", params, flush=True)
+for attempt in range(3):
+    r = subprocess.run(cmd, cwd=HERE, env=env)
+    if r.returncode == 0 and os.path.exists(os.path.join(HERE, "out.mp4")):
+        break
+    env["SEED"] = str(int(env["SEED"]) + 1)
+else:
+    sys.exit("render failed")
+
+open(os.path.join(HERE, "caption.txt"), "w").write(TAGS[mode])
+state["count"] += 1
+params["time"] = time.strftime("%Y-%m-%d %H:%M")
+state["history"] = (state["history"] + [params])[-40:]
+json.dump(state, open(STATE, "w"), indent=1)
+print("done", params)
