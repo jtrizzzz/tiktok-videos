@@ -1,1 +1,17 @@
-{"count": 1, "history": [{"mode": "levels", "seed": 11, "time": "2026-11-28 10:06"}]}
+{
+ "count": 2,
+ "history": [
+  {
+   "mode": "levels",
+   "seed": 11,
+   "time": "2026-11-28 10:06"
+  },
+  {
+   "mode": "notes",
+   "seed": 79187,
+   "bghue": "0.434",
+   "song": "elise",
+   "time": "2026-11-28 10:20"
+  }
+ ]
+}
