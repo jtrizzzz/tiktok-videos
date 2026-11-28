@@ -9,6 +9,7 @@ import json, os, random, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "..", "state.json")
 
+MIN_LEN = 60.0  # seconds, every video must be at least this long
 MODES = ["levels", "notes", "escape", "multiply"]
 SONGS = ["mountain", "ode", "elise", "twinkle", "turca"]
 TAGS = {
@@ -48,8 +49,13 @@ else:
 print("rendering", params, flush=True)
 for attempt in range(3):
     r = subprocess.run(cmd, cwd=HERE, env=env)
-    if r.returncode == 0 and os.path.exists(os.path.join(HERE, "out.mp4")):
-        break
+    out = os.path.join(HERE, "out.mp4")
+    if r.returncode == 0 and os.path.exists(out):
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                    "-of", "csv=p=0", out], capture_output=True, text=True).stdout or 0)
+        print("video length", round(dur, 1), flush=True)
+        if dur >= MIN_LEN or attempt == 2:
+            break
     env["SEED"] = str(int(env["SEED"]) + 1)
 else:
     sys.exit("render failed")

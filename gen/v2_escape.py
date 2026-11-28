@@ -16,7 +16,7 @@ BR = 28.0
 G = 700.0
 DT = 1 / (FPS * 8)
 
-def simulate(seed, max_t=55):
+def simulate(seed, max_t=85):
     rng = random.Random(seed)
     pos = [np.array([CX + math.cos(a) * 70, CY + math.sin(a) * 70]) for a in
            [k * 2 * math.pi / NB + 0.3 for k in range(NB)]]
@@ -91,11 +91,11 @@ if __name__ == "__main__":
         base = int(os.environ.get("SEED", "0")) * 1000
         best = None
         for seed in range(base, base + 300):
-            r = simulate(seed, max_t=48)
+            r = simulate(seed, max_t=80)
             if not r: continue
             st, ev, sh, wt = r
             gaps = [sh[0][0]] + [sh[k][0] - sh[k - 1][0] for k in range(1, len(sh))]
-            if 18 <= wt <= 45 and min(gaps) > 1.5:
+            if 58 <= wt <= 76 and min(gaps) > 4.0:
                 best = seed; break
         print("seed", best); sys.argv = [sys.argv[0], str(best)]
     if sys.argv[1] == "search":

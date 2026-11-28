@@ -5,7 +5,7 @@ from common import *
 prev = sys.argv[1:]
 rng = np.random.default_rng(int(os.environ.get("SEED", "5")))
 CAP = int(os.environ.get("CAP", "500"))
-R = 440.0; BR = 13.0 if CAP <= 500 else 11.0; G = float(os.environ.get("GRAV", "900")); K = 22.0 / math.log2(CAP)
+R = 440.0; BR = 13.0 if CAP <= 500 else 11.0; G = float(os.environ.get("GRAV", "900")); K = 62.0 / math.log2(CAP)
 SUB = 4; DT = 1 / (FPS * SUB)
 PENTA = [60, 62, 64, 67, 69, 72, 74, 76, 79, 81, 84, 86, 88]
 
@@ -96,7 +96,7 @@ while True:
         enc.write(surf)
     frame += 1
     if break_t is not None and ft > break_t + 2.8: break
-    if ft > 60: break
+    if ft > 90: break
 
 print("duration", frame / FPS, "break", break_t, "balls", len(P))
 if not prev:

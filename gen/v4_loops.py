@@ -10,9 +10,9 @@ PENTA = [60, 62, 64, 67, 69, 72, 74, 76, 79, 81, 84, 86, 88]
 C = np.array([CX, CY])
 
 LEVELS = [
-    dict(kind="bounce", cap=150, k=2.4, title="Every bounce = one more ball", goal="Wait for 150"),
-    dict(kind="escape", cap=300, maxt=27.0, gap=250.0, spin=1.3, start=6, spawn=3, title="Every escape = 3 more balls", goal="Ring breaks at 300"),
-    dict(kind="bounce", cap=1000, k=2.0, title="Every bounce = one more ball", goal="Now wait for 1000"),
+    dict(kind="bounce", cap=150, k=3.0, title="Every bounce = one more ball", goal="Wait for 150"),
+    dict(kind="escape", cap=300, maxt=26.0, gap=250.0, spin=1.3, start=6, spawn=3, title="Every escape = 3 more balls", goal="Ring breaks at 300"),
+    dict(kind="bounce", cap=1000, k=2.6, title="Every bounce = one more ball", goal="Now wait for 1000"),
 ]
 
 events = []
@@ -154,7 +154,7 @@ for li, L in enumerate(LEVELS):
             enc.write(surf)
         gframe += 1; lframe += 1
         if break_t is not None and ft > break_t + 2.4: break
-        if ft > 40: break
+        if ft > 45: break
     print("level", li + 1, "len", round(lframe / FPS, 1), "balls", len(P), "escaped", escaped)
     if prev and gframe / FPS > max(map(float, prev)): break
 

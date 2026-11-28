@@ -32,7 +32,7 @@ last_hit = -1
 dt = 1 / (FPS * 8)
 t = 0.0
 end_t = None
-MAX_T = 60
+MAX_T = 85
 
 frames = []
 frame = 0
@@ -96,7 +96,7 @@ while True:
                         hx, hy = CX + nrm[0] * (R + 8), CY + nrm[1] * (R + 8)
                         hits.append((t, hx, hy, note_i * 0.037))
                         note_i += 1
-                        r += 3.4
+                        r += float(os.environ.get("GROW", "2.2"))
                         if r >= R - 70:
                             r = R - 70; end_t = t
                             p = np.array([CX, CY]) + nrm * (R - r)
