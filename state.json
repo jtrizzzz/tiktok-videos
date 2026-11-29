@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 4,
  "history": [
   {
    "mode": "levels",
@@ -20,6 +20,14 @@
    "balls": "4",
    "rings": "3",
    "time": "2026-11-28 16:09"
+  },
+  {
+   "mode": "multiply",
+   "seed": 14517,
+   "bghue": "0.447",
+   "cap": "500",
+   "grav": "700",
+   "time": "2026-11-28 20:09"
   }
  ]
 }
