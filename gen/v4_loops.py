@@ -1,165 +1,93 @@
-import sys, math, os
-import numpy as np
+"""3 levels, each rule exactly as written on screen.
+L1: every escape = 2 more balls (goal 60)
+L2: every escape = 3 more balls (goal 300)
+L3: every bounce = 1 more ball, closed ring (goal 1000)
+"""
+import sys, os, math
 from common import *
+from sim import run_ring, find_run, const_gap
+from scene import RingScene, sound_events, bed_for, pad
 
 prev = sys.argv[1:]
-rng = np.random.default_rng(int(os.environ.get("SEED", "11")))
-R = 440.0; BR = 12.0; G = 900.0
-SUB = 4; DT = 1 / (FPS * SUB)
-PENTA = [60, 62, 64, 67, 69, 72, 74, 76, 79, 81, 84, 86, 88]
-C = np.array([CX, CY])
+SEED = int(os.environ.get("SEED", "11"))
+HUE0 = (SEED * 0.618) % 1
 
 LEVELS = [
-    dict(kind="bounce", cap=150, k=3.0, title="Every bounce = one more ball", goal="Wait for 150"),
-    dict(kind="escape", cap=300, maxt=26.0, gap=250.0, spin=1.3, start=6, spawn=3, title="Every escape = 3 more balls", goal="Ring breaks at 300"),
-    dict(kind="bounce", cap=1000, k=2.6, title="Every bounce = one more ball", goal="Now wait for 1000"),
+    dict(rule="escape", spawn=2, goal=60, lo=20, hi=26, gaps=[0.16, 0.19, 0.14, 0.22], start=1,
+         l1="Every escape =", l2="2 more balls"),
+    dict(rule="escape", spawn=3, goal=300, lo=25, hi=31, gaps=[0.08, 0.095, 0.07, 0.11], start=1,
+         l1="Every escape =", l2="3 more balls"),
+    dict(rule="bounce", spawn=1, goal=1000, lo=0, hi=99, gaps=[0.0], start=1,
+         l1="Every bounce =", l2="1 more ball"),
 ]
 
-events = []
+runs = []
+for li, L in enumerate(LEVELS):
+    hue = HUE0 + li * 0.33
+    spin = 1.0 + li * 0.25
+    gfs = [const_gap(g) for g in L["gaps"]]
+    if L["rule"] == "escape":
+        found = find_run("escape", L["goal"], L["lo"], L["hi"], gfs, SEED * 1000 + li * 300, tries=150,
+                         start_n=L["start"], spawn=L["spawn"], spin=spin, hue0=hue)
+        seed, gi, _ = found
+    else:
+        seed, gi = SEED * 1000 + 900, 0
+    res = run_ring(L["rule"], L["goal"], seed, gfs[gi], start_n=L["start"], spawn=L["spawn"], spin=spin,
+                   hue0=hue, maxt=60, tail=2.6)
+    print("level", li + 1, "seed", seed, "reach", round(res["reach"], 1), flush=True)
+    runs.append(res)
+
 surf, ctx = new_ctx()
 enc = None if prev else Encoder("v4_video.mp4")
-gframe = 0
-snd_t = -1.0
-
-def note_for(n):
-    a = (math.atan2(n[1], n[0]) + math.pi) / (2 * math.pi)
-    return PENTA[int(a * len(PENTA)) % len(PENTA)]
-
-def draw_ball_set(P, HUE, mask=None):
-    for i in range(len(P)):
-        x, y = P[i]
-        if -40 < y < H + 40 and -40 < x < W + 40:
-            col = hsv(HUE[i])
-            ctx.set_source_rgba(*col, 0.25); ctx.arc(x, y, BR * 1.8, 0, 2 * math.pi); ctx.fill()
-            ctx.set_source_rgb(*col); ctx.arc(x, y, BR, 0, 2 * math.pi); ctx.fill()
-
-HUE0 = rng.uniform(0, 1)
-for li, L in enumerate(LEVELS):
-    lt = 0.0; t0 = gframe / FPS
-    ns = L.get("start", 1)
-    P = np.array([[CX + rng.uniform(-80, 80), CY - 120.0 + rng.uniform(-60, 60)] for _ in range(ns)])
-    V = np.array([[rng.uniform(-400, 400), rng.uniform(-200, 0)] for _ in range(ns)]); HUE = li * 0.33 + HUE0 + np.arange(ns) * 0.13
-    OUT_P = np.zeros((0, 2)); OUT_V = np.zeros((0, 2)); OUT_H = np.zeros(0)
-    escaped = 0; rot = 0.0; break_t = None; flashes = []
-    lframe = 0
-    while True:
-        for _ in range(SUB):
-            lt += DT; at = t0 + lt
-            rot += L.get("spin", 0) * DT
-            V[:, 1] += G * DT; P += V * DT
-            OUT_V[:, 1] += G * DT; OUT_P += OUT_V * DT
-            if break_t is not None: continue
-            d = P - C; dist = np.linalg.norm(d, axis=1)
-            new_p, new_v, new_h = [], [], []
-            if L["kind"] == "escape":
-                half = (L["gap"] / R) / 2
-                gone = np.where(dist - BR > R + 6)[0]
-                if len(gone):
-                    OUT_P = np.vstack([OUT_P, P[gone]]); OUT_V = np.vstack([OUT_V, V[gone]])
-                    OUT_H = np.concatenate([OUT_H, HUE[gone]])
-                    keep = np.ones(len(P), bool); keep[gone] = False
-                    for gi in gone:
-                        escaped += 1
-                        for _k in range(L.get("spawn", 2)):
-                            a = rng.uniform(0, 2 * math.pi); sp = rng.uniform(300, 600)
-                            new_p.append(C + rng.uniform(-30, 30, 2)); new_v.append(np.array([math.cos(a), math.sin(a)]) * sp)
-                            new_h.append(HUE[gi] + 0.13)
-                        if at - snd_t > 0.04:
-                            snd_t = at; events.append((at, midi_hz(84 + (escaped % 5) * 2), "bell", 0.45))
-                    P, V, HUE = P[keep], V[keep], HUE[keep]
-                    d = P - C; dist = np.linalg.norm(d, axis=1)
-            hit = np.where((dist + BR > R) & (dist < R + 2))[0]
-            for i in hit:
-                n = d[i] / dist[i]
-                if L["kind"] == "escape":
-                    ang = math.atan2(n[1], n[0])
-                    diff = (ang - rot + math.pi) % (2 * math.pi) - math.pi
-                    if abs(diff) < half - BR / R: continue
-                P[i] = C + n * (R - BR)
-                vn = V[i] @ n
-                if vn <= 0: continue
-                V[i] -= 2 * vn * n
-                sp = min(max(np.linalg.norm(V[i]), 700.0), 1150.0)
-                a = math.atan2(V[i][1], V[i][0])
-                V[i] = np.array([math.cos(a), math.sin(a)]) * sp
-                if L["kind"] == "bounce" and len(P) + len(new_p) < min(L["cap"], int(2 ** (lt / L["k"]))):
-                    a2 = a + rng.uniform(-0.6, 0.6)
-                    new_p.append(P[i].copy()); new_v.append(np.array([math.cos(a2), math.sin(a2)]) * sp)
-                    new_h.append(HUE[i] + 0.11)
-                    if len(flashes) < 300: flashes.append((lt, P[i][0], P[i][1], HUE[i]))
-                if at - snd_t > 0.045:
-                    snd_t = at; events.append((at, midi_hz(note_for(n)), "pluck", 0.5))
-            if new_p:
-                P = np.vstack([P, new_p]); V = np.vstack([V, new_v]); HUE = np.concatenate([HUE, new_h])
-            if break_t is None and (len(P) >= L["cap"] or lt >= L.get("maxt", 1e9)):
-                break_t = lt
-                events.append((at, 0, "noise", 1.0))
-                base = [60, 64, 67, 72, 76, 79, 84] if li != 1 else [62, 65, 69, 74, 77, 81, 86]
-                for k, m in enumerate(base):
-                    events.append((at + 0.1 + k * 0.08, midi_hz(m), "bell", 0.9))
-        ft = lframe / FPS; n = len(P)
+gf = 0
+audio = []
+offsets = []
+stop = False
+for li, (L, res) in enumerate(zip(LEVELS, runs)):
+    sc = RingScene(ctx, res, L["rule"], L["goal"], seed=li + 1, ring_hue=HUE0 + li * 0.33)
+    t0 = gf / FPS; offsets.append(t0)
+    audio += sound_events(res["events"], t0, L["rule"], L["goal"])
+    for f in range(sc.nframes()):
+        gt = gf / FPS; lt = f / FPS
         clear(ctx)
-        hue = li * 0.33 + n / 400
-        if break_t is None:
-            if L["kind"] == "escape":
-                half = (L["gap"] / R) / 2
-                ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-                ctx.set_source_rgba(*hsv(hue, 0.6, 1), 0.22); ctx.set_line_width(36)
-                ctx.arc(CX, CY, R + 6, rot + half, rot - half + 2 * math.pi); ctx.stroke()
-                ctx.set_source_rgb(*hsv(hue, 0.55, 1)); ctx.set_line_width(10)
-                ctx.arc(CX, CY, R + 6, rot + half, rot - half + 2 * math.pi); ctx.stroke()
-            else:
-                ctx.set_source_rgba(*hsv(hue, 0.6, 1), 0.22); ctx.set_line_width(36)
-                ctx.arc(CX, CY, R + 6, 0, 2 * math.pi); ctx.stroke()
-                ctx.set_source_rgb(*hsv(hue, 0.55, 1)); ctx.set_line_width(10)
-                ctx.arc(CX, CY, R + 6, 0, 2 * math.pi); ctx.stroke()
-        else:
-            age = ft - break_t
-            for k in range(36):
-                a0 = k / 36 * 2 * math.pi
-                ctx.set_source_rgba(*hsv(k / 36, 0.6, 1), max(0, 1 - age / 1.2)); ctx.set_line_width(10)
-                ctx.arc(CX, CY + age * age * 400, R + 6 + age * 500, a0, a0 + 0.12); ctx.stroke()
-        flashes[:] = [f for f in flashes if ft - f[0] < 0.35]
-        for (ht, hx, hy, hh) in flashes:
-            a = 1 - (ft - ht) / 0.35
-            ctx.set_source_rgba(*hsv(hh), a * 0.6); ctx.set_line_width(3)
-            ctx.arc(hx, hy, 10 + (1 - a) * 50, 0, 2 * math.pi); ctx.stroke()
-        draw_ball_set(OUT_P, OUT_H); draw_ball_set(P, HUE)
-        text(ctx, f"LEVEL {li + 1} / 3", 150, 46, (0.8, 0.8, 1.0))
-        words = L["title"].split(" = ")
-        text(ctx, words[0] + " =", 245, 72)
-        text(ctx, words[1], 330, 72)
-        text(ctx, f"{n}", CY - R - 85, 115, hsv(hue, 0.45, 1))
-        if L["kind"] == "escape":
-            text(ctx, f"escaped: {escaped}", CY + R + 130, 46, (0.85, 0.85, 1), bold=False)
-        if break_t is None:
-            text(ctx, L["goal"], CY + R + 215, 54, (1, 1, 1), 0.85, bold=False)
-        else:
-            a = min(1, (ft - break_t) / 0.3)
-            msg = "IT BROKE!" if li < 2 else "1000! IT BROKE!"
-            text(ctx, msg, CY + R + 215, 86, (1, 0.9, 0.3), a)
-            if li < 2:
-                text(ctx, f"Level {li + 2} next...", CY + R + 300, 46, (1, 1, 1), a, bold=False)
-            else:
-                text(ctx, "Which level was best?", CY + R + 300, 50, (1, 1, 1), a, bold=False)
-        if lframe < 45:   # level intro banner
-            a = 1 if lframe < 30 else 1 - (lframe - 30) / 15
-            ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY - 110, W, 200); ctx.fill()
-            text(ctx, f"LEVEL {li + 1}", CY + 30, 120, (1, 1, 1), a)
-        gt = gframe / FPS
+        st = sc.draw(f, gt)
+        # level dots
+        for k in range(3):
+            x = CX + (k - 1) * 70
+            ctx.set_source_rgba(1, 1, 1, 0.95 if k <= li else 0.25)
+            ctx.new_path(); ctx.arc(x, 120, 14 if k == li else 10, 0, 2 * math.pi); ctx.fill()
+        text(ctx, L["l1"], 240, 76)
+        text(ctx, L["l2"], 332, 76, (1, 0.92, 0.45))
+        n = st["n_in"]
+        text(ctx, f"{n}", CY - 440 - 70, 118 * st["pop"], hsv(HUE0 + li * 0.33 + n / 900, 0.35, 1))
+        progress_bar(ctx, n / L["goal"], CY + 440 + 70, st["ring_rgb"], label=f"Goal {L['goal']}")
+        if st["reached"]:
+            a = min(1, st["since_goal"] / 0.25)
+            ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY + 440 + 140, W, 220); ctx.fill()
+            msg = f"{L['goal']}! IT BROKE!" if li < 2 else "1000! IT BROKE!"
+            text(ctx, msg, CY + 440 + 225, 88 * pop_scale(st["since_goal"], 0.3, 0.4), (1, 0.88, 0.3), a)
+            sub = f"Level {li + 2} is harder..." if li < 2 else "Which level was best?"
+            text(ctx, sub, CY + 440 + 310, 46, (1, 1, 1), a, bold=False)
+        if lt < 1.3:   # level banner
+            a = 1 if lt < 0.95 else 1 - (lt - 0.95) / 0.35
+            ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY - 120, W, 210); ctx.fill()
+            text(ctx, f"LEVEL {li + 1}" if li < 2 else "FINAL LEVEL", CY + 28, 112, (1, 1, 1), a)
         if prev:
             for s in prev:
-                if abs(float(s) - gt) < 0.5 / FPS: surf.write_to_png(f"prev_v4_{s}.png")
+                if abs(float(s) - gt) < 0.5 / FPS:
+                    surf.write_to_png(f"prev_v4_{s}.png")
+            if gt > max(map(float, prev)):
+                stop = True; break
         else:
             enc.write(surf)
-        gframe += 1; lframe += 1
-        if break_t is not None and ft > break_t + 2.4: break
-        if ft > 45: break
-    print("level", li + 1, "len", round(lframe / FPS, 1), "balls", len(P), "escaped", escaped)
-    if prev and gframe / FPS > max(map(float, prev)): break
+        gf += 1
+    if stop:
+        break
 
-print("duration", gframe / FPS)
+dur = gf / FPS
+print("duration", dur, "levels start", [round(o, 1) for o in offsets])
 if not prev:
     enc.close()
-    render_audio(events, gframe / FPS, "v4_audio.wav")
+    bed = pad(bed_for(dur, 2.2), dur, 0)
+    render_audio(audio, dur, "v4_audio.wav", bed=bed)
     mux("v4_video.mp4", "v4_audio.wav", os.environ.get("OUT", "out.mp4"))

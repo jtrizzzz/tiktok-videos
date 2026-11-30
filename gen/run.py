@@ -35,13 +35,13 @@ if mode == "notes":
     env["SONG"] = params["song"] = rnd.choice(choices)
     cmd = ["python3", "v1_notes.py"]
 elif mode == "escape":
-    env["BALLS"] = params["balls"] = str(rnd.choice([4, 4, 5, 6]))
-    env["RINGS"] = params["rings"] = str(rnd.choice([3, 3, 4]))
-    env["SEED"] = str(seed % 97)
+    env["BALLS"] = params["balls"] = str(rnd.choice([3, 4, 4, 5]))
+    env["RINGS"] = params["rings"] = str(rnd.choice([6, 7, 7, 8]))
+    env["GAPW"] = params["gapw"] = "80" if env["RINGS"] == "8" else "85"
+    env["SEED"] = str(seed % 997)
     cmd = ["python3", "v2_escape.py", "auto"]
 elif mode == "multiply":
-    env["CAP"] = params["cap"] = str(rnd.choice([300, 500, 777, 1000]))
-    env["GRAV"] = params["grav"] = str(rnd.choice([700, 900, 1100]))
+    env["CAP"] = params["cap"] = str(rnd.choice([500, 777, 1000, 1000]))
     cmd = ["python3", "v3_multiply.py"]
 else:
     cmd = ["python3", "v4_loops.py"]
