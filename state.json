@@ -1,5 +1,5 @@
 {
- "count": 10,
+ "count": 11,
  "history": [
   {
    "mode": "levels",
@@ -70,6 +70,14 @@
    "bghue": "0.764",
    "song": "turca",
    "time": "2026-11-29 22:11"
+  },
+  {
+   "mode": "escape",
+   "seed": 40604,
+   "bghue": "0.543",
+   "balls": "4",
+   "rings": "4",
+   "time": "2026-11-30 07:12"
   }
  ]
 }
