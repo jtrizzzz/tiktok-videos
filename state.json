@@ -1,5 +1,5 @@
 {
- "count": 14,
+ "count": 15,
  "history": [
   {
    "mode": "levels",
@@ -98,6 +98,15 @@
    "bghue": "0.595",
    "song": "twinkle",
    "time": "2026-11-30 23:10"
+  },
+  {
+   "mode": "escape",
+   "seed": 26997,
+   "bghue": "0.881",
+   "balls": "5",
+   "rings": "8",
+   "gapw": "80",
+   "time": "2026-12-01 07:12"
   }
  ]
 }
