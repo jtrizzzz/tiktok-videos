@@ -23,7 +23,12 @@ state = {"count": 0, "history": []}
 if os.path.exists(STATE):
     state = json.load(open(STATE))
 
-mode = MODES[state["count"] % len(MODES)]
+# Two posts a day. Stepping by 1 then 2 means back-to-back videos always differ,
+# and each daily slot (afternoon and evening) still cycles through all four ideas.
+n = state["count"]
+mode = MODES[(n + n // 2) % len(MODES)]
+if state["history"] and state["history"][-1].get("mode") == mode:
+    mode = MODES[(MODES.index(mode) + 1) % len(MODES)]
 seed = int(time.time()) % 100000
 rnd = random.Random(seed)
 env = dict(os.environ, SEED=str(seed), BGHUE=f"{rnd.random():.3f}", OUT="out.mp4")
