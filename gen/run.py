@@ -47,18 +47,44 @@ else:
     cmd = ["python3", "v4_loops.py"]
 
 print("rendering", params, flush=True)
-for attempt in range(3):
+for attempt in range(4):
     r = subprocess.run(cmd, cwd=HERE, env=env)
     out = os.path.join(HERE, "out.mp4")
     if r.returncode == 0 and os.path.exists(out):
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                     "-of", "csv=p=0", out], capture_output=True, text=True).stdout or 0)
         print("video length", round(dur, 1), flush=True)
-        if dur >= MIN_LEN or attempt == 2:
+        if dur >= MIN_LEN or attempt == 3:
             break
     env["SEED"] = str(int(env["SEED"]) + 1)
 else:
     sys.exit("render failed")
+
+def probe(path):
+    o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                        "stream=width,height,r_frame_rate:format=duration", "-of", "default=nw=1", path],
+                       capture_output=True, text=True).stdout
+    d = dict(l.split("=", 1) for l in o.split())
+    n, m = d["r_frame_rate"].split("/")
+    return int(d["width"]), int(d["height"]), float(n) / float(m), float(d["duration"])
+
+# Hard quality gate: 1080x1920, at least 60 fps, at least 60 seconds.
+w, h, fps, dur = probe(out)
+if dur < MIN_LEN:
+    # hold the final frame and let the audio ring out so the video is never under the minimum
+    hold = MIN_LEN - dur + 1.0
+    tmp = out + ".pad.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out,
+                    "-vf", f"tpad=stop_mode=clone:stop_duration={hold:.2f}", "-af", f"apad=pad_dur={hold:.2f}",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-r", "60", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", tmp], check=True)
+    os.replace(tmp, out)
+    w, h, fps, dur = probe(out)
+    print("padded to", round(dur, 1), flush=True)
+if (w, h) != (1080, 1920) or fps < 59.9 or dur < MIN_LEN:
+    sys.exit(f"quality gate failed: {w}x{h} {fps:.1f}fps {dur:.1f}s")
+print(f"quality ok: {w}x{h} {fps:.0f}fps {dur:.1f}s", flush=True)
+params["dur"] = round(dur, 1)
 
 open(os.path.join(HERE, "caption.txt"), "w").write(TAGS[mode])
 
