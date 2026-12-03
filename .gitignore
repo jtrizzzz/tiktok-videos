@@ -5,3 +5,5 @@ gen/v*_video.mp4
 gen/*.part.mp4
 gen/prev_*.png
 __pycache__/
+gen/title.txt
+gen/yt_caption.txt

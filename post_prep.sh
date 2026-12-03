@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Render one unique physics video and publish it to the media branch.
-# Prints VIDEO_URL=... and CAPTION=... at the end for the Buffer post.
+# Prints VIDEO_URL, CAPTION (TikTok), YT_TITLE and YT_CAPTION (YouTube Shorts) at the end.
 set -euo pipefail
 cd "$(dirname "$0")"
 REPO_URL="https://github.com/jtrizzzz/tiktok-videos"
@@ -33,3 +33,5 @@ for i in 1 2 3 4 5 6; do
 done
 echo "VIDEO_URL=$URL"
 echo "CAPTION=$(cat gen/caption.txt)"
+echo "YT_TITLE=$(cat gen/title.txt)"
+echo "YT_CAPTION=$(cat gen/yt_caption.txt)"

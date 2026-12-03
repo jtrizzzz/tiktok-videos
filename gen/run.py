@@ -61,6 +61,24 @@ else:
     sys.exit("render failed")
 
 open(os.path.join(HERE, "caption.txt"), "w").write(TAGS[mode])
+
+# YouTube Shorts title and description
+if mode == "notes":
+    title = rnd.choice(["Can You Guess the Song? \U0001F3B5", "Every Bounce Plays the Next Note \U0001F3B6",
+                        "Guess the Song From the Bounces \U0001F3B5"])
+elif mode == "escape":
+    b, r = params["balls"], params["rings"]
+    title = rnd.choice([f"Can {b} Balls Escape {r} Rings? \U0001F534", f"{b} Balls vs {r} Rings, Who Escapes First? \U0001F3C6",
+                        f"Which Ball Escapes {r} Rings First? \U0001F440"])
+elif mode == "multiply":
+    title = rnd.choice([f"Every Bounce Adds a Ball Until {params['cap']} \U0001F92F", f"1 Ball Becomes {params['cap']} \U0001F92F",
+                        "Every Bounce Makes More Balls \U0001F92F"])
+else:
+    title = rnd.choice(["3 Levels of Satisfying Loops \U0001F300", "Oddly Satisfying 3-Level Loop \U0001F300",
+                        "Watch Until the Last Level \U0001F300"])
+yt_tags = "#shorts " + " ".join(t for t in TAGS[mode].split() if t != "#fyp")
+open(os.path.join(HERE, "title.txt"), "w", encoding="utf-8").write(title)
+open(os.path.join(HERE, "yt_caption.txt"), "w").write(yt_tags)
 state["count"] += 1
 params["time"] = time.strftime("%Y-%m-%d %H:%M")
 state["history"] = (state["history"] + [params])[-40:]
