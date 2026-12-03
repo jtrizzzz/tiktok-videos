@@ -185,7 +185,8 @@ if __name__ == "__main__":
             text(ctx, f"{nm} WINS!", CY + 20, 130 * pop_scale(ft - win_t, 0.3, 0.3), col, a)
             text(ctx, "Did you pick right?", CY + 120, 52, (1, 1, 1), a)
         else:
-            text(ctx, "Comment your pick", CY + 700, 48, (1, 1, 1), 0.85, bold=False)
+            hk = "Final ring!" if left == 1 else ("Winner at the end" if 6 < ft % 12 < 12 else "Comment your pick")
+            text(ctx, hk, CY + 700, 48, (1, 1, 1), 0.85, bold=False)
         if ft < 1.5:
             a = 1 if ft < 1.1 else 1 - (ft - 1.1) / 0.4
             ctx.set_source_rgba(0.02, 0.02, 0.05, 0.55 * a); ctx.rectangle(0, CY - 110, W, 200); ctx.fill()
@@ -198,6 +199,7 @@ if __name__ == "__main__":
             enc.write(surf)
     dur = len(states) / FPS
     print("duration", dur, "win", win_t, "score", score)
+    write_climax(win_t, "WHO WINS?", "pick a color now", cover=(CY - 150, CY + 180, "???"))
     if not prev:
         enc.close()
         render_audio(events, dur, "v2_audio.wav")

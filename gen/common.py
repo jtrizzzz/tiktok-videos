@@ -338,3 +338,21 @@ def mux(video, audio, out):
 
 def pan_of(x):
     return max(-0.8, min(0.8, (x - CX) / (W / 2) * 0.8))
+
+
+# ---------- retention ----------
+def write_climax(t, label, sub="", cover=None):
+    """Tell run.py where the payoff is, so it can build the cold-open teaser.
+    cover: (y0, y1, text) hides a spoiler, such as the winner or the song name, in the teaser."""
+    import json
+    json.dump({"t": float(t), "label": label, "sub": sub, "cover": cover},
+              open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "climax.json"), "w"))
+
+
+def rehook(frac, lines):
+    """Pick the re-hook line for this point in the video. lines: [(from_frac, text)], ascending."""
+    out = None
+    for f0, s in lines:
+        if frac >= f0:
+            out = s
+    return out

@@ -68,6 +68,15 @@ for li, (L, res) in enumerate(zip(LEVELS, runs)):
             text(ctx, msg, CY + 440 + 225, 88 * pop_scale(st["since_goal"], 0.3, 0.4), (1, 0.88, 0.3), a)
             sub = f"Level {li + 2} is harder..." if li < 2 else "Which level was best?"
             text(ctx, sub, CY + 440 + 310, 46, (1, 1, 1), a, bold=False)
+        else:
+            fr = lt / res["reach"] if res["reach"] else n / L["goal"]
+            if li == 0:
+                hk = rehook(fr, [(0, "Wait for level 3..."), (0.6, "Level 3 gets crazy")])
+            elif li == 1:
+                hk = rehook(fr, [(0, "Harder than level 1"), (0.5, "Halfway there..."), (0.8, "Almost there...")])
+            else:
+                hk = rehook(fr, [(0, "Can it reach 1000?"), (0.5, "Keep watching..."), (0.85, "Almost there...")])
+            text(ctx, hk, CY + 440 + 215, 52, (1, 1, 1), 0.9)
         if lt < 1.3:   # level banner
             a = 1 if lt < 0.95 else 1 - (lt - 0.95) / 0.35
             ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY - 120, W, 210); ctx.fill()
@@ -86,6 +95,7 @@ for li, (L, res) in enumerate(zip(LEVELS, runs)):
 
 dur = gf / FPS
 print("duration", dur, "levels start", [round(o, 1) for o in offsets])
+write_climax(offsets[2] + runs[2]["reach"], "WAIT FOR LEVEL 3", "it gets crazy")
 if not prev:
     enc.close()
     bed = pad(bed_for(dur, 2.2), dur, 0)

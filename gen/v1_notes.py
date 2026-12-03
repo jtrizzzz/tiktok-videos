@@ -209,7 +209,9 @@ for f in range(frames):
     text(ctx, "the next note", 312, 80, (1, 0.92, 0.45))
     progress_bar(ctx, notes_done / N, CY + R + 70, hsv(hue, 0.5, 1), label=f"Note {notes_done} / {N}")
     if not ended:
-        text(ctx, "Can you guess the song?", CY + R + 215, 50, (1, 1, 1), 0.9)
+        hk = rehook(notes_done / N, [(0, "Can you guess the song?"), (0.45, "Answer at the end"),
+                                     (0.8, "Last chance to guess...")])
+        text(ctx, hk, CY + R + 215, 50, (1, 1, 1), 0.9)
     else:
         a = min(1, (t - END_T) / 0.3)
         ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY - 130, W, 250); ctx.fill()
@@ -225,6 +227,7 @@ for f in range(frames):
         enc.write(surf)
 
 print("duration", frames / FPS, "notes", N, "song", SONG, "bad flights", len(BAD))
+write_climax(END_T, "GUESS THE SONG", "answer at the end", cover=(CY - 130, CY + 120, "It was ???"))
 if not PREVIEW:
     enc.close()
     render_audio(events, frames / FPS, "v1_audio.wav")

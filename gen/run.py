@@ -29,6 +29,7 @@ n = state["count"]
 mode = MODES[(n + n // 2) % len(MODES)]
 if state["history"] and state["history"][-1].get("mode") == mode:
     mode = MODES[(MODES.index(mode) + 1) % len(MODES)]
+mode = os.environ.get("FORCE_MODE", mode)  # for testing only
 seed = int(time.time()) % 100000
 rnd = random.Random(seed)
 env = dict(os.environ, SEED=str(seed), BGHUE=f"{rnd.random():.3f}", OUT="out.mp4")
@@ -72,6 +73,42 @@ def probe(path):
     d = dict(l.split("=", 1) for l in o.split())
     n, m = d["r_frame_rate"].split("/")
     return int(d["width"]), int(d["height"]), float(n) / float(m), float(d["duration"])
+
+# Cold open: show the payoff for about a second first, with a "wait for it" line,
+# so viewers know what they are waiting for and stay to the end. Spoilers are covered.
+CLIMAX = os.path.join(HERE, "climax.json")
+if os.path.exists(CLIMAX):
+    cj = json.load(open(CLIMAX)); os.remove(CLIMAX)
+    full = probe(out)[3]
+    t0 = max(0.0, min(cj["t"] - 0.35, full - 1.3)); t1 = t0 + 1.25
+    font = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    esc = lambda x: x.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\u2019").replace("%", "\\%")
+    vf = []
+    if cj.get("cover"):
+        y0, y1, ct = cj["cover"]
+        vf.append(f"drawbox=x=0:y={int(y0)}:w=iw:h={int(y1 - y0)}:color=0x05050c@1.0:t=fill")
+        vf.append(f"drawtext=fontfile={font}:text='{esc(ct)}':fontsize=110:fontcolor=0xffe14d:borderw=8:bordercolor=black"
+                  f":x=(w-text_w)/2:y={int((y0 + y1) / 2)}-text_h/2")
+    vf.append("drawbox=x=0:y=120:w=iw:h=310:color=0x05050c@1.0:t=fill")
+    vf.append(f"drawtext=fontfile={font}:text='{esc(cj['label'])}':fontsize={min(104, int(1400 / len(cj['label'])))}:fontcolor=white:borderw=8:bordercolor=black"
+              f":x=(w-text_w)/2:y=170")
+    if cj.get("sub"):
+        vf.append(f"drawtext=fontfile={font}:text='{esc(cj['sub'])}':fontsize=54:fontcolor=0xffe14d:borderw=5:bordercolor=black"
+                  f":x=(w-text_w)/2:y=312")
+    # teaser is a separate seeked input, so ffmpeg never has to buffer the whole video in memory
+    fc = (f"[0:v]setpts=PTS-STARTPTS,{','.join(vf)},fade=t=out:st={t1 - t0 - 0.08:.3f}:d=0.08:color=white[tv];"
+          f"[0:a]asetpts=PTS-STARTPTS,afade=t=out:st={t1 - t0 - 0.1:.3f}:d=0.1[ta];"
+          f"[1:v]setpts=PTS-STARTPTS[mv];[1:a]asetpts=PTS-STARTPTS[ma];"
+          f"[tv][ta][mv][ma]concat=n=2:v=1:a=1[v][a]")
+    tmp = out + ".teaser.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{t1 - t0:.3f}", "-i", out,
+                    "-i", out, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-tune", "animation", "-r", "60",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart", tmp],
+                   check=True)
+    os.replace(tmp, out)
+    params["teaser"] = cj["label"]
+    print("cold open added:", cj["label"], f"from {t0:.1f}s", flush=True)
 
 # Hard quality gate: 1080x1920, at least 60 fps, at least 60 seconds.
 w, h, fps, dur = probe(out)

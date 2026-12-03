@@ -36,7 +36,9 @@ for f in range(N):
     progress_bar(ctx, n / CAP, CY + 440 + 70, st["ring_rgb"],
                  label=f"Escaped {st['escaped']}   Goal {CAP}")
     if not st["reached"]:
-        text(ctx, f"Will it reach {CAP}?", CY + 440 + 215, 54, (1, 1, 1), 0.9)
+        hk = rehook(t / res["reach"], [(0, f"Will it reach {CAP}?"), (0.5, "Halfway there..."), (0.8, "Almost there..."),
+                              (0.93, "Here it comes...")])
+        text(ctx, hk, CY + 440 + 215, 54, (1, 1, 1), 0.9)
     else:
         a = min(1, st["since_goal"] / 0.25)
         ctx.set_source_rgba(0.02, 0.02, 0.05, 0.6 * a); ctx.rectangle(0, CY + 440 + 140, W, 220); ctx.fill()
@@ -57,6 +59,7 @@ for f in range(N):
 
 dur = N / FPS
 print("duration", dur, "reach", res["reach"])
+write_climax(res["reach"], f"WAIT FOR {CAP}", "watch till the end")
 if not prev:
     enc.close()
     ev = sound_events(res["events"], 0.0, "escape", CAP)
