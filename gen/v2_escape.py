@@ -96,7 +96,7 @@ def pick_seed():
         if not r: continue
         st, ev, sh, wt = r
         gaps = [sh[0][0]] + [sh[k][0] - sh[k - 1][0] for k in range(1, len(sh))]
-        score = max(0, 60 - wt) * 3 + max(0, wt - 76) + max(0, 1.0 - min(gaps)) * 4 + max(0, max(gaps) - 16) * 2
+        score = max(0, 38 - wt) * 3 + max(0, wt - 50) + max(0, 1.0 - min(gaps)) * 4 + max(0, max(gaps) - 12) * 2
         if score == 0:
             return seed
         if best is None or score < best[0]:

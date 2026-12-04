@@ -9,7 +9,7 @@ import json, os, random, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "..", "state.json")
 
-MIN_LEN = 60.0  # seconds, every video must be at least this long
+MIN_LEN = 40.0  # seconds. YouTube Shorts keep viewers best when short, so most formats aim for 40 to 50
 MODES = ["levels", "notes", "escape", "multiply", "rings"]
 SONGS = ["mountain", "ode", "elise", "twinkle", "turca"]
 TAGS = {
@@ -50,7 +50,7 @@ if mode == "notes":
 elif mode == "escape":
     env["BALLS"] = params["balls"] = str(rnd.choice([3, 4, 4, 5]))
     env["RINGS"] = params["rings"] = str(rnd.choice([6, 7, 7, 8]))
-    env["GAPW"] = params["gapw"] = "80" if env["RINGS"] == "8" else "85"
+    env["GAPW"] = params["gapw"] = "95" if env["RINGS"] == "8" else "100"
     env["SEED"] = str(seed % 997)
     cmd = ["python3", "v2_escape.py", "auto"]
 elif mode == "multiply":
@@ -86,6 +86,20 @@ def probe(path):
 # Cold open: show the payoff for about a second first, with a "wait for it" line,
 # so viewers know what they are waiting for and stay to the end. Spoilers are covered.
 CLIMAX = os.path.join(HERE, "climax.json")
+if os.path.exists(CLIMAX) and mode != "notes":
+    # drums and bass that build up to the payoff, mixed under the physics sounds
+    from beat import make_beat
+    cj0 = json.load(open(CLIMAX))
+    full = probe(out)[3]
+    bw = os.path.join(HERE, "beat.wav")
+    make_beat(full, cj0["t"], bw)
+    tmp = out + ".beat.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", bw, "-filter_complex",
+                    "[0:a][1:a]amix=inputs=2:weights=1 0.75:normalize=0,alimiter=limit=0.9,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+                    "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out); os.remove(bw)
+    print("beat added, drop at", round(cj0["t"], 1), flush=True)
 if os.path.exists(CLIMAX):
     cj = json.load(open(CLIMAX)); os.remove(CLIMAX)
     full = probe(out)[3]

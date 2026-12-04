@@ -12,9 +12,9 @@ HUE0 = (SEED % 1000) / 1000
 SPIN = 0.9 + (SEED % 7) * 0.08
 
 # gap fraction tuned to the goal so the race lands between 60 and 74 seconds
-base = {300: 0.07, 500: 0.085, 777: 0.095, 1000: 0.105}.get(CAP, 0.11) * (2 / SPAWN) ** 0.5
+base = 1.3 * {300: 0.07, 500: 0.085, 777: 0.095, 1000: 0.105}.get(CAP, 0.11) * (2 / SPAWN) ** 0.5
 gaps = [const_gap(base), const_gap(base * 1.12), const_gap(base * 0.9), const_gap(base * 1.25)]
-found = find_run("escape", CAP, 60.0, 74.0, gaps, SEED * 100, tries=120, start_n=2, spawn=SPAWN, spin=SPIN, hue0=HUE0)
+found = find_run("escape", CAP, 40.0, 50.0, gaps, SEED * 100, tries=120, start_n=2, spawn=SPAWN, spin=SPIN, hue0=HUE0)
 if not found:
     sys.exit("no run found")
 seed, gi, r = found

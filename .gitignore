@@ -10,3 +10,4 @@ gen/yt_caption.txt
 gen/climax.json
 gen/v5_*.mp4
 gen/v5_*.wav
+gen/beat.wav

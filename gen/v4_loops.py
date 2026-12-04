@@ -13,9 +13,9 @@ SEED = int(os.environ.get("SEED", "11"))
 HUE0 = (SEED * 0.618) % 1
 
 LEVELS = [
-    dict(rule="escape", spawn=2, goal=60, lo=20, hi=26, gaps=[0.16, 0.19, 0.14, 0.22], start=1,
+    dict(rule="escape", spawn=2, goal=60, lo=12, hi=16, gaps=[0.2, 0.24, 0.18, 0.27], start=1,
          l1="Every escape =", l2="2 more balls"),
-    dict(rule="escape", spawn=3, goal=300, lo=25, hi=31, gaps=[0.08, 0.095, 0.07, 0.11], start=1,
+    dict(rule="escape", spawn=3, goal=300, lo=15, hi=21, gaps=[0.2, 0.23, 0.18, 0.26], start=1,
          l1="Every escape =", l2="3 more balls"),
     dict(rule="bounce", spawn=1, goal=1000, lo=0, hi=99, gaps=[0.0], start=1,
          l1="Every bounce =", l2="1 more ball"),

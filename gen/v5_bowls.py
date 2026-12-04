@@ -28,7 +28,7 @@ NB = len(RB)
 
 HUE0 = float(rng0.uniform(0, 1))
 MULTS = list(rng0.choice([[6, 5, 4, 3, 5], [4, 5, 3, 6, 4], [5, 4, 6, 3, 4], [3, 6, 5, 4, 5], [6, 4, 5, 3, 6]]))
-BASE_HP = [60, 330, 1300, 3400, 6400]
+BASE_HP = [40, 215, 845, 2210, 4160]
 ORB_TH = [float(rng0.uniform(0.45, 2.7)) for _ in range(NB)]
 ORB_AMP = [float(rng0.uniform(0.25, 0.55)) for _ in range(NB)]
 ORB_W = [float(rng0.uniform(0.35, 0.75)) * rng0.choice([-1, 1]) for _ in range(NB)]
@@ -164,24 +164,24 @@ def simulate(seed, hp_scale, record, maxt=80.0, finale_at=None):
                 all_broken=not any(alive))
 
 
-# tune hit counters so the last ring breaks between 42 and 54 seconds
+# tune hit counters so the last ring breaks between 28 and 36 seconds, a 40 to 45 second Short
 scale = 1.0
 seed = SEED
 for attempt in range(8):
-    r = simulate(seed, scale, False, maxt=66)
+    r = simulate(seed, scale, False, maxt=48)
     lb = r["last_break"] if r["all_broken"] else None
     print("try", attempt, "scale", round(scale, 2), "last break", lb and round(lb, 1), "balls", r["n"], r["breaks"], flush=True)
-    if lb is not None and 42 <= lb <= 54:
+    if lb is not None and 28 <= lb <= 36:
         break
     if lb is None:
         scale *= 0.62
-    elif lb < 42:
-        scale *= min(1.8, 48 / lb)
+    elif lb < 28:
+        scale *= min(1.8, 32 / lb)
     else:
-        scale *= 48 / lb
+        scale *= 32 / lb
 else:
     print("using closest run", flush=True)
-finale = max((r["last_break"] or 54) + 5.5, 56.5)
+finale = max((r["last_break"] or 36) + 4.5, 36.5)
 res = simulate(seed, scale, True, maxt=90, finale_at=finale)
 frames, events, hp0 = res["frames"], res["events"], res["hp0"]
 FINAL_N = len(frames[-1][0])
@@ -353,6 +353,9 @@ parts = Particles(SEED)
 vrng = np.random.default_rng(SEED + 1)
 ring_pulse = [0.0] * (NB + 1)
 orb_flash = [-9.0] * NB
+MS = [10, 50, 100, 250, 500, 1000, 1500, 2000]
+big = []
+punch_t = -9.0
 pops = []        # floating "+N" labels
 count_t = -9.0
 last_n = 1
@@ -371,13 +374,16 @@ for f in range(NF):
             parts.burst(ox, oy, hsv(arc_hue(k, 1.5) + 0.5, 0.4, 1), n=18, sp=(150, 520), t=gt, life=0.7, size=5)
             pops.append((gt, ox, oy - 40, f"x{e[4]}"))
         elif e[0] == "break":
-            break_ring(e[5], gt, vrng)
+            break_ring(e[5], gt, vrng); punch_t = gt
+            big.append((gt, f"RING {e[5] + 1} DOWN!", (1, 0.55, 0.75)))
             parts.burst(CX, CY + RB[e[5]], (1, 1, 1), n=40, sp=(200, 800), t=gt, life=0.9, size=5)
         elif e[0] == "finale":
             break_circle(gt, vrng); t_fin_v = gt
             parts.burst(CX, CY, (1, 0.9, 0.5), n=140, sp=(300, 1400), t=gt, life=1.5, size=7)
     ring_pulse = [p * 0.8 for p in ring_pulse]
     if n != last_n:
+        while MS and n >= MS[0] and t_fin_v is None:
+            big.append((gt, f"{fmt(MS[0])}!", (1, 0.9, 0.35))); punch_t = max(punch_t, gt - 0.1); MS.pop(0)
         count_t = gt; last_n = n
 
     clear(ctx)
@@ -385,6 +391,10 @@ for f in range(NF):
     if t_fin_v is not None and gt - t_fin_v < 0.6:
         shake = 22 * (1 - (gt - t_fin_v) / 0.6)
     ctx.save()
+    pa = gt - punch_t
+    if 0 <= pa < 0.3:
+        z = 1 + 0.045 * (1 - pa / 0.3) ** 2
+        ctx.translate(CX, CY); ctx.scale(z, z); ctx.translate(-CX, -CY)
     if shake:
         ctx.translate(math.sin(gt * 91) * shake, math.cos(gt * 73) * shake)
 
@@ -457,6 +467,15 @@ for f in range(NF):
     ctx.restore()
     if t_fin_v is not None and gt - t_fin_v < 0.25:
         flash(ctx, 0.5 * (1 - (gt - t_fin_v) / 0.25))
+    # big milestone and ring-down callouts in the empty top half of the circle
+    keepb = []
+    for (t0, lab, col) in big:
+        age = gt - t0
+        if age < 1.0:
+            keepb.append((t0, lab, col))
+            a = min(1.0, (1 - age) / 0.3)
+            ftext(ctx, lab, CY - 250 - 60 * age, 120 * pop_scale(age, 0.25, 0.5), col, a, maxw=820)
+    big = keepb[-2:]
 
     # text
     ftext(ctx, "Will The Ball", 215, 92)
@@ -468,8 +487,8 @@ for f in range(NF):
     if t_fin_v is None:
         if left:
             ftext(ctx, f"{left} RING" + ("" if left == 1 else "S") + " LEFT", CY + R0 + 115, 58)
-            hk = "Each bounce takes 1 hit" if gt < 12 else ("Touch an orb = more balls" if gt < 24 else
-                 ("How many at the end?" if left > 1 else "Last ring..."))
+            hk = "Guess the final number!" if gt < 7 else ("Each bounce = 1 hit" if gt < 14 else ("Orbs multiply the ball" if gt < 21 else
+                 ("How many at the end?" if left > 1 else "Last ring...")))
             ftext(ctx, hk, CY + R0 + 200, 46, (1, 1, 1), 0.85)
         else:
             ftext(ctx, "NO RINGS LEFT", CY + R0 + 115, 58, (1, 0.9, 0.35))
@@ -500,6 +519,7 @@ if not prev:
     PENTA = [60, 62, 64, 67, 69, 72, 74, 76, 79, 81, 84, 86, 88, 91, 93]
     au = []
     last_b = -1; last_o = -1; no = 0
+    MS2 = [10, 50, 100, 250, 500, 1000, 1500, 2000]
     for e in events:
         at = e[1]
         if e[0] == "bounce":
@@ -509,6 +529,10 @@ if not prev:
                 m = PENTA[(NB - k) * 2 % 10 + int((e[2] - CX + 500) / 250) % 3]
                 au.append((at, midi_hz(m), "pluck", 0.3, pan_of(e[2])))
         elif e[0] == "orb":
+            while MS2 and e[6] >= MS2[0]:
+                MS2.pop(0)
+                for j, mm in enumerate([79, 84, 88, 91]):
+                    au.append((at + j * 0.045, midi_hz(mm), "bell", 0.55, -0.3 + j * 0.2))
             no += 1
             if at - last_o >= 0.05:
                 last_o = at
