@@ -1,5 +1,5 @@
 {
- "count": 21,
+ "count": 22,
  "history": [
   {
    "mode": "levels",
@@ -154,6 +154,15 @@
    "teaser": "WHO WINS?",
    "dur": 73.4,
    "time": "2026-12-03 15:10"
+  },
+  {
+   "mode": "multiply",
+   "seed": 57294,
+   "bghue": "0.997",
+   "cap": "777",
+   "teaser": "WAIT FOR 777",
+   "dur": 76.4,
+   "time": "2026-12-03 23:11"
   }
  ]
 }
