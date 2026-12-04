@@ -7,22 +7,25 @@ REPO_URL="https://github.com/jtrizzzz/tiktok-videos"
 
 python3 -c "import cairo, numpy" 2>/dev/null || pip install --break-system-packages -q pycairo numpy
 
-python3 gen/run.py
-
 NAME="video_$(date -u +%Y%m%d_%H%M).mp4"
+VIDEO_NAME="$NAME" python3 gen/run.py
 
 # save rotation state on main
-git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Update state after $NAME" state.json
+git add state.json $(ls perf.json trends.json 2>/dev/null)
+git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Update state after $NAME"
 git -c push.negotiate=true push -q origin HEAD:main
 
-# media branch only ever holds the latest video, so the repo stays small
+# media branch holds only the last few videos as one squashed commit, so the repo stays small
+# but a post scheduled for later in the day can still download its file
 M=$(mktemp -d)
+if git clone -q --depth 1 -b media "$REPO_URL" "$M" 2>/dev/null; then :; else git init -q -b media "$M"; fi
 cp gen/out.mp4 "$M/$NAME"
 cd "$M"
-git init -q -b media
-git add "$NAME"
+ls video_*.mp4 2>/dev/null | sort | head -n -4 | xargs -r rm -f
+git checkout -q --orphan fresh
+git add -A
 git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Video $NAME"
-git push -q -f "$REPO_URL" media
+git push -q -f "$REPO_URL" HEAD:media
 cd - >/dev/null
 
 URL="https://raw.githubusercontent.com/jtrizzzz/tiktok-videos/media/$NAME"

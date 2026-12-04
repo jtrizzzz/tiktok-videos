@@ -29,16 +29,14 @@ if os.path.exists(STATE):
 # YouTube only now. Every other video is the new multiplier rings mode,
 # the ones between cycle through the four older ideas.
 n = state["count"]
-OLD = ["levels", "notes", "escape", "multiply"]
-last = state["history"][-1].get("mode") if state["history"] else None
-if last != "rings":
-    mode = "rings"
-else:
-    k = sum(1 for h in state["history"] if h.get("mode") in OLD)
-    mode = OLD[k % len(OLD)]
-mode = os.environ.get("FORCE_MODE", mode)  # for testing only
+# The video type is now learned from YouTube views (see learn.py): every type is tested
+# a few times, then the best performer is picked most often while others still get tries.
+sys.path.insert(0, HERE)
+from learn import pick_mode, pick_title
 seed = int(time.time()) % 100000
 rnd = random.Random(seed)
+mode = pick_mode(state, random.Random())
+mode = os.environ.get("FORCE_MODE", mode)  # for testing only
 env = dict(os.environ, SEED=str(seed), BGHUE=f"{rnd.random():.3f}", OUT="out.mp4")
 params = {"mode": mode, "seed": seed, "bghue": env["BGHUE"]}
 
@@ -155,26 +153,29 @@ open(os.path.join(HERE, "caption.txt"), "w").write(TAGS[mode])
 
 # YouTube Shorts title and description
 if mode == "notes":
-    title = rnd.choice(["Can You Guess the Song? \U0001F3B5", "Every Bounce Plays the Next Note \U0001F3B6",
-                        "Guess the Song From the Bounces \U0001F3B5"])
+    title = pick_title(mode, ["Can You Guess the Song? \U0001F3B5", "Every Bounce Plays the Next Note \U0001F3B6",
+                        "Guess the Song From the Bounces \U0001F3B5"], rnd)
 elif mode == "escape":
     b, r = params["balls"], params["rings"]
-    title = rnd.choice([f"Can {b} Balls Escape {r} Rings? \U0001F534", f"{b} Balls vs {r} Rings, Who Escapes First? \U0001F3C6",
-                        f"Which Ball Escapes {r} Rings First? \U0001F440"])
+    title = pick_title(mode, [f"Can {b} Balls Escape {r} Rings? \U0001F534", f"{b} Balls vs {r} Rings, Who Escapes First? \U0001F3C6",
+                        f"Which Ball Escapes {r} Rings First? \U0001F440"], rnd)
 elif mode == "multiply":
-    title = rnd.choice([f"Every Bounce Adds a Ball Until {params['cap']} \U0001F92F", f"1 Ball Becomes {params['cap']} \U0001F92F",
-                        "Every Bounce Makes More Balls \U0001F92F"])
+    title = pick_title(mode, [f"Every Bounce Adds a Ball Until {params['cap']} \U0001F92F", f"1 Ball Becomes {params['cap']} \U0001F92F",
+                        "Every Bounce Makes More Balls \U0001F92F"], rnd)
 elif mode == "rings":
-    title = rnd.choice(["Will The Ball Multiply? \U0001F92F", "1 Ball, 5 Rings, How Many at the End? \U0001F92F",
-                        "Guess How Many Balls at the End \U0001F440", "Every Orb Multiplies the Ball \U0001F92F"])
+    title = pick_title(mode, ["Will The Ball Multiply? \U0001F92F", "1 Ball, 5 Rings, How Many at the End? \U0001F92F",
+                        "Guess How Many Balls at the End \U0001F440", "Every Orb Multiplies the Ball \U0001F92F"], rnd)
 else:
-    title = rnd.choice(["3 Levels of Satisfying Loops \U0001F300", "Oddly Satisfying 3-Level Loop \U0001F300",
-                        "Watch Until the Last Level \U0001F300"])
+    title = pick_title(mode, ["3 Levels of Satisfying Loops \U0001F300", "Oddly Satisfying 3-Level Loop \U0001F300",
+                        "Watch Until the Last Level \U0001F300"], rnd)
 yt_tags = "#shorts " + " ".join(t for t in TAGS[mode].split() if t != "#fyp")
 open(os.path.join(HERE, "title.txt"), "w", encoding="utf-8").write(title)
 open(os.path.join(HERE, "yt_caption.txt"), "w").write(yt_tags)
 state["count"] += 1
 params["time"] = time.strftime("%Y-%m-%d %H:%M")
+params["title"] = title
+if os.environ.get("VIDEO_NAME"):
+    params["video"] = os.environ["VIDEO_NAME"]
 state["history"] = (state["history"] + [params])[-40:]
 json.dump(state, open(STATE, "w"), indent=1)
 print("done", params)
