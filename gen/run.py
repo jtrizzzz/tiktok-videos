@@ -10,13 +10,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "..", "state.json")
 
 MIN_LEN = 60.0  # seconds, every video must be at least this long
-MODES = ["levels", "notes", "escape", "multiply"]
+MODES = ["levels", "notes", "escape", "multiply", "rings"]
 SONGS = ["mountain", "ode", "elise", "twinkle", "turca"]
 TAGS = {
     "notes": "#fyp #satisfying #music #classical #oddlysatisfying",
     "escape": "#fyp #satisfying #challenge #physics #oddlysatisfying",
     "multiply": "#fyp #satisfying #oddlysatisfying #physics #asmr",
     "levels": "#fyp #satisfying #oddlysatisfying #physics #asmr",
+    "rings": "#fyp #satisfying #oddlysatisfying #physics #asmr",
 }
 
 state = {"count": 0, "history": []}
@@ -25,10 +26,16 @@ if os.path.exists(STATE):
 
 # Two posts a day. Stepping by 1 then 2 means back-to-back videos always differ,
 # and each daily slot (afternoon and evening) still cycles through all four ideas.
+# YouTube only now. Every other video is the new multiplier rings mode,
+# the ones between cycle through the four older ideas.
 n = state["count"]
-mode = MODES[(n + n // 2) % len(MODES)]
-if state["history"] and state["history"][-1].get("mode") == mode:
-    mode = MODES[(MODES.index(mode) + 1) % len(MODES)]
+OLD = ["levels", "notes", "escape", "multiply"]
+last = state["history"][-1].get("mode") if state["history"] else None
+if last != "rings":
+    mode = "rings"
+else:
+    k = sum(1 for h in state["history"] if h.get("mode") in OLD)
+    mode = OLD[k % len(OLD)]
 mode = os.environ.get("FORCE_MODE", mode)  # for testing only
 seed = int(time.time()) % 100000
 rnd = random.Random(seed)
@@ -49,6 +56,8 @@ elif mode == "escape":
 elif mode == "multiply":
     env["CAP"] = params["cap"] = str(rnd.choice([500, 777, 1000, 1000]))
     cmd = ["python3", "v3_multiply.py"]
+elif mode == "rings":
+    cmd = ["python3", "v5_bowls.py"]
 else:
     cmd = ["python3", "v4_loops.py"]
 
@@ -89,7 +98,7 @@ if os.path.exists(CLIMAX):
         vf.append(f"drawbox=x=0:y={int(y0)}:w=iw:h={int(y1 - y0)}:color=0x05050c@1.0:t=fill")
         vf.append(f"drawtext=fontfile={font}:text='{esc(ct)}':fontsize=110:fontcolor=0xffe14d:borderw=8:bordercolor=black"
                   f":x=(w-text_w)/2:y={int((y0 + y1) / 2)}-text_h/2")
-    vf.append("drawbox=x=0:y=120:w=iw:h=310:color=0x05050c@1.0:t=fill")
+    vf.append(f"drawbox=x=0:y=120:w=iw:h={int(cj.get('top_h', 310))}:color=0x05050c@1.0:t=fill")
     vf.append(f"drawtext=fontfile={font}:text='{esc(cj['label'])}':fontsize={min(104, int(1400 / len(cj['label'])))}:fontcolor=white:borderw=8:bordercolor=black"
               f":x=(w-text_w)/2:y=170")
     if cj.get("sub"):
@@ -141,6 +150,9 @@ elif mode == "escape":
 elif mode == "multiply":
     title = rnd.choice([f"Every Bounce Adds a Ball Until {params['cap']} \U0001F92F", f"1 Ball Becomes {params['cap']} \U0001F92F",
                         "Every Bounce Makes More Balls \U0001F92F"])
+elif mode == "rings":
+    title = rnd.choice(["Will The Ball Multiply? \U0001F92F", "1 Ball, 5 Rings, How Many at the End? \U0001F92F",
+                        "Guess How Many Balls at the End \U0001F440", "Every Orb Multiplies the Ball \U0001F92F"])
 else:
     title = rnd.choice(["3 Levels of Satisfying Loops \U0001F300", "Oddly Satisfying 3-Level Loop \U0001F300",
                         "Watch Until the Last Level \U0001F300"])

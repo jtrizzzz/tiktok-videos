@@ -24,7 +24,9 @@ def _make_bg():
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
     c = cairo.Context(s)
     c.set_source_rgb(0.015, 0.015, 0.03); c.paint()
-    top = hsv(BGHUE, 0.55, 0.30); bot = hsv(BGHUE + 0.12, 0.6, 0.12)
+    # deep night palette, navy to violet, so the neon rings pop like the top satisfying channels
+    hb = 0.6 + BGHUE * 0.22
+    top = hsv(hb, 0.8, 0.30); bot = hsv(hb + 0.05, 0.85, 0.13)
     lg = cairo.LinearGradient(0, 0, 0, H)
     lg.add_color_stop_rgb(0, *[x * 0.55 for x in top])
     lg.add_color_stop_rgb(0.5, *bot)
@@ -341,11 +343,11 @@ def pan_of(x):
 
 
 # ---------- retention ----------
-def write_climax(t, label, sub="", cover=None):
+def write_climax(t, label, sub="", cover=None, top_h=310):
     """Tell run.py where the payoff is, so it can build the cold-open teaser.
     cover: (y0, y1, text) hides a spoiler, such as the winner or the song name, in the teaser."""
     import json
-    json.dump({"t": float(t), "label": label, "sub": sub, "cover": cover},
+    json.dump({"t": float(t), "label": label, "sub": sub, "cover": cover, "top_h": top_h},
               open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "climax.json"), "w"))
 
 
