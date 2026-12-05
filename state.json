@@ -1,5 +1,5 @@
 {
- "count": 23,
+ "count": 24,
  "history": [
   {
    "mode": "levels",
@@ -171,6 +171,17 @@
    "teaser": "WILL IT MULTIPLY?",
    "dur": 43.4,
    "time": "2026-12-04 12:10"
+  },
+  {
+   "mode": "multiply",
+   "seed": 72475,
+   "bghue": "0.626",
+   "cap": "500",
+   "teaser": "WAIT FOR 500",
+   "dur": 44.9,
+   "time": "2026-12-05 07:09",
+   "title": "Every Bounce Adds a Ball Until 500 \ud83e\udd2f",
+   "video": "video_20261205_1207.mp4"
   }
  ]
 }
