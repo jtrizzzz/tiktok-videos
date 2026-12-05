@@ -11,7 +11,7 @@
    "views": 1078,
    "likes": 6,
    "comments": 0,
-   "metrics_at": "2026-12-05T12:07:49+00:00"
+   "metrics_at": "2026-12-05T20:07:40+00:00"
   },
   "6b11cce93ba3b8707e2d2f23": {
    "video": "video_20261203_2010.mp4",
@@ -23,7 +23,7 @@
    "views": 1124,
    "likes": 15,
    "comments": 1,
-   "metrics_at": "2026-12-05T12:07:49+00:00"
+   "metrics_at": "2026-12-05T20:07:40+00:00"
   },
   "6b10cd76f2ff418fa89e0775": {
    "video": "video_20261202_2009.mp4",
@@ -33,7 +33,20 @@
    "views": 532,
    "likes": 5,
    "comments": 0,
-   "metrics_at": "2026-12-05T12:07:49+00:00"
+   "metrics_at": "2026-12-05T20:07:40+00:00"
+  },
+  "6b13ff15f3705dcc30db3a7f": {
+   "video": "video_20261205_1207.mp4",
+   "due": "2026-12-05T15:30:00.000Z",
+   "slot": "10:30",
+   "mode": "multiply",
+   "title": "Every Bounce Adds a Ball Until 500 🤯",
+   "teaser": "WAIT FOR 500",
+   "dur": 44.9,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_at": "2026-12-05T20:07:40+00:00"
   }
  }
 }
