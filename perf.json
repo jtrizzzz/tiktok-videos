@@ -11,7 +11,7 @@
    "views": 1075,
    "likes": 8,
    "comments": 0,
-   "metrics_at": "2026-12-06T12:07:50+00:00"
+   "metrics_at": "2026-12-06T20:07:43+00:00"
   },
   "6b11cce93ba3b8707e2d2f23": {
    "video": "video_20261203_2010.mp4",
@@ -23,7 +23,7 @@
    "views": 1208,
    "likes": 16,
    "comments": 1,
-   "metrics_at": "2026-12-06T12:07:50+00:00"
+   "metrics_at": "2026-12-06T20:07:43+00:00"
   },
   "6b10cd76f2ff418fa89e0775": {
    "video": "video_20261202_2009.mp4",
@@ -33,7 +33,7 @@
    "views": 533,
    "likes": 6,
    "comments": 0,
-   "metrics_at": "2026-12-06T12:07:50+00:00"
+   "metrics_at": "2026-12-06T20:07:43+00:00"
   },
   "6b13ff15f3705dcc30db3a7f": {
    "video": "video_20261205_1207.mp4",
@@ -46,7 +46,7 @@
    "views": 1025,
    "likes": 7,
    "comments": 0,
-   "metrics_at": "2026-12-06T12:07:50+00:00"
+   "metrics_at": "2026-12-06T20:07:43+00:00"
   },
   "6b146ff68f3fff7d728523ec": {
    "video": "video_20261205_2007.mp4",
@@ -59,7 +59,20 @@
    "views": 1,
    "likes": 1,
    "comments": 0,
-   "metrics_at": "2026-12-06T12:07:50+00:00"
+   "metrics_at": "2026-12-06T20:07:43+00:00"
+  },
+  "6b1550a9917a597febbc26e3": {
+   "video": "video_20261206_1207.mp4",
+   "due": "2026-12-06T15:30:00.000Z",
+   "slot": "10:30",
+   "mode": "levels",
+   "title": "3 Levels of Satisfying Loops 🌀",
+   "teaser": "WAIT FOR LEVEL 3",
+   "dur": 50.7,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_at": "2026-12-06T20:07:43+00:00"
   }
  }
 }
