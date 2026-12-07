@@ -8,10 +8,10 @@
    "title": "1 Ball, 5 Rings, How Many at the End? 🤯",
    "teaser": "WILL IT MULTIPLY?",
    "dur": 43.4,
-   "views": 1075,
-   "likes": 8,
+   "views": 1202,
+   "likes": 9,
    "comments": 0,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   },
   "6b11cce93ba3b8707e2d2f23": {
    "video": "video_20261203_2010.mp4",
@@ -20,20 +20,20 @@
    "mode": "escape",
    "teaser": "WHO WINS?",
    "dur": 73.4,
-   "views": 1208,
+   "views": 1209,
    "likes": 16,
    "comments": 1,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   },
   "6b10cd76f2ff418fa89e0775": {
    "video": "video_20261202_2009.mp4",
    "due": "2026-12-03T02:01:26.748Z",
    "slot": "20:30",
    "mode": "escape",
-   "views": 533,
+   "views": 519,
    "likes": 6,
    "comments": 0,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   },
   "6b13ff15f3705dcc30db3a7f": {
    "video": "video_20261205_1207.mp4",
@@ -44,9 +44,9 @@
    "teaser": "WAIT FOR 500",
    "dur": 44.9,
    "views": 1025,
-   "likes": 7,
+   "likes": 9,
    "comments": 0,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   },
   "6b146ff68f3fff7d728523ec": {
    "video": "video_20261205_2007.mp4",
@@ -59,7 +59,7 @@
    "views": 1,
    "likes": 1,
    "comments": 0,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   },
   "6b1550a9917a597febbc26e3": {
    "video": "video_20261206_1207.mp4",
@@ -69,10 +69,23 @@
    "title": "3 Levels of Satisfying Loops 🌀",
    "teaser": "WAIT FOR LEVEL 3",
    "dur": 50.7,
-   "views": 0,
-   "likes": 0,
+   "views": 956,
+   "likes": 10,
    "comments": 0,
-   "metrics_at": "2026-12-06T20:07:43+00:00"
+   "metrics_at": "2026-12-07T12:08:21+00:00"
+  },
+  "6b15c129b623788d98d68dff": {
+   "video": "video_20261206_2008.mp4",
+   "due": "2026-12-07T03:30:00.000Z",
+   "slot": "22:30",
+   "mode": "multiply",
+   "title": "Pick a Color, Watch It Multiply 👀",
+   "teaser": "WAIT FOR 777",
+   "dur": 50.1,
+   "views": 354,
+   "likes": 4,
+   "comments": 0,
+   "metrics_at": "2026-12-07T12:08:21+00:00"
   }
  }
 }
