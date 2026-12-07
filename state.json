@@ -1,5 +1,5 @@
 {
- "count": 28,
+ "count": 29,
  "history": [
   {
    "mode": "levels",
@@ -224,6 +224,16 @@
    "time": "2026-12-07 07:10",
    "title": "Wait for the Final Ring \ud83d\udd34",
    "video": "video_20261207_1208.mp4"
+  },
+  {
+   "mode": "levels",
+   "seed": 74075,
+   "bghue": "0.773",
+   "teaser": "WAIT FOR LEVEL 3",
+   "dur": 49.1,
+   "time": "2026-12-07 15:09",
+   "title": "Which Level Is Most Satisfying? \ud83c\udf00",
+   "video": "video_20261207_2007.mp4"
   }
  ]
 }
