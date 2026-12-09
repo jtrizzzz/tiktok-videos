@@ -9,7 +9,14 @@ import json, os, random, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "..", "state.json")
 
-MIN_LEN = 40.0  # seconds. YouTube Shorts keep viewers best when short, so most formats aim for 40 to 50
+MIN_LEN = 40.0  # seconds of raw simulation each format renders before it is condensed
+# Final Short length. Views stalled near 1,200 on 43 to 76 second videos, so the slow middle is
+# now sped up and the video ends soon after the payoff, aiming for about 25 seconds.
+TARGET_LEN = 24.0   # main part, the 1.25 second cold open comes on top
+SLOW_LEAD = 5.0     # seconds before the payoff that stay at normal speed
+TAIL = 2.5          # seconds kept after the payoff
+MAX_SPEED = 3.0
+FINAL_MIN, FINAL_MAX = 15.0, 40.0
 MODES = ["levels", "notes", "escape", "multiply", "rings"]
 SONGS = ["mountain", "ode", "elise", "twinkle", "turca"]
 TAGS = {
@@ -73,6 +80,40 @@ for attempt in range(4):
 else:
     sys.exit("render failed")
 
+# Condense: speed up everything before the last few seconds of build-up, keep the payoff at
+# normal speed, and cut the video shortly after it so viewers reach the end and replay.
+CLIMAX0 = os.path.join(HERE, "climax.json")
+if os.path.exists(CLIMAX0):
+    cj = json.load(open(CLIMAX0))
+    full = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                 "-of", "csv=p=0", out], capture_output=True, text=True).stdout)
+    c = min(cj["t"], full)
+    end = min(full, c + TAIL)
+    s0 = max(0.0, c - SLOW_LEAD)
+    slow = end - s0
+    f = 1.0
+    if end > TARGET_LEN and s0 > 0.5:
+        f = min(MAX_SPEED, max(1.0, s0 / max(1.0, TARGET_LEN - slow)))
+    a = f ** 0.5
+    fc = (f"[0:v]trim=0:{s0:.3f},setpts=(PTS-STARTPTS)/{f:.4f}[v1];"
+          f"[0:a]atrim=0:{s0:.3f},asetpts=PTS-STARTPTS,atempo={a:.4f},atempo={a:.4f}[a1];"
+          f"[0:v]trim={s0:.3f}:{end:.3f},setpts=PTS-STARTPTS[v2];"
+          f"[0:a]atrim={s0:.3f}:{end:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={max(0, slow - 0.6):.3f}:d=0.6[a2];"
+          f"[v1][a1][v2][a2]concat=n=2:v=1:a=1[vc][ac];[vc]fps=60[v]")
+    if s0 <= 0.5:
+        fc = (f"[0:v]trim=0:{end:.3f},setpts=PTS-STARTPTS,fps=60[v];"
+              f"[0:a]atrim=0:{end:.3f},asetpts=PTS-STARTPTS[ac]")
+    tmp = out + ".cond.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-filter_complex", fc,
+                    "-map", "[v]", "-map", "[ac]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
+                    "-tune", "animation", "-r", "60", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                    "-ar", "44100", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out)
+    cj["t"] = (s0 / f + (c - s0)) if s0 > 0.5 else c
+    json.dump(cj, open(CLIMAX0, "w"))
+    params["speed"] = round(f, 2)
+    print(f"condensed {full:.1f}s to {cj['t'] + TAIL:.1f}s, intro sped up {f:.2f}x", flush=True)
+
 def probe(path):
     o = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                         "stream=width,height,r_frame_rate:format=duration", "-of", "default=nw=1", path],
@@ -131,11 +172,11 @@ if os.path.exists(CLIMAX):
     params["teaser"] = cj["label"]
     print("cold open added:", cj["label"], f"from {t0:.1f}s", flush=True)
 
-# Hard quality gate: 1080x1920, at least 60 fps, at least 60 seconds.
+# Hard quality gate: 1080x1920, at least 60 fps, between FINAL_MIN and FINAL_MAX seconds.
 w, h, fps, dur = probe(out)
-if dur < MIN_LEN:
+if dur < FINAL_MIN:
     # hold the final frame and let the audio ring out so the video is never under the minimum
-    hold = MIN_LEN - dur + 1.0
+    hold = FINAL_MIN - dur + 1.0
     tmp = out + ".pad.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out,
                     "-vf", f"tpad=stop_mode=clone:stop_duration={hold:.2f}", "-af", f"apad=pad_dur={hold:.2f}",
@@ -144,7 +185,7 @@ if dur < MIN_LEN:
     os.replace(tmp, out)
     w, h, fps, dur = probe(out)
     print("padded to", round(dur, 1), flush=True)
-if (w, h) != (1080, 1920) or fps < 59.9 or dur < MIN_LEN:
+if (w, h) != (1080, 1920) or fps < 59.9 or not FINAL_MIN <= dur <= FINAL_MAX:
     sys.exit(f"quality gate failed: {w}x{h} {fps:.1f}fps {dur:.1f}s")
 print(f"quality ok: {w}x{h} {fps:.0f}fps {dur:.1f}s", flush=True)
 params["dur"] = round(dur, 1)

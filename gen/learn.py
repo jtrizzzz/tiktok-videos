@@ -21,13 +21,17 @@ PERF = os.path.join(ROOT, "perf.json")
 TRENDS = os.path.join(ROOT, "trends.json")
 ET = ZoneInfo("America/New_York")
 
-MODES = ["levels", "notes", "escape", "multiply", "rings"]
+# "notes" was dropped: its only post got 4 views, likely a music match on the classical tune.
+MODES = ["levels", "escape", "multiply", "rings"]
+ALL_MODES = MODES + ["notes"]  # still listed in reports for old posts
 NAMES = {"levels": "3-level loop", "notes": "bouncing ball notes", "escape": "escape the circle",
          "multiply": "every bounce more balls", "rings": "will the ball multiply rings"}
 # Posting slots in New York time. The morning run picks from the first group,
 # the afternoon run from the second, so there are always two posts a day.
-SLOTS = {"am": ["08:00", "10:30", "12:30", "14:30"], "pm": ["16:30", "18:30", "20:30", "22:30"]}
-ALL_SLOTS = SLOTS["am"] + SLOTS["pm"]
+# Evening slots after 6pm got 4 to 519 views against about 1,200 for daytime, so the
+# afternoon run now posts in the early evening only. Old slots stay known for matching past posts.
+SLOTS = {"am": ["08:00", "10:30", "12:30", "14:30"], "pm": ["16:30", "17:30"]}
+ALL_SLOTS = SLOTS["am"] + SLOTS["pm"] + ["18:30", "20:30", "22:30"]
 EXPLORE = 0.3       # share of picks that try something other than the current best
 MIN_SAMPLES = 3     # each option is tried this many times before the data decides
 MATURE_H = 24       # views are only compared once a post is at least a day old
@@ -198,7 +202,7 @@ def report():
                 rows.append((sum(p["views"] for p in ps) / len(ps), o, len(ps)))
         rows.sort(reverse=True)
         return ", ".join(f"{NAMES.get(o, o)} {avg:.0f} avg over {n}" for avg, o, n in rows)
-    print("Types: " + rank("mode", MODES))
+    print("Types: " + rank("mode", ALL_MODES))
     print("Times: " + rank("slot", ALL_SLOTS))
 
 
