@@ -8,10 +8,10 @@
    "title": "1 Ball, 5 Rings, How Many at the End? 🤯",
    "teaser": "WILL IT MULTIPLY?",
    "dur": 43.4,
-   "views": 1204,
+   "views": 1207,
    "likes": 9,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b11cce93ba3b8707e2d2f23": {
    "video": "video_20261203_2010.mp4",
@@ -23,7 +23,7 @@
    "views": 1211,
    "likes": 16,
    "comments": 1,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b10cd76f2ff418fa89e0775": {
    "video": "video_20261202_2009.mp4",
@@ -33,7 +33,7 @@
    "views": 519,
    "likes": 6,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b13ff15f3705dcc30db3a7f": {
    "video": "video_20261205_1207.mp4",
@@ -43,10 +43,10 @@
    "title": "Every Bounce Adds a Ball Until 500 🤯",
    "teaser": "WAIT FOR 500",
    "dur": 44.9,
-   "views": 1219,
+   "views": 1222,
    "likes": 10,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b146ff68f3fff7d728523ec": {
    "video": "video_20261205_2007.mp4",
@@ -56,10 +56,10 @@
    "title": "Can You Guess the Song? 🎵",
    "teaser": "GUESS THE SONG",
    "dur": 76.4,
-   "views": 4,
+   "views": 6,
    "likes": 1,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b1550a9917a597febbc26e3": {
    "video": "video_20261206_1207.mp4",
@@ -69,10 +69,10 @@
    "title": "3 Levels of Satisfying Loops 🌀",
    "teaser": "WAIT FOR LEVEL 3",
    "dur": 50.7,
-   "views": 1164,
+   "views": 1217,
    "likes": 13,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b15c129b623788d98d68dff": {
    "video": "video_20261206_2008.mp4",
@@ -82,10 +82,10 @@
    "title": "Pick a Color, Watch It Multiply 👀",
    "teaser": "WAIT FOR 777",
    "dur": 50.1,
-   "views": 487,
-   "likes": 5,
+   "views": 519,
+   "likes": 7,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b16a2654d9e3a0d2186758c": {
    "video": "video_20261207_1208.mp4",
@@ -95,10 +95,10 @@
    "title": "Wait for the Final Ring 🔴",
    "teaser": "WILL IT MULTIPLY?",
    "dur": 43.4,
-   "views": 1121,
-   "likes": 14,
+   "views": 1314,
+   "likes": 15,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b1712b0bd1ba5eea6f46166": {
    "video": "video_20261207_2007.mp4",
@@ -108,10 +108,10 @@
    "title": "Which Level Is Most Satisfying? 🌀",
    "teaser": "WAIT FOR LEVEL 3",
    "dur": 49.1,
-   "views": 998,
+   "views": 1259,
    "likes": 14,
    "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   },
   "6b17f3c29aa0706b3695b3d6": {
    "video": "video_20261208_1207.mp4",
@@ -121,10 +121,23 @@
    "title": "Guess the Song From the Bounces 🎵",
    "teaser": "GUESS THE SONG",
    "dur": 69.5,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "metrics_at": "2026-12-08T20:07:59+00:00"
+   "views": 1339,
+   "likes": 18,
+   "comments": 7,
+   "metrics_at": "2026-12-09T12:07:49+00:00"
+  },
+  "6b18642bc731c7cb6cd7f617": {
+   "video": "video_20261208_2008.mp4",
+   "due": "2026-12-08T21:30:00.000Z",
+   "slot": "16:30",
+   "mode": "escape",
+   "title": "Which Ball Escapes 6 Rings First? 👀",
+   "teaser": "WHO WINS?",
+   "dur": 46.2,
+   "views": 1061,
+   "likes": 8,
+   "comments": 1,
+   "metrics_at": "2026-12-09T12:07:49+00:00"
   }
  }
 }
