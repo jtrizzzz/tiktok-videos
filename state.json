@@ -1,5 +1,5 @@
 {
- "count": 35,
+ "count": 36,
  "history": [
   {
    "mode": "levels",
@@ -303,6 +303,17 @@
    "time": "2026-12-10 15:12",
    "title": "Pure Satisfying Physics, 3 Levels \ud83c\udf00",
    "video": "video_20261210_2011.mp4"
+  },
+  {
+   "mode": "rings",
+   "seed": 91071,
+   "bghue": "0.205",
+   "speed": 1.91,
+   "teaser": "WILL IT MULTIPLY?",
+   "dur": 25.4,
+   "time": "2026-12-11 07:13",
+   "title": "Guess How Many Balls at the End \ud83d\udc40",
+   "video": "video_20261211_1211.mp4"
   }
  ]
 }
