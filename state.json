@@ -1,5 +1,5 @@
 {
- "count": 38,
+ "count": 39,
  "history": [
   {
    "mode": "levels",
@@ -337,6 +337,20 @@
    "time": "2026-12-12 07:12",
    "title": "Watch 1 Ball Fill the Screen \ud83e\udd2f",
    "video": "video_20261212_1211.mp4"
+  },
+  {
+   "mode": "escape",
+   "seed": 6279,
+   "bghue": "0.384",
+   "balls": "3",
+   "rings": "7",
+   "gapw": "100",
+   "speed": 2.22,
+   "teaser": "WHO WINS?",
+   "dur": 25.4,
+   "time": "2026-12-12 15:13",
+   "title": "Pick Your Ball Before It Starts \ud83d\udd34",
+   "video": "video_20261212_2011.mp4"
   }
  ]
 }
