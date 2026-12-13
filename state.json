@@ -1,11 +1,6 @@
 {
- "count": 40,
+ "count": 41,
  "history": [
-  {
-   "mode": "levels",
-   "seed": 11,
-   "time": "2026-11-28 10:06"
-  },
   {
    "mode": "notes",
    "seed": 79187,
@@ -362,6 +357,20 @@
    "time": "2026-12-13 07:12",
    "title": "Pure Satisfying Physics, 3 Levels \ud83c\udf00",
    "video": "video_20261213_1211.mp4"
+  },
+  {
+   "mode": "escape",
+   "seed": 92677,
+   "bghue": "0.371",
+   "balls": "4",
+   "rings": "7",
+   "gapw": "100",
+   "speed": 2.02,
+   "teaser": "WHO WINS?",
+   "dur": 25.4,
+   "time": "2026-12-13 15:13",
+   "title": "Which Ball Escapes 7 Rings First? \ud83d\udc40",
+   "video": "video_20261213_2011.mp4"
   }
  ]
 }

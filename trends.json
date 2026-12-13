@@ -1,10 +1,34 @@
 {
   "titles": {
-    "rings": ["Count the Balls Before It Ends 👀", "Each Ring Doubles the Chaos 🤯", "Wait for the Final Ring 🔴"],
-    "escape": ["Will the Ball Escape? 👀", "Only One Ball Gets Out 🏆", "Pick Your Ball Before It Starts 🔴"],
-    "multiply": ["One Bounce Turned Into Chaos 🤯", "Watch 1 Ball Fill the Screen 🤯", "Pick a Color, Watch It Multiply 👀"],
-    "notes": ["Name This Song Before It Ends 🎵", "Bouncing Ball Plays a Classic 🎶", "Turn Your Sound On for This 🎶"],
-    "levels": ["Which Level Is Most Satisfying? 🌀", "Level 3 Is the Best One 🌀", "Pure Satisfying Physics, 3 Levels 🌀"]
+    "rings": [
+      "Count the Balls Before It Ends 👀",
+      "Each Ring Doubles the Chaos 🤯",
+      "Wait for the Final Ring 🔴",
+      "Every Ring Breaks a Little Faster 😮"
+    ],
+    "escape": [
+      "Will the Ball Escape? 👀",
+      "Only One Ball Gets Out 🏆",
+      "Pick Your Ball Before It Starts 🔴",
+      "Comment Your Color, Then Watch 👇"
+    ],
+    "multiply": [
+      "One Bounce Turned Into Chaos 🤯",
+      "Watch 1 Ball Fill the Screen 🤯",
+      "Pick a Color, Watch It Multiply 👀",
+      "Every Bounce Adds One More Ball 😮"
+    ],
+    "notes": [
+      "Name This Song Before It Ends 🎵",
+      "Bouncing Ball Plays a Classic 🎶",
+      "Turn Your Sound On for This 🎶"
+    ],
+    "levels": [
+      "Which Level Is Most Satisfying? 🌀",
+      "Level 3 Is the Best One 🌀",
+      "Pure Satisfying Physics, 3 Levels 🌀",
+      "Each Level Gets More Chaotic 🔥"
+    ]
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-13"
 }
