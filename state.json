@@ -1,14 +1,6 @@
 {
- "count": 42,
+ "count": 43,
  "history": [
-  {
-   "mode": "escape",
-   "seed": 94,
-   "bghue": "0.547",
-   "balls": "4",
-   "rings": "3",
-   "time": "2026-11-28 16:09"
-  },
   {
    "mode": "multiply",
    "seed": 14517,
@@ -375,6 +367,20 @@
    "time": "2026-12-14 07:12",
    "title": "Each Level Gets More Chaotic \ud83d\udd25",
    "video": "video_20261214_1211.mp4"
+  },
+  {
+   "mode": "escape",
+   "seed": 79081,
+   "bghue": "0.606",
+   "balls": "4",
+   "rings": "7",
+   "gapw": "100",
+   "speed": 2.2,
+   "teaser": "WHO WINS?",
+   "dur": 25.4,
+   "time": "2026-12-14 15:13",
+   "title": "Comment Your Color, Then Watch \ud83d\udc47",
+   "video": "video_20261214_2011.mp4"
   }
  ]
 }
