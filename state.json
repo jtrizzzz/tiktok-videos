@@ -1,13 +1,6 @@
 {
- "count": 41,
+ "count": 42,
  "history": [
-  {
-   "mode": "notes",
-   "seed": 79187,
-   "bghue": "0.434",
-   "song": "elise",
-   "time": "2026-11-28 10:20"
-  },
   {
    "mode": "escape",
    "seed": 94,
@@ -371,6 +364,17 @@
    "time": "2026-12-13 15:13",
    "title": "Which Ball Escapes 7 Rings First? \ud83d\udc40",
    "video": "video_20261213_2011.mp4"
+  },
+  {
+   "mode": "levels",
+   "seed": 50276,
+   "bghue": "0.702",
+   "speed": 2.45,
+   "teaser": "WAIT FOR LEVEL 3",
+   "dur": 25.4,
+   "time": "2026-12-14 07:12",
+   "title": "Each Level Gets More Chaotic \ud83d\udd25",
+   "video": "video_20261214_1211.mp4"
   }
  ]
 }
