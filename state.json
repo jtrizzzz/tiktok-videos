@@ -1,14 +1,6 @@
 {
- "count": 43,
+ "count": 44,
  "history": [
-  {
-   "mode": "multiply",
-   "seed": 14517,
-   "bghue": "0.447",
-   "cap": "500",
-   "grav": "700",
-   "time": "2026-11-28 20:09"
-  },
   {
    "mode": "levels",
    "seed": 21740,
@@ -381,6 +373,17 @@
    "time": "2026-12-14 15:13",
    "title": "Comment Your Color, Then Watch \ud83d\udc47",
    "video": "video_20261214_2011.mp4"
+  },
+  {
+   "mode": "levels",
+   "seed": 36675,
+   "bghue": "0.567",
+   "speed": 2.51,
+   "teaser": "WAIT FOR LEVEL 3",
+   "dur": 25.4,
+   "time": "2026-12-15 07:12",
+   "title": "Oddly Satisfying 3-Level Loop \ud83c\udf00",
+   "video": "video_20261215_1211.mp4"
   }
  ]
 }
