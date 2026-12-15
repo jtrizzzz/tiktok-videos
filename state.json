@@ -1,12 +1,6 @@
 {
- "count": 44,
+ "count": 45,
  "history": [
-  {
-   "mode": "levels",
-   "seed": 21740,
-   "bghue": "0.747",
-   "time": "2026-11-28 22:11"
-  },
   {
    "mode": "notes",
    "seed": 28907,
@@ -384,6 +378,18 @@
    "time": "2026-12-15 07:12",
    "title": "Oddly Satisfying 3-Level Loop \ud83c\udf00",
    "video": "video_20261215_1211.mp4"
+  },
+  {
+   "mode": "multiply",
+   "seed": 65474,
+   "bghue": "0.563",
+   "cap": "500",
+   "speed": 2.3,
+   "teaser": "WAIT FOR 500",
+   "dur": 25.4,
+   "time": "2026-12-15 15:12",
+   "title": "Watch 1 Ball Fill the Screen \ud83e\udd2f",
+   "video": "video_20261215_2011.mp4"
   }
  ]
 }
