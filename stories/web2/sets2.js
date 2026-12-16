@@ -110,11 +110,11 @@ export function bathSink(c) {
   return { L, cup, brush };
 }
 
-export function classroom(c) {
+export function classroom(c, o = {}) {
   const { scene } = c; scene.background = new THREE.Color('#fff3d6');
   const sh = K.shell({ w: 40, d: 32, h: 14, wall: '#ffe7a8', floor: '#d9a46c', floorMap: K.plankTex('#d9a46c') }); scene.add(sh);
   const L = K.interiorLook(scene, { focus: [0, 0, -2], kx: -24, kz: 20, key: 1.9, hemi: 1.0, shadow: 28 });
-  const board = box(18, 7, .3, mat('#2e7d4f', { rough: .9, map: canvasTex(1024, 400, (x, w, h) => { x.fillStyle = '#2e7d4f'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(255,255,255,.92)'; x.font = '700 120px Fredoka'; x.textAlign = 'center'; x.fillText('Honesty Week', w / 2, 170); x.font = '700 70px Fredoka'; x.fillText('2 + 2 = 4', w / 2, 300); }) })); board.position.set(0, 8, -15.6); scene.add(board);
+  const board = box(18, 7, .3, mat('#2e7d4f', { rough: .9, map: canvasTex(1024, 400, (x, w, h) => { x.fillStyle = '#2e7d4f'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(255,255,255,.92)'; x.font = '700 120px Fredoka'; x.textAlign = 'center'; x.fillText(o.board || 'Honesty Week', w / 2, 170); x.font = '700 70px Fredoka'; x.fillText(o.board2 || '2 + 2 = 4', w / 2, 300); }) })); board.position.set(0, 8, -15.6); scene.add(board);
   const frame = box(18.8, 7.8, .2, mat('#8d6e63')); frame.position.set(0, 8, -15.75); scene.add(frame);
   const desk = box(8, 3.4, 4, mat('#a1887f', { rough: .5 }), .1); desk.position.set(-8, 1.7, -10); scene.add(desk);
   const jar = new THREE.Group(); const glass = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 2.2, 28, 1, true), new THREE.MeshStandardMaterial({ color: '#e1f5fe', transparent: true, opacity: .35, roughness: .05, side: THREE.DoubleSide })); glass.position.y = 1.1; jar.add(glass);
@@ -211,4 +211,32 @@ export function party(c) {
   ['#ff5252', '#40c4ff', '#ffd740', '#69f0ae', '#e040fb', '#ff6e40'].forEach((cc, i) => { const b = K.balloon(cc, 7 + r() * 3); b.position.set((i % 2 ? 1 : -1) * (14 + r() * 4), 0, -14 + i * 4); scene.add(b); });
   const hedge = box(50, 4, 3, mat('#2e7d32', { rough: .9 }), .5); hedge.position.set(0, 2, -19); scene.add(hedge);
   return { L, lights, cake };
+}
+
+// front yard of a big two-tone house; o.night for stars + lit windows. House front face at z = -17, door 4 wide x 7.5 tall at x 0.
+export function homeYard(c, o = {}) {
+  const { scene } = c, r = rng(61), night = !!o.night;
+  if (night) { scene.add(K.skyDome('#0d1440', '#2a3a8a', '#4a5fb0', { stars: 1200, moon: [300, 330, -560] })); scene.add(K.mountains(14, 420, ['#24305e', '#1d2752', '#2b3a70'])); }
+  else { scene.add(K.skyDome('#3aa0ff', '#9ad7ff', '#d8f1ff', { clouds: 14 })); scene.add(K.mountains(14, 420)); }
+  const L = night ? K.nightLook(scene, { focus: [4, 0, -6], shadow: 40, hemi: .75, moon: 1.1, fog: '#1e2a5a' }) : K.dayLook(scene, { focus: [0, 0, -6], shadow: 42 });
+  scene.add(K.ground(1400, night ? '#3d8a3a' : '#7bd35a'));
+  const hs = new THREE.Group();
+  const wall = box(22, 12, 14, mat('#ffe0b2', { rough: .8 })); wall.position.y = 6; hs.add(wall);
+  const sh = new THREE.Shape(); sh.moveTo(-12.2, 0); sh.lineTo(12.2, 0); sh.lineTo(0, 7); sh.lineTo(-12.2, 0);
+  const rg = new THREE.ExtrudeGeometry(sh, { depth: 15.6, bevelEnabled: false }); rg.translate(0, 0, -7.8);
+  const roof = new THREE.Mesh(rg, mat('#e53935', { rough: .7 })); roof.position.y = 12; roof.castShadow = roof.receiveShadow = true; hs.add(roof);
+  const tm = mat('#ffffff', { rough: .5 });
+  const door = box(4, 7.5, .3, mat('#1e88e5', { rough: .4 }), .1); door.position.set(0, 3.75, 7.1); hs.add(door);
+  const dfr = box(4.8, 8, .2, tm); dfr.position.set(0, 4, 7.02); hs.add(dfr);
+  const knob = sphere(.25, mat('#ffd54f', { metal: .8, rough: .25 }), 12); knob.position.set(1.4, 3.6, 7.35); hs.add(knob);
+  const win = (x, y) => { const f = box(4.4, 4, .3, tm); f.position.set(x, y, 7.05); hs.add(f); const g = box(3.6, 3.2, .2, night ? mat('#ffd08a', { emissive: '#ffb860', ei: 1.4 }) : mat('#a9dcff', { rough: .1, metal: .1 })); g.position.set(x, y, 7.15); hs.add(g); const m1 = box(.2, 3.2, .12, tm); m1.position.set(x, y, 7.3); hs.add(m1); const m2 = box(3.6, .2, .12, tm); m2.position.set(x, y, 7.3); hs.add(m2); };
+  win(-6.8, 6); win(6.8, 6);
+  const step = box(6, .5, 2.4, mat('#bdbdbd', { rough: .9 })); step.position.set(0, .25, 8.2); hs.add(step);
+  hs.position.set(0, 0, -24); scene.add(hs);
+  const path = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 40), mat('#e9e4da', { rough: .9 })); path.rotation.x = -Math.PI / 2; path.position.set(0, .04, 3); path.receiveShadow = true; scene.add(path);
+  for (const s of [-1, 1]) for (let i = 0; i < 12; i++) { const pk = box(.5, 2.4, .25, tm, .08); pk.position.set(s * (4.5 + i * 1.4), 1.2, 22); scene.add(pk); }
+  for (const s of [-1, 1]) { const rail = box(16.5, .3, .2, tm); rail.position.set(s * 12.2, 1.6, 22); scene.add(rail); }
+  for (const [x, z] of [[-20, -12], [22, -10], [-26, 6], [28, 8]]) { const t = K.roundTree(1.3, '#5cb85c', r); t.position.set(x, 0, z); scene.add(t); }
+  for (const x of [-9, -6, 6, 9]) { const b = K.bush(.9, '#43a047'); b.position.set(x, 0, -15.6); scene.add(b); }
+  return { L, house: hs, doorPos: [0, 0, -16.9] };
 }

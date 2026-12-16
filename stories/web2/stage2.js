@@ -87,9 +87,9 @@ function drawOverlay(ov, absT) {
     ctx2.restore();
   }
   if (ov.counter) {
-    const { value, dir = 0, pop = 0 } = ov.counter; const s = 1 + .25 * pop;
+    const { value, dir = 0, pop = 0, text = null } = ov.counter; const s = 1 + .25 * pop;
     ctx2.save(); ctx2.translate(W / 2, H * .13); ctx2.scale(s, s);
-    const txt = fmt(value); ctx2.font = '700 104px Fredoka'; const tw = ctx2.measureText(txt).width;
+    const txt = text ?? fmt(value); ctx2.font = '700 104px Fredoka'; const tw = ctx2.measureText(txt).width;
     ctx2.fillStyle = 'rgba(20,16,40,.55)'; ctx2.beginPath(); ctx2.roundRect(-tw / 2 - 50, -78, tw + 100, 156, 78); ctx2.fill();
     stroked(txt, 0, 6, 104, dir > 0 ? '#7dff7a' : dir < 0 ? '#ff5a4f' : '#ffd84a', 16);
     ctx2.restore();

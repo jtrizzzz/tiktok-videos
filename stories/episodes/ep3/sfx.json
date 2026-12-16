@@ -1,0 +1,16 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "ding", "word": "grew", "occ": 0},
+  {"type": "ding", "word": "pop"},
+  {"type": "boing", "shot": "pop_grow", "offset": 0.08},
+  {"type": "ding", "word": "guard", "gain": 0.4},
+  {"type": "ding", "word": "lady", "gain": 0.4},
+  {"type": "ding", "word": "teacher", "gain": 0.4},
+  {"type": "ding", "word": "thank", "shot": "thank_montage", "gain": 0.4},
+  {"type": "ticks", "shot": "month_roll"},
+  {"type": "boing", "shot": "dunk", "offset": 0.7},
+  {"type": "ticks", "shot": "summer_roll"},
+  {"type": "buzzer", "word": "couldn't", "shot": "door_stuck", "gain": 0.3},
+  {"type": "buzzer", "word": "stopped", "gain": 0.3},
+  {"type": "ding", "word": "thank", "shot": "final_grow", "gain": 0.55}
+ ]}

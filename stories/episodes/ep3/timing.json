@@ -1,0 +1,1077 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.493,
+   "text": "What if every time you said thank you, you grew one inch taller?"
+  },
+  {
+   "scene": "",
+   "start": 2.833,
+   "end": 5.293,
+   "text": "My name is Leo. I was the shortest kid in my whole school."
+  },
+  {
+   "scene": "",
+   "start": 5.633,
+   "end": 6.909,
+   "text": "I couldn't even reach the top shelf."
+  },
+  {
+   "scene": "",
+   "start": 7.249,
+   "end": 8.713,
+   "text": "One morning, Mom made me pancakes."
+  },
+  {
+   "scene": "",
+   "start": 9.053,
+   "end": 10.65,
+   "text": "I said thank you. Pop. One inch taller."
+  },
+  {
+   "scene": "",
+   "start": 10.99,
+   "end": 12.265,
+   "text": "So I started thanking everyone."
+  },
+  {
+   "scene": "",
+   "start": 12.605,
+   "end": 14.793,
+   "text": "The crossing guard. The lunch lady. Even my teacher."
+  },
+  {
+   "scene": "",
+   "start": 15.133,
+   "end": 16.226,
+   "text": "Thank you. Thank you. Thank you."
+  },
+  {
+   "scene": "",
+   "start": 16.566,
+   "end": 18.238,
+   "text": "By the end of the month, I was nine feet tall."
+  },
+  {
+   "scene": "",
+   "start": 18.578,
+   "end": 19.953,
+   "text": "I could dunk without even jumping."
+  },
+  {
+   "scene": "",
+   "start": 20.293,
+   "end": 21.268,
+   "text": "Every team wanted me."
+  },
+  {
+   "scene": "",
+   "start": 21.608,
+   "end": 22.845,
+   "text": "I rescued kites from trees."
+  },
+  {
+   "scene": "",
+   "start": 23.185,
+   "end": 24.512,
+   "text": "By summer, I was twelve feet tall."
+  },
+  {
+   "scene": "",
+   "start": 24.852,
+   "end": 26.412,
+   "text": "The whole town cheered when I walked by."
+  },
+  {
+   "scene": "",
+   "start": 26.752,
+   "end": 27.86,
+   "text": "But then, things got tight."
+  },
+  {
+   "scene": "",
+   "start": 28.2,
+   "end": 29.586,
+   "text": "I couldn't fit through my own front door."
+  },
+  {
+   "scene": "",
+   "start": 29.926,
+   "end": 31.5,
+   "text": "I slept in the backyard, under the stars."
+  },
+  {
+   "scene": "",
+   "start": 31.84,
+   "end": 33.028,
+   "text": "So I stopped saying thank you."
+  },
+  {
+   "scene": "",
+   "start": 33.368,
+   "end": 35.564,
+   "text": "No more growing. But nobody smiled at me anymore."
+  },
+  {
+   "scene": "",
+   "start": 35.904,
+   "end": 38.191,
+   "text": "Then on my birthday, Mom baked me the biggest cake in town."
+  },
+  {
+   "scene": "",
+   "start": 38.531,
+   "end": 39.79,
+   "text": "She looked up at me and smiled."
+  },
+  {
+   "scene": "",
+   "start": 40.13,
+   "end": 41.55,
+   "text": "Everyone waited to see what I'd say."
+  },
+  {
+   "scene": "",
+   "start": 42.0,
+   "end": 42.88,
+   "text": "I took a deep breath."
+  },
+  {
+   "scene": "",
+   "start": 43.22,
+   "end": 44.023,
+   "text": "And said thank you."
+  },
+  {
+   "scene": "",
+   "start": 44.363,
+   "end": 45.104,
+   "text": "Would you have said it?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.61,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "said",
+   "t": 0.92,
+   "line": 0
+  },
+  {
+   "w": "thank",
+   "t": 1.13,
+   "line": 0
+  },
+  {
+   "w": "you,",
+   "t": 1.34,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.59,
+   "line": 0
+  },
+  {
+   "w": "grew",
+   "t": 1.69,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "t": 1.84,
+   "line": 0
+  },
+  {
+   "w": "inch",
+   "t": 1.98,
+   "line": 0
+  },
+  {
+   "w": "taller?",
+   "t": 2.13,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.833,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.923,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 3.123,
+   "line": 1
+  },
+  {
+   "w": "Leo.",
+   "t": 3.253,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.843,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.913,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.013,
+   "line": 1
+  },
+  {
+   "w": "shortest",
+   "t": 4.083,
+   "line": 1
+  },
+  {
+   "w": "kid",
+   "t": 4.433,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "t": 4.623,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 4.683,
+   "line": 1
+  },
+  {
+   "w": "whole",
+   "t": 4.803,
+   "line": 1
+  },
+  {
+   "w": "school.",
+   "t": 4.983,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 5.633,
+   "line": 2
+  },
+  {
+   "w": "couldn't",
+   "t": 5.683,
+   "line": 2
+  },
+  {
+   "w": "even",
+   "t": 5.873,
+   "line": 2
+  },
+  {
+   "w": "reach",
+   "t": 6.033,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.253,
+   "line": 2
+  },
+  {
+   "w": "top",
+   "t": 6.323,
+   "line": 2
+  },
+  {
+   "w": "shelf.",
+   "t": 6.553,
+   "line": 2
+  },
+  {
+   "w": "One",
+   "t": 7.249,
+   "line": 3
+  },
+  {
+   "w": "morning,",
+   "t": 7.379,
+   "line": 3
+  },
+  {
+   "w": "Mom",
+   "t": 7.669,
+   "line": 3
+  },
+  {
+   "w": "made",
+   "t": 7.929,
+   "line": 3
+  },
+  {
+   "w": "me",
+   "t": 8.069,
+   "line": 3
+  },
+  {
+   "w": "pancakes.",
+   "t": 8.149,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 9.053,
+   "line": 4
+  },
+  {
+   "w": "said",
+   "t": 9.113,
+   "line": 4
+  },
+  {
+   "w": "thank",
+   "t": 9.323,
+   "line": 4
+  },
+  {
+   "w": "you.",
+   "t": 9.503,
+   "line": 4
+  },
+  {
+   "w": "Pop.",
+   "t": 9.613,
+   "line": 4
+  },
+  {
+   "w": "One",
+   "t": 9.933,
+   "line": 4
+  },
+  {
+   "w": "inch",
+   "t": 10.123,
+   "line": 4
+  },
+  {
+   "w": "taller.",
+   "t": 10.273,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "t": 10.99,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 11.1,
+   "line": 5
+  },
+  {
+   "w": "started",
+   "t": 11.17,
+   "line": 5
+  },
+  {
+   "w": "thanking",
+   "t": 11.49,
+   "line": 5
+  },
+  {
+   "w": "everyone.",
+   "t": 11.83,
+   "line": 5
+  },
+  {
+   "w": "The",
+   "t": 12.605,
+   "line": 6
+  },
+  {
+   "w": "crossing",
+   "t": 12.665,
+   "line": 6
+  },
+  {
+   "w": "guard.",
+   "t": 13.015,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "t": 13.455,
+   "line": 6
+  },
+  {
+   "w": "lunch",
+   "t": 13.515,
+   "line": 6
+  },
+  {
+   "w": "lady.",
+   "t": 13.745,
+   "line": 6
+  },
+  {
+   "w": "Even",
+   "t": 14.085,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "t": 14.255,
+   "line": 6
+  },
+  {
+   "w": "teacher.",
+   "t": 14.375,
+   "line": 6
+  },
+  {
+   "w": "Thank",
+   "t": 15.133,
+   "line": 7
+  },
+  {
+   "w": "you.",
+   "t": 15.323,
+   "line": 7
+  },
+  {
+   "w": "Thank",
+   "t": 15.453,
+   "line": 7
+  },
+  {
+   "w": "you.",
+   "t": 15.673,
+   "line": 7
+  },
+  {
+   "w": "Thank",
+   "t": 15.763,
+   "line": 7
+  },
+  {
+   "w": "you.",
+   "t": 16.013,
+   "line": 7
+  },
+  {
+   "w": "By",
+   "t": 16.566,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 16.636,
+   "line": 8
+  },
+  {
+   "w": "end",
+   "t": 16.766,
+   "line": 8
+  },
+  {
+   "w": "of",
+   "t": 16.876,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 16.936,
+   "line": 8
+  },
+  {
+   "w": "month,",
+   "t": 16.996,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 17.236,
+   "line": 8
+  },
+  {
+   "w": "was",
+   "t": 17.366,
+   "line": 8
+  },
+  {
+   "w": "nine",
+   "t": 17.506,
+   "line": 8
+  },
+  {
+   "w": "feet",
+   "t": 17.766,
+   "line": 8
+  },
+  {
+   "w": "tall.",
+   "t": 17.956,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 18.578,
+   "line": 9
+  },
+  {
+   "w": "could",
+   "t": 18.628,
+   "line": 9
+  },
+  {
+   "w": "dunk",
+   "t": 18.808,
+   "line": 9
+  },
+  {
+   "w": "without",
+   "t": 19.058,
+   "line": 9
+  },
+  {
+   "w": "even",
+   "t": 19.318,
+   "line": 9
+  },
+  {
+   "w": "jumping.",
+   "t": 19.528,
+   "line": 9
+  },
+  {
+   "w": "Every",
+   "t": 20.293,
+   "line": 10
+  },
+  {
+   "w": "team",
+   "t": 20.483,
+   "line": 10
+  },
+  {
+   "w": "wanted",
+   "t": 20.753,
+   "line": 10
+  },
+  {
+   "w": "me.",
+   "t": 21.043,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 21.608,
+   "line": 11
+  },
+  {
+   "w": "rescued",
+   "t": 21.678,
+   "line": 11
+  },
+  {
+   "w": "kites",
+   "t": 22.068,
+   "line": 11
+  },
+  {
+   "w": "from",
+   "t": 22.318,
+   "line": 11
+  },
+  {
+   "w": "trees.",
+   "t": 22.448,
+   "line": 11
+  },
+  {
+   "w": "By",
+   "t": 23.185,
+   "line": 12
+  },
+  {
+   "w": "summer,",
+   "t": 23.275,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 23.585,
+   "line": 12
+  },
+  {
+   "w": "was",
+   "t": 23.675,
+   "line": 12
+  },
+  {
+   "w": "twelve",
+   "t": 23.785,
+   "line": 12
+  },
+  {
+   "w": "feet",
+   "t": 24.035,
+   "line": 12
+  },
+  {
+   "w": "tall.",
+   "t": 24.195,
+   "line": 12
+  },
+  {
+   "w": "The",
+   "t": 24.852,
+   "line": 13
+  },
+  {
+   "w": "whole",
+   "t": 24.912,
+   "line": 13
+  },
+  {
+   "w": "town",
+   "t": 25.062,
+   "line": 13
+  },
+  {
+   "w": "cheered",
+   "t": 25.382,
+   "line": 13
+  },
+  {
+   "w": "when",
+   "t": 25.702,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 25.802,
+   "line": 13
+  },
+  {
+   "w": "walked",
+   "t": 25.862,
+   "line": 13
+  },
+  {
+   "w": "by.",
+   "t": 26.102,
+   "line": 13
+  },
+  {
+   "w": "But",
+   "t": 26.752,
+   "line": 14
+  },
+  {
+   "w": "then,",
+   "t": 26.842,
+   "line": 14
+  },
+  {
+   "w": "things",
+   "t": 27.052,
+   "line": 14
+  },
+  {
+   "w": "got",
+   "t": 27.292,
+   "line": 14
+  },
+  {
+   "w": "tight.",
+   "t": 27.492,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 28.2,
+   "line": 15
+  },
+  {
+   "w": "couldn't",
+   "t": 28.25,
+   "line": 15
+  },
+  {
+   "w": "fit",
+   "t": 28.43,
+   "line": 15
+  },
+  {
+   "w": "through",
+   "t": 28.6,
+   "line": 15
+  },
+  {
+   "w": "my",
+   "t": 28.73,
+   "line": 15
+  },
+  {
+   "w": "own",
+   "t": 28.89,
+   "line": 15
+  },
+  {
+   "w": "front",
+   "t": 29.06,
+   "line": 15
+  },
+  {
+   "w": "door.",
+   "t": 29.27,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 29.926,
+   "line": 16
+  },
+  {
+   "w": "slept",
+   "t": 29.976,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 30.246,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 30.306,
+   "line": 16
+  },
+  {
+   "w": "backyard,",
+   "t": 30.366,
+   "line": 16
+  },
+  {
+   "w": "under",
+   "t": 30.796,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 30.956,
+   "line": 16
+  },
+  {
+   "w": "stars.",
+   "t": 31.026,
+   "line": 16
+  },
+  {
+   "w": "So",
+   "t": 31.84,
+   "line": 17
+  },
+  {
+   "w": "I",
+   "t": 31.94,
+   "line": 17
+  },
+  {
+   "w": "stopped",
+   "t": 32.03,
+   "line": 17
+  },
+  {
+   "w": "saying",
+   "t": 32.29,
+   "line": 17
+  },
+  {
+   "w": "thank",
+   "t": 32.58,
+   "line": 17
+  },
+  {
+   "w": "you.",
+   "t": 32.82,
+   "line": 17
+  },
+  {
+   "w": "No",
+   "t": 33.368,
+   "line": 18
+  },
+  {
+   "w": "more",
+   "t": 33.488,
+   "line": 18
+  },
+  {
+   "w": "growing.",
+   "t": 33.658,
+   "line": 18
+  },
+  {
+   "w": "But",
+   "t": 34.158,
+   "line": 18
+  },
+  {
+   "w": "nobody",
+   "t": 34.268,
+   "line": 18
+  },
+  {
+   "w": "smiled",
+   "t": 34.578,
+   "line": 18
+  },
+  {
+   "w": "at",
+   "t": 35.008,
+   "line": 18
+  },
+  {
+   "w": "me",
+   "t": 35.068,
+   "line": 18
+  },
+  {
+   "w": "anymore.",
+   "t": 35.168,
+   "line": 18
+  },
+  {
+   "w": "Then",
+   "t": 35.904,
+   "line": 19
+  },
+  {
+   "w": "on",
+   "t": 35.994,
+   "line": 19
+  },
+  {
+   "w": "my",
+   "t": 36.054,
+   "line": 19
+  },
+  {
+   "w": "birthday,",
+   "t": 36.174,
+   "line": 19
+  },
+  {
+   "w": "Mom",
+   "t": 36.654,
+   "line": 19
+  },
+  {
+   "w": "baked",
+   "t": 36.894,
+   "line": 19
+  },
+  {
+   "w": "me",
+   "t": 37.104,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 37.194,
+   "line": 19
+  },
+  {
+   "w": "biggest",
+   "t": 37.274,
+   "line": 19
+  },
+  {
+   "w": "cake",
+   "t": 37.534,
+   "line": 19
+  },
+  {
+   "w": "in",
+   "t": 37.754,
+   "line": 19
+  },
+  {
+   "w": "town.",
+   "t": 37.854,
+   "line": 19
+  },
+  {
+   "w": "She",
+   "t": 38.531,
+   "line": 20
+  },
+  {
+   "w": "looked",
+   "t": 38.641,
+   "line": 20
+  },
+  {
+   "w": "up",
+   "t": 38.811,
+   "line": 20
+  },
+  {
+   "w": "at",
+   "t": 38.921,
+   "line": 20
+  },
+  {
+   "w": "me",
+   "t": 39.011,
+   "line": 20
+  },
+  {
+   "w": "and",
+   "t": 39.241,
+   "line": 20
+  },
+  {
+   "w": "smiled.",
+   "t": 39.341,
+   "line": 20
+  },
+  {
+   "w": "Everyone",
+   "t": 40.13,
+   "line": 21
+  },
+  {
+   "w": "waited",
+   "t": 40.5,
+   "line": 21
+  },
+  {
+   "w": "to",
+   "t": 40.76,
+   "line": 21
+  },
+  {
+   "w": "see",
+   "t": 40.83,
+   "line": 21
+  },
+  {
+   "w": "what",
+   "t": 41.01,
+   "line": 21
+  },
+  {
+   "w": "I'd",
+   "t": 41.13,
+   "line": 21
+  },
+  {
+   "w": "say.",
+   "t": 41.27,
+   "line": 21
+  },
+  {
+   "w": "I",
+   "t": 42.0,
+   "line": 22
+  },
+  {
+   "w": "took",
+   "t": 42.08,
+   "line": 22
+  },
+  {
+   "w": "a",
+   "t": 42.23,
+   "line": 22
+  },
+  {
+   "w": "deep",
+   "t": 42.28,
+   "line": 22
+  },
+  {
+   "w": "breath.",
+   "t": 42.51,
+   "line": 22
+  },
+  {
+   "w": "And",
+   "t": 43.22,
+   "line": 23
+  },
+  {
+   "w": "said",
+   "t": 43.33,
+   "line": 23
+  },
+  {
+   "w": "thank",
+   "t": 43.51,
+   "line": 23
+  },
+  {
+   "w": "you.",
+   "t": 43.76,
+   "line": 23
+  },
+  {
+   "w": "Would",
+   "t": 44.363,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 44.483,
+   "line": 24
+  },
+  {
+   "w": "have",
+   "t": 44.573,
+   "line": 24
+  },
+  {
+   "w": "said",
+   "t": 44.683,
+   "line": 24
+  },
+  {
+   "w": "it?",
+   "t": 44.903,
+   "line": 24
+  }
+ ],
+ "total": 46.704
+}
