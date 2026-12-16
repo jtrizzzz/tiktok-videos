@@ -1,0 +1,289 @@
+[
+ {
+  "text": "What if every time you told the truth, you got one dollar?",
+  "shots": [
+   [
+    "town_open",
+    0
+   ],
+   [
+    "coin_hero",
+    8
+   ]
+  ]
+ },
+ {
+  "text": "But every lie cost you ten.",
+  "shots": [
+   [
+    "lie_cost",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "My name is Theo. I woke up with zero dollars and a glowing number on my wrist.",
+  "shots": [
+   [
+    "theo_intro",
+    0
+   ],
+   [
+    "bed_wake",
+    4
+   ],
+   [
+    "wrist_zero",
+    11
+   ]
+  ]
+ },
+ {
+  "text": "Mom asked if I brushed my teeth.",
+  "shots": [
+   [
+    "kitchen_mom",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I said yes. I did not.",
+  "shots": [
+   [
+    "theo_fib",
+    0
+   ],
+   [
+    "dry_brush",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Minus ten dollars. Just like that.",
+  "shots": [
+   [
+    "minus_ten",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So, new rule. Only the truth.",
+  "shots": [
+   [
+    "new_rule",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At school, my teacher asked who ate the class cookies.",
+  "shots": [
+   [
+    "class_wide",
+    0
+   ],
+   [
+    "cookie_jar",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "The whole class went silent.",
+  "shots": [
+   [
+    "class_silent",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I raised my hand.",
+  "shots": [
+   [
+    "raise_hand",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Plus one dollar. And detention.",
+  "shots": [
+   [
+    "plus_one_class",
+    0
+   ],
+   [
+    "teacher_point",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Then my best friend Maya asked if I liked her new haircut.",
+  "shots": [
+   [
+    "yard_maya",
+    0
+   ],
+   [
+    "maya_hair",
+    8
+   ]
+  ]
+ },
+ {
+  "text": "I told her it looked like a broom.",
+  "shots": [
+   [
+    "theo_broom",
+    0
+   ],
+   [
+    "maya_shock",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "Plus one dollar. She didn't talk to me for a week.",
+  "shots": [
+   [
+    "plus_one_yard",
+    0
+   ],
+   [
+    "maya_leave",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "But word got around. Everyone wanted the kid who couldn't lie.",
+  "shots": [
+   [
+    "crowd_gather",
+    0
+   ],
+   [
+    "crowd_cheer",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Kids lined up to ask if their drawings were any good.",
+  "shots": [
+   [
+    "drawing_line",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Chefs paid me to taste their food.",
+  "shots": [
+   [
+    "food_taste",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Plus one. Plus one. Plus one.",
+  "shots": [
+   [
+    "food_coins",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "By summer, I had one million dollars.",
+  "shots": [
+   [
+    "mansion_wide",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "A house with a pool, and a mountain of gold.",
+  "shots": [
+   [
+    "pool_shot",
+    0
+   ],
+   [
+    "money_pile",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "Then, at my birthday party, a reporter asked me one question.",
+  "shots": [
+   [
+    "party_wide",
+    0
+   ],
+   [
+    "reporter_arrive",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "Are you happy?",
+  "shots": [
+   [
+    "reporter_ask",
+    0
+   ]
+  ],
+  "gap": 0.45
+ },
+ {
+  "text": "I opened my mouth to say yes.",
+  "shots": [
+   [
+    "theo_open",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And the number on my wrist started dropping.",
+  "shots": [
+   [
+    "theo_feel",
+    0
+   ],
+   [
+    "wrist_drop",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "Minus ten. Minus ten. Minus ten.",
+  "shots": [
+   [
+    "final_minus",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "What would you have said?",
+  "shots": [
+   [
+    "theo_ask",
+    0
+   ]
+  ]
+ }
+]

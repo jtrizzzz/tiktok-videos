@@ -1,0 +1,14 @@
+{"music_stop": "Are you happy",
+ "events": [
+  {"type": "ding", "word": "dollar", "occ": 0},
+  {"type": "buzzer", "word": "ten", "occ": 0},
+  {"type": "boing", "shot": "bed_wake", "offset": 0.35},
+  {"type": "buzzer", "word": "minus", "occ": 0},
+  {"type": "ding", "word": "plus", "shot": "plus_one_class", "occ": 0},
+  {"type": "ding", "word": "plus", "shot": "plus_one_yard", "occ": 0},
+  {"type": "ding", "word": "plus", "shot": "food_coins", "gain": 0.45},
+  {"type": "ticks", "shot": "mansion_wide"},
+  {"type": "clicks", "shot": "reporter_arrive"},
+  {"type": "buzzer", "word": "dropping", "gain": 0.35},
+  {"type": "buzzer", "word": "minus", "shot": "final_minus", "gain": 0.5}
+ ]}

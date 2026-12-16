@@ -1,0 +1,117 @@
+# Story Shorts runbook
+
+Each run makes ONE brand-new animated "What if" story Short (about 45 to 60 seconds, 1080x1920, 30 fps)
+in the bright toy style of `episodes/ep2` ("The Truth Dollar"), then posts it to YouTube Shorts and TikTok.
+Everything below runs in the cloud session. Bash calls time out after 10 minutes, so long renders run in
+the background with `nohup` and you poll the log.
+
+## 0. Setup (every run)
+
+```
+cd /home/claude/tiktok-videos/stories && bash setup.sh
+```
+
+## 1. Pick a unique premise
+
+Read `premises.json`. Invent a premise that is clearly different from every listed one: different
+"what if" rule, different setting mix, different twist. Good shape, matching the reference videos:
+
+- Line 1 is the hook: "What if ...?" in under 14 words.
+- First-person kid narrator with a name ("My name is ..."), simple rule, escalating consequences,
+  rags to riches or power fantasy energy, then a twist near the end and a closing question to the viewer.
+- 22 to 28 narration lines, each one short sentence or two, about 170 to 220 words total.
+- Family friendly. No real people, brands, logos, games or copyrighted characters. Invent names.
+
+Append `{"ep": "epN", "premise": "..."}` to `premises.json`.
+
+## 2. Write the episode files
+
+Create `episodes/epN/` (N = next number). Copy the structure of `episodes/ep2`:
+
+- `script.json`: list of lines `{"text": "...", "shots": [["shot_name", 0], ["other_shot", WORD_INDEX]]}`.
+  WORD_INDEX is the 0-based index of the word in that line's text where the cut happens
+  (`text.split()` order). Aim for a new shot every 1 to 2 seconds, about 2 shots per long line.
+  Optional `"gap": 0.45` after a line for a dramatic pause.
+- `meta.json`: `premise`, `yt_title` (under 60 characters, one emoji at the end, honest about the
+  video), `yt_caption` (`#shorts` plus 3 or 4 tags), `tiktok_caption` (`#fyp` plus 3 or 4 tags),
+  `red` and `green` caption word lists (lowercase words that should flash red or green).
+- `sfx.json`: `music_stop` (start of the line where the upbeat music cuts with a record scratch, or
+  null) and `events` (see the comment in `audio2.py`; ding for gains, buzzer for losses, boing, click,
+  boom, ticks while a number rolls, clicks for camera flashes).
+- `shots.js`: `export const SHOTS = { shot_name(c) { ...build...; return t => { ...per frame... }; } }`.
+  Start from `episodes/ep2/shots.js` and its helpers (theo-style hero with `S.wristBand`, `counter`,
+  `popAt`, `coinFx`, `punch`, `chair`, `seated`, `wristWorld`).
+
+### What the engine gives you
+
+- Sets in `web2/sets2.js`: `town`, `bedroom`, `kitchen`, `bathSink`, `classroom`, `schoolyard`,
+  `foodcourt`, `mansion`, `party`. You may add a new set function there when the story needs a
+  place that does not exist (keep it compact, build only what the cameras see, bright pastel colors).
+- Cast in `CAST`: `theo`, `mom`, `teacher`, `maya`, `chef`, `reporter`, `camguy`, `kid(i)`.
+  For a new story make a NEW hero and side characters with `K.person({...})`: choose `top`, `pants`,
+  `style` (hoodie, suit, chef, cardigan), `hair` (spiky, ponytail, broom, bun, cap, chef, gray, curly,
+  default, none), `hairColor`, `skin` (`K.SKIN.light/tan/brown/dark`), `lashes`, `glasses`.
+- Person motion: `reset, idle, walk, run, wave, raise, cheer, point, sit, shrug, talk(t, base), blinkAt,
+  setFace`. Faces: smile, happy, talkA, talkB, shock, sad, angry, nervous, determined, smug, blink,
+  sleep, chew. Call `p.reset()` at the start of each frame before applying poses.
+- Props in `web2/kit2.js`: palm, roundTree, bush, sign(text), stringLights, balloon, coin, sparkles,
+  skyDome, mountains, shell (room), tileTex, plankTex; plus house, bed, car from `web/kit.js`.
+- Overlays through `c.ov`: `counter` (top money/score pill), `pops` (via `popAt`), `speed` (speed lines),
+  `flash`. Camera: `c.cam([{t, p:[x,y,z], l:[x,y,z], fov, e}], t, shake)`. Fade: `c.fx.grade.fade.value`.
+- Characters are about 6 units tall, eyes near y 5. The frame is portrait: the visible width is only
+  about 0.56 of the visible height, so stack characters in depth (over-the-shoulder, diagonal two-shots)
+  instead of side by side, and keep the camera out of heads, walls and props.
+
+## 3. Voice and timing
+
+```
+python3 tts2.py episodes/epN
+```
+
+Never change the voice (70% am_adam + 30% am_liam, Kokoro speed 1.05, played 1.3x). It prints the total
+length; keep it between 40 and 62 seconds (add or trim lines, then rerun). Word times come from forced
+alignment, so captions match the audio exactly; captions are always the script words, never anything else.
+
+## 4. Check every shot before rendering
+
+```
+node render2.js episodes/epN --stills mid
+```
+
+This writes one still per shot to `episodes/epN/stills/`. Look at ALL of them (contact sheets with PIL,
+then full size for anything doubtful). Fix and re-check until every shot passes:
+
+- The picture matches what the narration says at that moment (no hallucinated objects or text;
+  anything the narration names must be clearly visible, e.g. a pool must not be hidden).
+- Faces and the main action are framed with headroom; nothing clips into the camera; no character
+  floats, sinks into the floor or overlaps another; no blown-out white or murky dark frames.
+- On-screen numbers and counters stay consistent shot to shot with the story's math.
+- Signs and on-screen text are spelled correctly.
+
+## 5. Render in the background
+
+```
+nohup node render2.js episodes/epN > episodes/epN/render.log 2>&1 &
+```
+
+Poll with `sleep 540; grep -c done episodes/epN/render.log` until the count equals the number of shots in
+`episodes/epN/segments.json` and the process has exited (`pgrep -f render2.js`). About 1.5 s per frame.
+If a shot failed, rerun only it: `node render2.js episodes/epN --only INDEX`.
+
+## 6. Final check and publish
+
+Extract one frame per shot from the joined video after `publish.sh` builds it if you want a last look;
+`publish.sh` itself refuses to publish unless every shot exists and the file is 1080x1920, 30 fps and
+matches the narration length:
+
+```
+bash publish.sh episodes/epN
+```
+
+It prints `VIDEO_URL=`, `YT_TITLE=`, `YT_CAPTION=`, `CAPTION=`. Then commit the episode source
+(script.json, meta.json, sfx.json, shots.js, timing.json, segments.json, premises.json and any set or
+kit changes) to main:
+
+```
+cd /home/claude/tiktok-videos && git add stories && git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Story epN" && git -c push.negotiate=true push -q origin HEAD:main
+```

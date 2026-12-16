@@ -1,0 +1,10 @@
+node_modules/
+models/
+episodes/*/scenes/
+episodes/*/stills/
+episodes/*/qa/
+episodes/*/*.mp4
+episodes/*/*.wav
+episodes/*/list.txt
+episodes/*/render.log
+node_modules

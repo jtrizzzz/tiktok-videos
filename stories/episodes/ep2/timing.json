@@ -1,0 +1,1198 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.454,
+   "text": "What if every time you told the truth, you got one dollar?"
+  },
+  {
+   "scene": "",
+   "start": 2.794,
+   "end": 3.943,
+   "text": "But every lie cost you ten."
+  },
+  {
+   "scene": "",
+   "start": 4.283,
+   "end": 7.625,
+   "text": "My name is Theo. I woke up with zero dollars and a glowing number on my wrist."
+  },
+  {
+   "scene": "",
+   "start": 7.965,
+   "end": 9.356,
+   "text": "Mom asked if I brushed my teeth."
+  },
+  {
+   "scene": "",
+   "start": 9.696,
+   "end": 10.766,
+   "text": "I said yes. I did not."
+  },
+  {
+   "scene": "",
+   "start": 11.106,
+   "end": 12.544,
+   "text": "Minus ten dollars. Just like that."
+  },
+  {
+   "scene": "",
+   "start": 12.884,
+   "end": 14.092,
+   "text": "So, new rule. Only the truth."
+  },
+  {
+   "scene": "",
+   "start": 14.432,
+   "end": 16.497,
+   "text": "At school, my teacher asked who ate the class cookies."
+  },
+  {
+   "scene": "",
+   "start": 16.837,
+   "end": 18.001,
+   "text": "The whole class went silent."
+  },
+  {
+   "scene": "",
+   "start": 18.341,
+   "end": 19.28,
+   "text": "I raised my hand."
+  },
+  {
+   "scene": "",
+   "start": 19.62,
+   "end": 20.954,
+   "text": "Plus one dollar. And detention."
+  },
+  {
+   "scene": "",
+   "start": 21.294,
+   "end": 23.436,
+   "text": "Then my best friend Maya asked if I liked her new haircut."
+  },
+  {
+   "scene": "",
+   "start": 23.776,
+   "end": 25.12,
+   "text": "I told her it looked like a broom."
+  },
+  {
+   "scene": "",
+   "start": 25.46,
+   "end": 27.265,
+   "text": "Plus one dollar. She didn't talk to me for a week."
+  },
+  {
+   "scene": "",
+   "start": 27.605,
+   "end": 30.068,
+   "text": "But word got around. Everyone wanted the kid who couldn't lie."
+  },
+  {
+   "scene": "",
+   "start": 30.408,
+   "end": 32.41,
+   "text": "Kids lined up to ask if their drawings were any good."
+  },
+  {
+   "scene": "",
+   "start": 32.75,
+   "end": 34.069,
+   "text": "Chefs paid me to taste their food."
+  },
+  {
+   "scene": "",
+   "start": 34.409,
+   "end": 35.811,
+   "text": "Plus one. Plus one. Plus one."
+  },
+  {
+   "scene": "",
+   "start": 36.151,
+   "end": 37.696,
+   "text": "By summer, I had one million dollars."
+  },
+  {
+   "scene": "",
+   "start": 38.036,
+   "end": 39.702,
+   "text": "A house with a pool, and a mountain of gold."
+  },
+  {
+   "scene": "",
+   "start": 40.042,
+   "end": 42.549,
+   "text": "Then, at my birthday party, a reporter asked me one question."
+  },
+  {
+   "scene": "",
+   "start": 42.889,
+   "end": 43.501,
+   "text": "Are you happy?"
+  },
+  {
+   "scene": "",
+   "start": 43.951,
+   "end": 45.252,
+   "text": "I opened my mouth to say yes."
+  },
+  {
+   "scene": "",
+   "start": 45.592,
+   "end": 47.09,
+   "text": "And the number on my wrist started dropping."
+  },
+  {
+   "scene": "",
+   "start": 47.43,
+   "end": 49.031,
+   "text": "Minus ten. Minus ten. Minus ten."
+  },
+  {
+   "scene": "",
+   "start": 49.371,
+   "end": 50.138,
+   "text": "What would you have said?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.42,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.65,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.89,
+   "line": 0
+  },
+  {
+   "w": "told",
+   "t": 0.97,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "t": 1.12,
+   "line": 0
+  },
+  {
+   "w": "truth,",
+   "t": 1.18,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.64,
+   "line": 0
+  },
+  {
+   "w": "got",
+   "t": 1.74,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "t": 1.95,
+   "line": 0
+  },
+  {
+   "w": "dollar?",
+   "t": 2.11,
+   "line": 0
+  },
+  {
+   "w": "But",
+   "t": 2.794,
+   "line": 1
+  },
+  {
+   "w": "every",
+   "t": 2.884,
+   "line": 1
+  },
+  {
+   "w": "lie",
+   "t": 3.074,
+   "line": 1
+  },
+  {
+   "w": "cost",
+   "t": 3.314,
+   "line": 1
+  },
+  {
+   "w": "you",
+   "t": 3.574,
+   "line": 1
+  },
+  {
+   "w": "ten.",
+   "t": 3.634,
+   "line": 1
+  },
+  {
+   "w": "My",
+   "t": 4.283,
+   "line": 2
+  },
+  {
+   "w": "name",
+   "t": 4.363,
+   "line": 2
+  },
+  {
+   "w": "is",
+   "t": 4.563,
+   "line": 2
+  },
+  {
+   "w": "Theo.",
+   "t": 4.693,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.323,
+   "line": 2
+  },
+  {
+   "w": "woke",
+   "t": 5.403,
+   "line": 2
+  },
+  {
+   "w": "up",
+   "t": 5.563,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "t": 5.673,
+   "line": 2
+  },
+  {
+   "w": "zero",
+   "t": 5.803,
+   "line": 2
+  },
+  {
+   "w": "dollars",
+   "t": 6.083,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 6.473,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 6.563,
+   "line": 2
+  },
+  {
+   "w": "glowing",
+   "t": 6.593,
+   "line": 2
+  },
+  {
+   "w": "number",
+   "t": 6.883,
+   "line": 2
+  },
+  {
+   "w": "on",
+   "t": 7.093,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 7.173,
+   "line": 2
+  },
+  {
+   "w": "wrist.",
+   "t": 7.303,
+   "line": 2
+  },
+  {
+   "w": "Mom",
+   "t": 7.965,
+   "line": 3
+  },
+  {
+   "w": "asked",
+   "t": 8.165,
+   "line": 3
+  },
+  {
+   "w": "if",
+   "t": 8.435,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 8.535,
+   "line": 3
+  },
+  {
+   "w": "brushed",
+   "t": 8.635,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "t": 8.875,
+   "line": 3
+  },
+  {
+   "w": "teeth.",
+   "t": 9.005,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 9.696,
+   "line": 4
+  },
+  {
+   "w": "said",
+   "t": 9.756,
+   "line": 4
+  },
+  {
+   "w": "yes.",
+   "t": 9.956,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 10.216,
+   "line": 4
+  },
+  {
+   "w": "did",
+   "t": 10.326,
+   "line": 4
+  },
+  {
+   "w": "not.",
+   "t": 10.456,
+   "line": 4
+  },
+  {
+   "w": "Minus",
+   "t": 11.106,
+   "line": 5
+  },
+  {
+   "w": "ten",
+   "t": 11.346,
+   "line": 5
+  },
+  {
+   "w": "dollars.",
+   "t": 11.556,
+   "line": 5
+  },
+  {
+   "w": "Just",
+   "t": 11.976,
+   "line": 5
+  },
+  {
+   "w": "like",
+   "t": 12.176,
+   "line": 5
+  },
+  {
+   "w": "that.",
+   "t": 12.296,
+   "line": 5
+  },
+  {
+   "w": "So,",
+   "t": 12.884,
+   "line": 6
+  },
+  {
+   "w": "new",
+   "t": 13.034,
+   "line": 6
+  },
+  {
+   "w": "rule.",
+   "t": 13.184,
+   "line": 6
+  },
+  {
+   "w": "Only",
+   "t": 13.474,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 13.664,
+   "line": 6
+  },
+  {
+   "w": "truth.",
+   "t": 13.724,
+   "line": 6
+  },
+  {
+   "w": "At",
+   "t": 14.432,
+   "line": 7
+  },
+  {
+   "w": "school,",
+   "t": 14.512,
+   "line": 7
+  },
+  {
+   "w": "my",
+   "t": 14.802,
+   "line": 7
+  },
+  {
+   "w": "teacher",
+   "t": 14.942,
+   "line": 7
+  },
+  {
+   "w": "asked",
+   "t": 15.262,
+   "line": 7
+  },
+  {
+   "w": "who",
+   "t": 15.522,
+   "line": 7
+  },
+  {
+   "w": "ate",
+   "t": 15.622,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 15.762,
+   "line": 7
+  },
+  {
+   "w": "class",
+   "t": 15.822,
+   "line": 7
+  },
+  {
+   "w": "cookies.",
+   "t": 16.092,
+   "line": 7
+  },
+  {
+   "w": "The",
+   "t": 16.837,
+   "line": 8
+  },
+  {
+   "w": "whole",
+   "t": 16.897,
+   "line": 8
+  },
+  {
+   "w": "class",
+   "t": 17.087,
+   "line": 8
+  },
+  {
+   "w": "went",
+   "t": 17.417,
+   "line": 8
+  },
+  {
+   "w": "silent.",
+   "t": 17.557,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 18.341,
+   "line": 9
+  },
+  {
+   "w": "raised",
+   "t": 18.431,
+   "line": 9
+  },
+  {
+   "w": "my",
+   "t": 18.771,
+   "line": 9
+  },
+  {
+   "w": "hand.",
+   "t": 18.901,
+   "line": 9
+  },
+  {
+   "w": "Plus",
+   "t": 19.62,
+   "line": 10
+  },
+  {
+   "w": "one",
+   "t": 19.78,
+   "line": 10
+  },
+  {
+   "w": "dollar.",
+   "t": 19.97,
+   "line": 10
+  },
+  {
+   "w": "And",
+   "t": 20.32,
+   "line": 10
+  },
+  {
+   "w": "detention.",
+   "t": 20.45,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 21.324,
+   "line": 11
+  },
+  {
+   "w": "my",
+   "t": 21.451,
+   "line": 11
+  },
+  {
+   "w": "best",
+   "t": 21.578,
+   "line": 11
+  },
+  {
+   "w": "friend",
+   "t": 21.706,
+   "line": 11
+  },
+  {
+   "w": "Maya",
+   "t": 21.833,
+   "line": 11
+  },
+  {
+   "w": "asked",
+   "t": 21.96,
+   "line": 11
+  },
+  {
+   "w": "if",
+   "t": 22.215,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 22.342,
+   "line": 11
+  },
+  {
+   "w": "liked",
+   "t": 22.47,
+   "line": 11
+  },
+  {
+   "w": "her",
+   "t": 22.724,
+   "line": 11
+  },
+  {
+   "w": "new",
+   "t": 22.852,
+   "line": 11
+  },
+  {
+   "w": "haircut.",
+   "t": 22.979,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 23.776,
+   "line": 12
+  },
+  {
+   "w": "told",
+   "t": 23.877,
+   "line": 12
+  },
+  {
+   "w": "her",
+   "t": 24.156,
+   "line": 12
+  },
+  {
+   "w": "it",
+   "t": 24.276,
+   "line": 12
+  },
+  {
+   "w": "looked",
+   "t": 24.396,
+   "line": 12
+  },
+  {
+   "w": "like",
+   "t": 24.556,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 24.686,
+   "line": 12
+  },
+  {
+   "w": "broom.",
+   "t": 24.726,
+   "line": 12
+  },
+  {
+   "w": "Plus",
+   "t": 25.46,
+   "line": 13
+  },
+  {
+   "w": "one",
+   "t": 25.62,
+   "line": 13
+  },
+  {
+   "w": "dollar.",
+   "t": 25.81,
+   "line": 13
+  },
+  {
+   "w": "She",
+   "t": 26.14,
+   "line": 13
+  },
+  {
+   "w": "didn't",
+   "t": 26.28,
+   "line": 13
+  },
+  {
+   "w": "talk",
+   "t": 26.44,
+   "line": 13
+  },
+  {
+   "w": "to",
+   "t": 26.63,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 26.7,
+   "line": 13
+  },
+  {
+   "w": "for",
+   "t": 26.8,
+   "line": 13
+  },
+  {
+   "w": "a",
+   "t": 26.94,
+   "line": 13
+  },
+  {
+   "w": "week.",
+   "t": 26.97,
+   "line": 13
+  },
+  {
+   "w": "But",
+   "t": 27.605,
+   "line": 14
+  },
+  {
+   "w": "word",
+   "t": 27.715,
+   "line": 14
+  },
+  {
+   "w": "got",
+   "t": 27.955,
+   "line": 14
+  },
+  {
+   "w": "around.",
+   "t": 28.115,
+   "line": 14
+  },
+  {
+   "w": "Everyone",
+   "t": 28.725,
+   "line": 14
+  },
+  {
+   "w": "wanted",
+   "t": 29.025,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 29.215,
+   "line": 14
+  },
+  {
+   "w": "kid",
+   "t": 29.275,
+   "line": 14
+  },
+  {
+   "w": "who",
+   "t": 29.485,
+   "line": 14
+  },
+  {
+   "w": "couldn't",
+   "t": 29.565,
+   "line": 14
+  },
+  {
+   "w": "lie.",
+   "t": 29.755,
+   "line": 14
+  },
+  {
+   "w": "Kids",
+   "t": 30.408,
+   "line": 15
+  },
+  {
+   "w": "lined",
+   "t": 30.608,
+   "line": 15
+  },
+  {
+   "w": "up",
+   "t": 30.888,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 30.998,
+   "line": 15
+  },
+  {
+   "w": "ask",
+   "t": 31.078,
+   "line": 15
+  },
+  {
+   "w": "if",
+   "t": 31.338,
+   "line": 15
+  },
+  {
+   "w": "their",
+   "t": 31.418,
+   "line": 15
+  },
+  {
+   "w": "drawings",
+   "t": 31.528,
+   "line": 15
+  },
+  {
+   "w": "were",
+   "t": 31.938,
+   "line": 15
+  },
+  {
+   "w": "any",
+   "t": 32.018,
+   "line": 15
+  },
+  {
+   "w": "good.",
+   "t": 32.138,
+   "line": 15
+  },
+  {
+   "w": "Chefs",
+   "t": 32.75,
+   "line": 16
+  },
+  {
+   "w": "paid",
+   "t": 32.97,
+   "line": 16
+  },
+  {
+   "w": "me",
+   "t": 33.17,
+   "line": 16
+  },
+  {
+   "w": "to",
+   "t": 33.26,
+   "line": 16
+  },
+  {
+   "w": "taste",
+   "t": 33.32,
+   "line": 16
+  },
+  {
+   "w": "their",
+   "t": 33.57,
+   "line": 16
+  },
+  {
+   "w": "food.",
+   "t": 33.69,
+   "line": 16
+  },
+  {
+   "w": "Plus",
+   "t": 34.409,
+   "line": 17
+  },
+  {
+   "w": "one.",
+   "t": 34.569,
+   "line": 17
+  },
+  {
+   "w": "Plus",
+   "t": 34.799,
+   "line": 17
+  },
+  {
+   "w": "one.",
+   "t": 35.019,
+   "line": 17
+  },
+  {
+   "w": "Plus",
+   "t": 35.289,
+   "line": 17
+  },
+  {
+   "w": "one.",
+   "t": 35.529,
+   "line": 17
+  },
+  {
+   "w": "By",
+   "t": 36.151,
+   "line": 18
+  },
+  {
+   "w": "summer,",
+   "t": 36.231,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 36.571,
+   "line": 18
+  },
+  {
+   "w": "had",
+   "t": 36.681,
+   "line": 18
+  },
+  {
+   "w": "one",
+   "t": 36.811,
+   "line": 18
+  },
+  {
+   "w": "million",
+   "t": 37.021,
+   "line": 18
+  },
+  {
+   "w": "dollars.",
+   "t": 37.271,
+   "line": 18
+  },
+  {
+   "w": "A",
+   "t": 38.036,
+   "line": 19
+  },
+  {
+   "w": "house",
+   "t": 38.066,
+   "line": 19
+  },
+  {
+   "w": "with",
+   "t": 38.306,
+   "line": 19
+  },
+  {
+   "w": "a",
+   "t": 38.396,
+   "line": 19
+  },
+  {
+   "w": "pool,",
+   "t": 38.436,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 38.786,
+   "line": 19
+  },
+  {
+   "w": "a",
+   "t": 38.926,
+   "line": 19
+  },
+  {
+   "w": "mountain",
+   "t": 38.956,
+   "line": 19
+  },
+  {
+   "w": "of",
+   "t": 39.266,
+   "line": 19
+  },
+  {
+   "w": "gold.",
+   "t": 39.326,
+   "line": 19
+  },
+  {
+   "w": "Then,",
+   "t": 40.042,
+   "line": 20
+  },
+  {
+   "w": "at",
+   "t": 40.212,
+   "line": 20
+  },
+  {
+   "w": "my",
+   "t": 40.282,
+   "line": 20
+  },
+  {
+   "w": "birthday",
+   "t": 40.412,
+   "line": 20
+  },
+  {
+   "w": "party,",
+   "t": 40.722,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 41.222,
+   "line": 20
+  },
+  {
+   "w": "reporter",
+   "t": 41.282,
+   "line": 20
+  },
+  {
+   "w": "asked",
+   "t": 41.632,
+   "line": 20
+  },
+  {
+   "w": "me",
+   "t": 41.862,
+   "line": 20
+  },
+  {
+   "w": "one",
+   "t": 41.952,
+   "line": 20
+  },
+  {
+   "w": "question.",
+   "t": 42.132,
+   "line": 20
+  },
+  {
+   "w": "Are",
+   "t": 42.889,
+   "line": 21
+  },
+  {
+   "w": "you",
+   "t": 42.969,
+   "line": 21
+  },
+  {
+   "w": "happy?",
+   "t": 43.099,
+   "line": 21
+  },
+  {
+   "w": "I",
+   "t": 43.951,
+   "line": 22
+  },
+  {
+   "w": "opened",
+   "t": 44.041,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 44.271,
+   "line": 22
+  },
+  {
+   "w": "mouth",
+   "t": 44.371,
+   "line": 22
+  },
+  {
+   "w": "to",
+   "t": 44.631,
+   "line": 22
+  },
+  {
+   "w": "say",
+   "t": 44.731,
+   "line": 22
+  },
+  {
+   "w": "yes.",
+   "t": 44.921,
+   "line": 22
+  },
+  {
+   "w": "And",
+   "t": 45.592,
+   "line": 23
+  },
+  {
+   "w": "the",
+   "t": 45.682,
+   "line": 23
+  },
+  {
+   "w": "number",
+   "t": 45.742,
+   "line": 23
+  },
+  {
+   "w": "on",
+   "t": 45.932,
+   "line": 23
+  },
+  {
+   "w": "my",
+   "t": 46.022,
+   "line": 23
+  },
+  {
+   "w": "wrist",
+   "t": 46.152,
+   "line": 23
+  },
+  {
+   "w": "started",
+   "t": 46.422,
+   "line": 23
+  },
+  {
+   "w": "dropping.",
+   "t": 46.682,
+   "line": 23
+  },
+  {
+   "w": "Minus",
+   "t": 47.43,
+   "line": 24
+  },
+  {
+   "w": "ten.",
+   "t": 47.68,
+   "line": 24
+  },
+  {
+   "w": "Minus",
+   "t": 47.88,
+   "line": 24
+  },
+  {
+   "w": "ten.",
+   "t": 48.16,
+   "line": 24
+  },
+  {
+   "w": "Minus",
+   "t": 48.47,
+   "line": 24
+  },
+  {
+   "w": "ten.",
+   "t": 48.74,
+   "line": 24
+  },
+  {
+   "w": "What",
+   "t": 49.371,
+   "line": 25
+  },
+  {
+   "w": "would",
+   "t": 49.501,
+   "line": 25
+  },
+  {
+   "w": "you",
+   "t": 49.611,
+   "line": 25
+  },
+  {
+   "w": "have",
+   "t": 49.671,
+   "line": 25
+  },
+  {
+   "w": "said?",
+   "t": 49.771,
+   "line": 25
+  }
+ ],
+ "total": 51.738
+}
