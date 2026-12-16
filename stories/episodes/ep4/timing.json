@@ -1,0 +1,1097 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.135,
+   "text": "What if every plant you touched grew ten times bigger?"
+  },
+  {
+   "scene": "",
+   "start": 2.475,
+   "end": 5.049,
+   "text": "My name is Felix. My garden was the saddest one on the street."
+  },
+  {
+   "scene": "",
+   "start": 5.389,
+   "end": 6.871,
+   "text": "Everything I planted just wilted."
+  },
+  {
+   "scene": "",
+   "start": 7.211,
+   "end": 9.265,
+   "text": "Then one morning, I touched a tiny tomato plant."
+  },
+  {
+   "scene": "",
+   "start": 9.605,
+   "end": 10.858,
+   "text": "Whoosh! It shot up taller than me."
+  },
+  {
+   "scene": "",
+   "start": 11.198,
+   "end": 12.856,
+   "text": "The tomatoes were as big as beach balls."
+  },
+  {
+   "scene": "",
+   "start": 13.196,
+   "end": 14.453,
+   "text": "So I started touching everything."
+  },
+  {
+   "scene": "",
+   "start": 14.793,
+   "end": 16.806,
+   "text": "The sunflowers. The carrots. Even my little pumpkin."
+  },
+  {
+   "scene": "",
+   "start": 17.146,
+   "end": 19.103,
+   "text": "By Saturday, my pumpkin was bigger than our car."
+  },
+  {
+   "scene": "",
+   "start": 19.443,
+   "end": 20.886,
+   "text": "It won first prize at the town fair."
+  },
+  {
+   "scene": "",
+   "start": 21.226,
+   "end": 22.71,
+   "text": "I fed my whole school with one carrot."
+  },
+  {
+   "scene": "",
+   "start": 23.05,
+   "end": 24.364,
+   "text": "Everyone called me the Garden King."
+  },
+  {
+   "scene": "",
+   "start": 24.704,
+   "end": 26.143,
+   "text": "But then, I tripped on our front lawn."
+  },
+  {
+   "scene": "",
+   "start": 26.483,
+   "end": 28.049,
+   "text": "Both of my hands landed on the grass."
+  },
+  {
+   "scene": "",
+   "start": 28.389,
+   "end": 30.177,
+   "text": "The whole lawn shot up higher than our front door."
+  },
+  {
+   "scene": "",
+   "start": 30.517,
+   "end": 31.915,
+   "text": "Mom couldn't even find the front door."
+  },
+  {
+   "scene": "",
+   "start": 32.255,
+   "end": 33.744,
+   "text": "So I wore gloves, everywhere I went."
+  },
+  {
+   "scene": "",
+   "start": 34.084,
+   "end": 36.028,
+   "text": "No more giant plants. No more Garden King."
+  },
+  {
+   "scene": "",
+   "start": 36.368,
+   "end": 37.644,
+   "text": "Then came the driest summer ever."
+  },
+  {
+   "scene": "",
+   "start": 37.984,
+   "end": 39.634,
+   "text": "Every apple tree in town started to die."
+  },
+  {
+   "scene": "",
+   "start": 39.974,
+   "end": 41.428,
+   "text": "The farmers had nothing left to sell."
+  },
+  {
+   "scene": "",
+   "start": 41.768,
+   "end": 42.993,
+   "text": "They all turned and looked at me."
+  },
+  {
+   "scene": "",
+   "start": 43.443,
+   "end": 44.485,
+   "text": "I pulled off my gloves."
+  },
+  {
+   "scene": "",
+   "start": 44.825,
+   "end": 45.814,
+   "text": "And touched the first tree."
+  },
+  {
+   "scene": "",
+   "start": 46.514,
+   "end": 47.512,
+   "text": "Would you have taken them off?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.42,
+   "line": 0
+  },
+  {
+   "w": "plant",
+   "t": 0.65,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.89,
+   "line": 0
+  },
+  {
+   "w": "touched",
+   "t": 0.95,
+   "line": 0
+  },
+  {
+   "w": "grew",
+   "t": 1.21,
+   "line": 0
+  },
+  {
+   "w": "ten",
+   "t": 1.36,
+   "line": 0
+  },
+  {
+   "w": "times",
+   "t": 1.56,
+   "line": 0
+  },
+  {
+   "w": "bigger?",
+   "t": 1.84,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.475,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.565,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.755,
+   "line": 1
+  },
+  {
+   "w": "Felix.",
+   "t": 2.905,
+   "line": 1
+  },
+  {
+   "w": "My",
+   "t": 3.485,
+   "line": 1
+  },
+  {
+   "w": "garden",
+   "t": 3.605,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.905,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 3.995,
+   "line": 1
+  },
+  {
+   "w": "saddest",
+   "t": 4.065,
+   "line": 1
+  },
+  {
+   "w": "one",
+   "t": 4.405,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "t": 4.555,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.665,
+   "line": 1
+  },
+  {
+   "w": "street.",
+   "t": 4.725,
+   "line": 1
+  },
+  {
+   "w": "Everything",
+   "t": 5.389,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.729,
+   "line": 2
+  },
+  {
+   "w": "planted",
+   "t": 5.819,
+   "line": 2
+  },
+  {
+   "w": "just",
+   "t": 6.229,
+   "line": 2
+  },
+  {
+   "w": "wilted.",
+   "t": 6.459,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "t": 7.211,
+   "line": 3
+  },
+  {
+   "w": "one",
+   "t": 7.331,
+   "line": 3
+  },
+  {
+   "w": "morning,",
+   "t": 7.471,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 7.821,
+   "line": 3
+  },
+  {
+   "w": "touched",
+   "t": 7.911,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "t": 8.191,
+   "line": 3
+  },
+  {
+   "w": "tiny",
+   "t": 8.221,
+   "line": 3
+  },
+  {
+   "w": "tomato",
+   "t": 8.551,
+   "line": 3
+  },
+  {
+   "w": "plant.",
+   "t": 8.931,
+   "line": 3
+  },
+  {
+   "w": "Whoosh!",
+   "t": 9.605,
+   "line": 4
+  },
+  {
+   "w": "It",
+   "t": 9.855,
+   "line": 4
+  },
+  {
+   "w": "shot",
+   "t": 9.955,
+   "line": 4
+  },
+  {
+   "w": "up",
+   "t": 10.135,
+   "line": 4
+  },
+  {
+   "w": "taller",
+   "t": 10.235,
+   "line": 4
+  },
+  {
+   "w": "than",
+   "t": 10.515,
+   "line": 4
+  },
+  {
+   "w": "me.",
+   "t": 10.635,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "t": 11.198,
+   "line": 5
+  },
+  {
+   "w": "tomatoes",
+   "t": 11.258,
+   "line": 5
+  },
+  {
+   "w": "were",
+   "t": 11.768,
+   "line": 5
+  },
+  {
+   "w": "as",
+   "t": 11.858,
+   "line": 5
+  },
+  {
+   "w": "big",
+   "t": 11.968,
+   "line": 5
+  },
+  {
+   "w": "as",
+   "t": 12.128,
+   "line": 5
+  },
+  {
+   "w": "beach",
+   "t": 12.238,
+   "line": 5
+  },
+  {
+   "w": "balls.",
+   "t": 12.478,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "t": 13.196,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 13.286,
+   "line": 6
+  },
+  {
+   "w": "started",
+   "t": 13.336,
+   "line": 6
+  },
+  {
+   "w": "touching",
+   "t": 13.666,
+   "line": 6
+  },
+  {
+   "w": "everything.",
+   "t": 13.986,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "t": 14.793,
+   "line": 7
+  },
+  {
+   "w": "sunflowers.",
+   "t": 14.853,
+   "line": 7
+  },
+  {
+   "w": "The",
+   "t": 15.353,
+   "line": 7
+  },
+  {
+   "w": "carrots.",
+   "t": 15.413,
+   "line": 7
+  },
+  {
+   "w": "Even",
+   "t": 15.943,
+   "line": 7
+  },
+  {
+   "w": "my",
+   "t": 16.113,
+   "line": 7
+  },
+  {
+   "w": "little",
+   "t": 16.223,
+   "line": 7
+  },
+  {
+   "w": "pumpkin.",
+   "t": 16.373,
+   "line": 7
+  },
+  {
+   "w": "By",
+   "t": 17.146,
+   "line": 8
+  },
+  {
+   "w": "Saturday,",
+   "t": 17.226,
+   "line": 8
+  },
+  {
+   "w": "my",
+   "t": 17.666,
+   "line": 8
+  },
+  {
+   "w": "pumpkin",
+   "t": 17.826,
+   "line": 8
+  },
+  {
+   "w": "was",
+   "t": 18.176,
+   "line": 8
+  },
+  {
+   "w": "bigger",
+   "t": 18.296,
+   "line": 8
+  },
+  {
+   "w": "than",
+   "t": 18.546,
+   "line": 8
+  },
+  {
+   "w": "our",
+   "t": 18.646,
+   "line": 8
+  },
+  {
+   "w": "car.",
+   "t": 18.736,
+   "line": 8
+  },
+  {
+   "w": "It",
+   "t": 19.443,
+   "line": 9
+  },
+  {
+   "w": "won",
+   "t": 19.503,
+   "line": 9
+  },
+  {
+   "w": "first",
+   "t": 19.633,
+   "line": 9
+  },
+  {
+   "w": "prize",
+   "t": 19.883,
+   "line": 9
+  },
+  {
+   "w": "at",
+   "t": 20.203,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 20.263,
+   "line": 9
+  },
+  {
+   "w": "town",
+   "t": 20.323,
+   "line": 9
+  },
+  {
+   "w": "fair.",
+   "t": 20.563,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 21.226,
+   "line": 10
+  },
+  {
+   "w": "fed",
+   "t": 21.276,
+   "line": 10
+  },
+  {
+   "w": "my",
+   "t": 21.446,
+   "line": 10
+  },
+  {
+   "w": "whole",
+   "t": 21.566,
+   "line": 10
+  },
+  {
+   "w": "school",
+   "t": 21.766,
+   "line": 10
+  },
+  {
+   "w": "with",
+   "t": 22.036,
+   "line": 10
+  },
+  {
+   "w": "one",
+   "t": 22.146,
+   "line": 10
+  },
+  {
+   "w": "carrot.",
+   "t": 22.366,
+   "line": 10
+  },
+  {
+   "w": "Everyone",
+   "t": 23.05,
+   "line": 11
+  },
+  {
+   "w": "called",
+   "t": 23.401,
+   "line": 11
+  },
+  {
+   "w": "me",
+   "t": 23.62,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 23.71,
+   "line": 11
+  },
+  {
+   "w": "Garden",
+   "t": 23.77,
+   "line": 11
+  },
+  {
+   "w": "King.",
+   "t": 24.081,
+   "line": 11
+  },
+  {
+   "w": "But",
+   "t": 24.704,
+   "line": 12
+  },
+  {
+   "w": "then,",
+   "t": 24.794,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 25.074,
+   "line": 12
+  },
+  {
+   "w": "tripped",
+   "t": 25.174,
+   "line": 12
+  },
+  {
+   "w": "on",
+   "t": 25.454,
+   "line": 12
+  },
+  {
+   "w": "our",
+   "t": 25.524,
+   "line": 12
+  },
+  {
+   "w": "front",
+   "t": 25.594,
+   "line": 12
+  },
+  {
+   "w": "lawn.",
+   "t": 25.804,
+   "line": 12
+  },
+  {
+   "w": "Both",
+   "t": 26.483,
+   "line": 13
+  },
+  {
+   "w": "of",
+   "t": 26.643,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 26.703,
+   "line": 13
+  },
+  {
+   "w": "hands",
+   "t": 26.833,
+   "line": 13
+  },
+  {
+   "w": "landed",
+   "t": 27.163,
+   "line": 13
+  },
+  {
+   "w": "on",
+   "t": 27.513,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 27.603,
+   "line": 13
+  },
+  {
+   "w": "grass.",
+   "t": 27.663,
+   "line": 13
+  },
+  {
+   "w": "The",
+   "t": 28.389,
+   "line": 14
+  },
+  {
+   "w": "whole",
+   "t": 28.449,
+   "line": 14
+  },
+  {
+   "w": "lawn",
+   "t": 28.639,
+   "line": 14
+  },
+  {
+   "w": "shot",
+   "t": 28.879,
+   "line": 14
+  },
+  {
+   "w": "up",
+   "t": 29.099,
+   "line": 14
+  },
+  {
+   "w": "higher",
+   "t": 29.209,
+   "line": 14
+  },
+  {
+   "w": "than",
+   "t": 29.469,
+   "line": 14
+  },
+  {
+   "w": "our",
+   "t": 29.589,
+   "line": 14
+  },
+  {
+   "w": "front",
+   "t": 29.659,
+   "line": 14
+  },
+  {
+   "w": "door.",
+   "t": 29.879,
+   "line": 14
+  },
+  {
+   "w": "Mom",
+   "t": 30.517,
+   "line": 15
+  },
+  {
+   "w": "couldn't",
+   "t": 30.727,
+   "line": 15
+  },
+  {
+   "w": "even",
+   "t": 30.927,
+   "line": 15
+  },
+  {
+   "w": "find",
+   "t": 31.097,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 31.337,
+   "line": 15
+  },
+  {
+   "w": "front",
+   "t": 31.397,
+   "line": 15
+  },
+  {
+   "w": "door.",
+   "t": 31.607,
+   "line": 15
+  },
+  {
+   "w": "So",
+   "t": 32.255,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 32.365,
+   "line": 16
+  },
+  {
+   "w": "wore",
+   "t": 32.465,
+   "line": 16
+  },
+  {
+   "w": "gloves,",
+   "t": 32.625,
+   "line": 16
+  },
+  {
+   "w": "everywhere",
+   "t": 33.015,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 33.345,
+   "line": 16
+  },
+  {
+   "w": "went.",
+   "t": 33.445,
+   "line": 16
+  },
+  {
+   "w": "No",
+   "t": 34.084,
+   "line": 17
+  },
+  {
+   "w": "more",
+   "t": 34.214,
+   "line": 17
+  },
+  {
+   "w": "giant",
+   "t": 34.374,
+   "line": 17
+  },
+  {
+   "w": "plants.",
+   "t": 34.684,
+   "line": 17
+  },
+  {
+   "w": "No",
+   "t": 35.164,
+   "line": 17
+  },
+  {
+   "w": "more",
+   "t": 35.304,
+   "line": 17
+  },
+  {
+   "w": "Garden",
+   "t": 35.474,
+   "line": 17
+  },
+  {
+   "w": "King.",
+   "t": 35.744,
+   "line": 17
+  },
+  {
+   "w": "Then",
+   "t": 36.368,
+   "line": 18
+  },
+  {
+   "w": "came",
+   "t": 36.528,
+   "line": 18
+  },
+  {
+   "w": "the",
+   "t": 36.648,
+   "line": 18
+  },
+  {
+   "w": "driest",
+   "t": 36.708,
+   "line": 18
+  },
+  {
+   "w": "summer",
+   "t": 37.088,
+   "line": 18
+  },
+  {
+   "w": "ever.",
+   "t": 37.368,
+   "line": 18
+  },
+  {
+   "w": "Every",
+   "t": 37.984,
+   "line": 19
+  },
+  {
+   "w": "apple",
+   "t": 38.164,
+   "line": 19
+  },
+  {
+   "w": "tree",
+   "t": 38.424,
+   "line": 19
+  },
+  {
+   "w": "in",
+   "t": 38.604,
+   "line": 19
+  },
+  {
+   "w": "town",
+   "t": 38.694,
+   "line": 19
+  },
+  {
+   "w": "started",
+   "t": 38.964,
+   "line": 19
+  },
+  {
+   "w": "to",
+   "t": 39.234,
+   "line": 19
+  },
+  {
+   "w": "die.",
+   "t": 39.304,
+   "line": 19
+  },
+  {
+   "w": "The",
+   "t": 39.974,
+   "line": 20
+  },
+  {
+   "w": "farmers",
+   "t": 40.034,
+   "line": 20
+  },
+  {
+   "w": "had",
+   "t": 40.414,
+   "line": 20
+  },
+  {
+   "w": "nothing",
+   "t": 40.554,
+   "line": 20
+  },
+  {
+   "w": "left",
+   "t": 40.844,
+   "line": 20
+  },
+  {
+   "w": "to",
+   "t": 41.034,
+   "line": 20
+  },
+  {
+   "w": "sell.",
+   "t": 41.124,
+   "line": 20
+  },
+  {
+   "w": "They",
+   "t": 41.768,
+   "line": 21
+  },
+  {
+   "w": "all",
+   "t": 41.878,
+   "line": 21
+  },
+  {
+   "w": "turned",
+   "t": 42.038,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 42.388,
+   "line": 21
+  },
+  {
+   "w": "looked",
+   "t": 42.488,
+   "line": 21
+  },
+  {
+   "w": "at",
+   "t": 42.688,
+   "line": 21
+  },
+  {
+   "w": "me.",
+   "t": 42.788,
+   "line": 21
+  },
+  {
+   "w": "I",
+   "t": 43.443,
+   "line": 22
+  },
+  {
+   "w": "pulled",
+   "t": 43.513,
+   "line": 22
+  },
+  {
+   "w": "off",
+   "t": 43.763,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 43.903,
+   "line": 22
+  },
+  {
+   "w": "gloves.",
+   "t": 44.053,
+   "line": 22
+  },
+  {
+   "w": "And",
+   "t": 44.825,
+   "line": 23
+  },
+  {
+   "w": "touched",
+   "t": 44.935,
+   "line": 23
+  },
+  {
+   "w": "the",
+   "t": 45.135,
+   "line": 23
+  },
+  {
+   "w": "first",
+   "t": 45.215,
+   "line": 23
+  },
+  {
+   "w": "tree.",
+   "t": 45.475,
+   "line": 23
+  },
+  {
+   "w": "Would",
+   "t": 46.514,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 46.624,
+   "line": 24
+  },
+  {
+   "w": "have",
+   "t": 46.704,
+   "line": 24
+  },
+  {
+   "w": "taken",
+   "t": 46.794,
+   "line": 24
+  },
+  {
+   "w": "them",
+   "t": 47.114,
+   "line": 24
+  },
+  {
+   "w": "off?",
+   "t": 47.224,
+   "line": 24
+  }
+ ],
+ "total": 49.112
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "shot": "town_open",
+  "start": 0,
+  "end": 0.89,
+  "f0": 0,
+  "f1": 27,
+  "line": 0
+ },
+ {
+  "shot": "hook_grow",
+  "start": 0.89,
+  "end": 2.375,
+  "f0": 27,
+  "f1": 71,
+  "line": 0
+ },
+ {
+  "shot": "felix_intro",
+  "start": 2.375,
+  "end": 3.425,
+  "f0": 71,
+  "f1": 103,
+  "line": 1
+ },
+ {
+  "shot": "sad_garden",
+  "start": 3.425,
+  "end": 5.289,
+  "f0": 103,
+  "f1": 159,
+  "line": 1
+ },
+ {
+  "shot": "wilt_close",
+  "start": 5.289,
+  "end": 7.111,
+  "f0": 159,
+  "f1": 213,
+  "line": 2
+ },
+ {
+  "shot": "morning_walk",
+  "start": 7.111,
+  "end": 7.761,
+  "f0": 213,
+  "f1": 233,
+  "line": 3
+ },
+ {
+  "shot": "touch_tomato",
+  "start": 7.761,
+  "end": 9.505,
+  "f0": 233,
+  "f1": 285,
+  "line": 3
+ },
+ {
+  "shot": "tomato_grow",
+  "start": 9.505,
+  "end": 11.098,
+  "f0": 285,
+  "f1": 333,
+  "line": 4
+ },
+ {
+  "shot": "big_tomato",
+  "start": 11.098,
+  "end": 13.096,
+  "f0": 333,
+  "f1": 393,
+  "line": 5
+ },
+ {
+  "shot": "touch_run",
+  "start": 13.096,
+  "end": 14.693,
+  "f0": 393,
+  "f1": 441,
+  "line": 6
+ },
+ {
+  "shot": "sunflowers",
+  "start": 14.693,
+  "end": 15.293,
+  "f0": 441,
+  "f1": 459,
+  "line": 7
+ },
+ {
+  "shot": "carrots",
+  "start": 15.293,
+  "end": 15.883,
+  "f0": 459,
+  "f1": 476,
+  "line": 7
+ },
+ {
+  "shot": "pumpkin_touch",
+  "start": 15.883,
+  "end": 17.046,
+  "f0": 476,
+  "f1": 511,
+  "line": 7
+ },
+ {
+  "shot": "pumpkin_top",
+  "start": 17.046,
+  "end": 18.236,
+  "f0": 511,
+  "f1": 547,
+  "line": 8
+ },
+ {
+  "shot": "pumpkin_car",
+  "start": 18.236,
+  "end": 19.343,
+  "f0": 547,
+  "f1": 580,
+  "line": 8
+ },
+ {
+  "shot": "fair_prize",
+  "start": 19.343,
+  "end": 21.126,
+  "f0": 580,
+  "f1": 634,
+  "line": 9
+ },
+ {
+  "shot": "carrot_school",
+  "start": 21.126,
+  "end": 21.976,
+  "f0": 634,
+  "f1": 659,
+  "line": 10
+ },
+ {
+  "shot": "kids_eat",
+  "start": 21.976,
+  "end": 22.95,
+  "f0": 659,
+  "f1": 689,
+  "line": 10
+ },
+ {
+  "shot": "garden_king",
+  "start": 22.95,
+  "end": 24.604,
+  "f0": 689,
+  "f1": 738,
+  "line": 11
+ },
+ {
+  "shot": "trip",
+  "start": 24.604,
+  "end": 26.383,
+  "f0": 738,
+  "f1": 791,
+  "line": 12
+ },
+ {
+  "shot": "hands_grass",
+  "start": 26.383,
+  "end": 28.289,
+  "f0": 791,
+  "f1": 849,
+  "line": 13
+ },
+ {
+  "shot": "lawn_up",
+  "start": 28.289,
+  "end": 29.149,
+  "f0": 849,
+  "f1": 874,
+  "line": 14
+ },
+ {
+  "shot": "lawn_door",
+  "start": 29.149,
+  "end": 30.417,
+  "f0": 874,
+  "f1": 913,
+  "line": 14
+ },
+ {
+  "shot": "mom_lost",
+  "start": 30.417,
+  "end": 32.155,
+  "f0": 913,
+  "f1": 965,
+  "line": 15
+ },
+ {
+  "shot": "gloves",
+  "start": 32.155,
+  "end": 32.955,
+  "f0": 965,
+  "f1": 989,
+  "line": 16
+ },
+ {
+  "shot": "gloves_school",
+  "start": 32.955,
+  "end": 33.984,
+  "f0": 989,
+  "f1": 1020,
+  "line": 16
+ },
+ {
+  "shot": "no_giant",
+  "start": 33.984,
+  "end": 35.104,
+  "f0": 1020,
+  "f1": 1053,
+  "line": 17
+ },
+ {
+  "shot": "no_king",
+  "start": 35.104,
+  "end": 36.268,
+  "f0": 1053,
+  "f1": 1088,
+  "line": 17
+ },
+ {
+  "shot": "dry_summer",
+  "start": 36.268,
+  "end": 37.884,
+  "f0": 1088,
+  "f1": 1137,
+  "line": 18
+ },
+ {
+  "shot": "orchard_dying",
+  "start": 37.884,
+  "end": 39.874,
+  "f0": 1137,
+  "f1": 1196,
+  "line": 19
+ },
+ {
+  "shot": "farmers_sad",
+  "start": 39.874,
+  "end": 41.668,
+  "f0": 1196,
+  "f1": 1250,
+  "line": 20
+ },
+ {
+  "shot": "farmers_look",
+  "start": 41.668,
+  "end": 43.343,
+  "f0": 1250,
+  "f1": 1300,
+  "line": 21
+ },
+ {
+  "shot": "gloves_off",
+  "start": 43.343,
+  "end": 44.725,
+  "f0": 1300,
+  "f1": 1342,
+  "line": 22
+ },
+ {
+  "shot": "touch_tree",
+  "start": 44.725,
+  "end": 45.415,
+  "f0": 1342,
+  "f1": 1362,
+  "line": 23
+ },
+ {
+  "shot": "tree_giant",
+  "start": 45.415,
+  "end": 46.414,
+  "f0": 1362,
+  "f1": 1392,
+  "line": 23
+ },
+ {
+  "shot": "felix_ask",
+  "start": 46.414,
+  "end": 49.112,
+  "f0": 1392,
+  "f1": 1473,
+  "line": 24
+ }
+]

@@ -1,0 +1,18 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "boing", "shot": "hook_grow", "offset": 0.32},
+  {"type": "ding", "word": "touched", "shot": "touch_tomato", "gain": 0.4},
+  {"type": "boing", "shot": "tomato_grow", "offset": 0.04},
+  {"type": "ding", "shot": "touch_run", "offset": 0.3, "gain": 0.3},
+  {"type": "ding", "shot": "touch_run", "offset": 0.9, "gain": 0.3},
+  {"type": "boing", "shot": "sunflowers", "offset": 0.02},
+  {"type": "boing", "shot": "carrots", "offset": 0.02},
+  {"type": "ding", "word": "pumpkin", "shot": "pumpkin_touch", "gain": 0.4},
+  {"type": "ding", "word": "first", "shot": "fair_prize", "gain": 0.5},
+  {"type": "ding", "word": "king", "occ": 0, "gain": 0.45},
+  {"type": "buzzer", "word": "tripped", "gain": 0.3},
+  {"type": "boom", "word": "shot", "shot": "lawn_up", "gain": 0.35},
+  {"type": "buzzer", "word": "giant", "shot": "no_giant", "gain": 0.25},
+  {"type": "ding", "word": "touched", "shot": "touch_tree", "gain": 0.55},
+  {"type": "boom", "shot": "tree_giant", "offset": 0.02, "gain": 0.45}
+ ]}
