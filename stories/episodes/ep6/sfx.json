@@ -1,0 +1,19 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "poof", "word": "yawned", "shot": "hook_yawn", "gain": 0.5},
+  {"type": "poof", "word": "yawn", "shot": "nora_yawn", "gain": 0.5},
+  {"type": "poof", "word": "yawned", "shot": "math_test", "gain": 0.5},
+  {"type": "boing", "word": "snoring", "gain": 0.35},
+  {"type": "poof", "word": "yawned", "shot": "dinner_yawn", "gain": 0.5},
+  {"type": "poof", "word": "yawn", "shot": "tested_yawn", "gain": 0.5},
+  {"type": "poof", "word": "yawn", "shot": "yawn_at_max", "gain": 0.5},
+  {"type": "ding", "word": "paid", "gain": 0.45},
+  {"type": "ticks", "shot": "saved_500"},
+  {"type": "ding", "word": "queen", "occ": 0, "gain": 0.45},
+  {"type": "poof", "word": "yawned", "shot": "stage_yawn", "gain": 0.5},
+  {"type": "buzzer", "word": "nobody", "gain": 0.25},
+  {"type": "boom", "shot": "storm", "offset": 0.35, "gain": 0.35},
+  {"type": "boom", "shot": "max_scared", "offset": 0.25, "gain": 0.25},
+  {"type": "poof", "word": "yawn", "shot": "biggest_yawn", "gain": 0.6},
+  {"type": "ding", "word": "superpower", "gain": 0.45}
+ ]}

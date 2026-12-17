@@ -6,7 +6,7 @@ export { rng, clamp, smooth, ease, lerp, canvasTex, box, cyl, sphere, mat };
 export const SKIN = { light: '#f3cfa6', tan: '#e0ac7e', brown: '#b07a4f', dark: '#7a4a2c' };
 
 // ---------- faces ----------
-// expressions: smile, happy, talkA, talkB, shock, sad, angry, nervous, determined, smug, blink, sleep, chew
+// expressions: smile, happy, talkA, talkB, shock, sad, angry, nervous, determined, smug, blink, sleep, chew, yawn, dream
 export function drawFace2(x, w, h, k, o = {}) {
   x.clearRect(0, 0, w, h);
   const ink = '#1b1416', L = w * .32, R = w * .68, ey = h * .43;
@@ -20,7 +20,7 @@ export function drawFace2(x, w, h, k, o = {}) {
   x.lineCap = 'round';
   const my = h * .7;
   switch (k) {
-    case 'blink': case 'sleep': brow(L - 34, ey - 62, L + 30, ey - 64); brow(R - 30, ey - 64, R + 34, ey - 62); x.strokeStyle = ink; x.lineWidth = 12; x.beginPath(); x.arc(L, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); x.beginPath(); x.arc(R, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); break;
+    case 'blink': case 'sleep': case 'dream': case 'yawn': brow(L - 34, ey - 62, L + 30, ey - 64); brow(R - 30, ey - 64, R + 34, ey - 62); x.strokeStyle = ink; x.lineWidth = 12; x.beginPath(); x.arc(L, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); x.beginPath(); x.arc(R, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); break;
     case 'shock': eye(L, ey, 30, 44); eye(R, ey, 30, 44); brow(L - 34, ey - 88, L + 30, ey - 100); brow(R - 30, ey - 100, R + 34, ey - 88); break;
     case 'sad': eye(L, ey + 6, 26, 34); eye(R, ey + 6, 26, 34); brow(L - 34, ey - 50, L + 30, ey - 70); brow(R - 30, ey - 70, R + 34, ey - 50); break;
     case 'angry': eye(L, ey + 6, 26, 32); eye(R, ey + 6, 26, 32); brow(L - 36, ey - 70, L + 32, ey - 44, 18); brow(R - 32, ey - 44, R + 36, ey - 70, 18); break;
@@ -40,6 +40,7 @@ export function drawFace2(x, w, h, k, o = {}) {
     case 'determined': x.beginPath(); x.moveTo(w / 2 - 40, my); x.lineTo(w / 2 + 40, my - 4); x.stroke(); break;
     case 'smug': x.beginPath(); x.moveTo(w / 2 - 40, my); x.quadraticCurveTo(w / 2 + 10, my + 18, w / 2 + 50, my - 18); x.stroke(); break;
     case 'sleep': x.beginPath(); x.moveTo(w / 2 - 20, my); x.lineTo(w / 2 + 20, my); x.stroke(); break;
+    case 'yawn': x.fillStyle = '#5a1a22'; x.beginPath(); x.ellipse(w / 2, my, 50, 74, 0, 0, 7); x.fill(); x.fillStyle = '#e8607a'; x.beginPath(); x.ellipse(w / 2, my + 44, 30, 20, 0, 0, 7); x.fill(); break;
     default: x.beginPath(); x.arc(w / 2, my - 34, 52, .22 * Math.PI, .78 * Math.PI); x.stroke();
   }
   if (o.blush) { x.fillStyle = 'rgba(255,110,130,.35)'; x.beginPath(); x.ellipse(L - 30, my - 30, 34, 18, 0, 0, 7); x.fill(); x.beginPath(); x.ellipse(R + 30, my - 30, 34, 18, 0, 0, 7); x.fill(); }

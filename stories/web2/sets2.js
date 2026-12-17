@@ -62,17 +62,19 @@ export function town(c) {
   return { g, L };
 }
 
-export function bedroom(c) {
-  const { scene } = c; scene.background = new THREE.Color('#bfe9ff');
-  const sh = K.shell({ w: 26, d: 22, h: 13, wall: '#9fd8f2', floor: '#e0b07a', floorMap: K.plankTex('#e0b07a'), window: [-5, 7, 8, 5.5] }); scene.add(sh);
-  const L = K.interiorLook(scene, { focus: [2, 0, -3], kx: -14, kz: -30, key: 2.2, hemi: 1.0 });
+// o.night: dark blue night window, warm lamp light
+export function bedroom(c, o = {}) {
+  const { scene } = c, night = !!o.night; scene.background = new THREE.Color(night ? '#1a2350' : '#bfe9ff');
+  const sh = K.shell({ w: 26, d: 22, h: 13, wall: '#9fd8f2', floor: '#e0b07a', floorMap: K.plankTex('#e0b07a'), window: night ? [6, 8.6, 7, 4] : [-5, 7, 8, 5.5], ...(night ? { winTop: '#0b1238', winBot: '#2c3f80' } : {}) }); scene.add(sh);
+  const L = K.interiorLook(scene, night ? { focus: [2, 0, -3], kx: -14, kz: -30, key: 1.1, hemi: .6, keyColor: '#ffd9a8', sky: '#aab4e8', gnd: '#8a6a50' } : { focus: [2, 0, -3], kx: -14, kz: -30, key: 2.2, hemi: 1.0 });
+  if (night) { const pl = new THREE.PointLight('#ffc070', 55, 30, 1.4); pl.position.set(1.2, 6.5, -7.5); scene.add(pl); L.lamp = pl; }
   const b = bed1('#ff8a65'); b.position.set(6, 0, -5); scene.add(b);
   const ns = box(3, 3, 3, mat('#ffffff'), .15); ns.position.set(1.2, 1.5, -9); scene.add(ns);
   const lamp = cyl(.9, 1.2, 1.4, mat('#ffe082', { emissive: '#ffd54f', ei: .4 }), 20); lamp.position.set(1.2, 4.3, -9); scene.add(lamp);
   const rug = new THREE.Mesh(new THREE.CircleGeometry(5, 40), mat('#ffd54f', { rough: 1 })); rug.rotation.x = -Math.PI / 2; rug.position.set(-3, .03, 2); rug.receiveShadow = true; scene.add(rug);
   const shelf = box(8, .4, 2, mat('#ffffff')); shelf.position.set(-11.5 + 4.2, 8.5, -10); scene.add(shelf);
   const toys = ['#ef5350', '#42a5f5', '#66bb6a', '#ffca28']; toys.forEach((cc, i) => { const t = box(1, 1.2, 1, mat(cc), .2); t.position.set(-10.6 + i * 1.8, 9.3, -10); scene.add(t); });
-  const poster = K.sign('GO BIG', 4, 2.4, { bg: '#7c4dff', size: 120 }); poster.position.set(9, 8.5, -10.7); scene.add(poster);
+  const poster = K.sign('GO BIG', 4, 2.4, { bg: '#7c4dff', size: 120 }); poster.position.set(night ? -5 : 9, 8.5, -10.7); scene.add(poster);
   return { L, bed: b };
 }
 
