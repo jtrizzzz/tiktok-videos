@@ -85,12 +85,16 @@ def boing(at, g=.25):
 def boom(at, g=.6):
     n = int(1.8 * SR); a = np.arange(n) / SR; place(fx, np.sin(2 * np.pi * (45 * a)) * np.exp(-a / .5) + lp(rng.standard_normal(n), 250) * np.exp(-a / .2) * .5, at, g)
 
+def poof(at, g=.45):
+    n = int(.32 * SR); a = np.arange(n) / SR; f = 300 + 1500 * (a / .32) ** .6
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-a / .09); nz = bp(rng.standard_normal(n), 1500, 7000) * np.exp(-a / .05)
+    place(fx, (.7 * tone + .5 * nz) * np.minimum(1, a / .003), at, g)
 for s in SG[1:]: whoosh(s['start'] - .12)
 # episode sound events from sfx.json:
 #  {"type": "ding|buzzer|boing|click|scratch|boom|ticks|clicks", "word": "plus", "occ": "all" or index, "shot": "name", "offset": 0, "gain": 0.5}
 #  word events fire at that word's time (limited to the shot's time range if "shot" is given);
 #  shot-only events fire at shot start + offset; "ticks" and "clicks" fill the whole shot.
-FX = {'ding': ding, 'buzzer': buzzer, 'boing': boing, 'click': click, 'scratch': scratch, 'boom': boom}
+FX = {'poof': poof, 'ding': ding, 'buzzer': buzzer, 'boing': boing, 'click': click, 'scratch': scratch, 'boom': boom}
 for e in CFG.get('events', []):
     s = shot(e['shot']) if e.get('shot') else None
     g = e.get('gain')

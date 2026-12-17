@@ -1,0 +1,1244 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.564,
+   "text": "What if every time you sneezed, you teleported somewhere new?"
+  },
+  {
+   "scene": "",
+   "start": 2.904,
+   "end": 5.218,
+   "text": "My name is Ruby, and I sneeze more than anyone I know."
+  },
+  {
+   "scene": "",
+   "start": 5.558,
+   "end": 7.382,
+   "text": "One morning, I sneezed at the breakfast table."
+  },
+  {
+   "scene": "",
+   "start": 7.722,
+   "end": 9.496,
+   "text": "Achoo! Suddenly, I was standing on the school roof."
+  },
+  {
+   "scene": "",
+   "start": 9.836,
+   "end": 11.441,
+   "text": "One more sneeze, and I was back at breakfast."
+  },
+  {
+   "scene": "",
+   "start": 11.781,
+   "end": 12.774,
+   "text": "Mom dropped her spoon."
+  },
+  {
+   "scene": "",
+   "start": 13.114,
+   "end": 14.705,
+   "text": "So I grabbed the pepper and started testing."
+  },
+  {
+   "scene": "",
+   "start": 15.045,
+   "end": 16.473,
+   "text": "One sneeze took me to the food court."
+  },
+  {
+   "scene": "",
+   "start": 16.813,
+   "end": 18.397,
+   "text": "The next one dropped me right into a pool!"
+  },
+  {
+   "scene": "",
+   "start": 18.737,
+   "end": 19.84,
+   "text": "Then I figured out the secret."
+  },
+  {
+   "scene": "",
+   "start": 20.18,
+   "end": 22.527,
+   "text": "If I pictured a place really hard, the sneeze took me there."
+  },
+  {
+   "scene": "",
+   "start": 22.867,
+   "end": 24.171,
+   "text": "I was never late for school again."
+  },
+  {
+   "scene": "",
+   "start": 24.511,
+   "end": 26.598,
+   "text": "I took Grandpa hot soup across town in one sneeze."
+  },
+  {
+   "scene": "",
+   "start": 26.938,
+   "end": 28.67,
+   "text": "Everyone started calling me Ruby the Rocket."
+  },
+  {
+   "scene": "",
+   "start": 29.01,
+   "end": 30.404,
+   "text": "But then, allergy season came."
+  },
+  {
+   "scene": "",
+   "start": 30.744,
+   "end": 32.226,
+   "text": "I sneezed fifty times in one day."
+  },
+  {
+   "scene": "",
+   "start": 32.566,
+   "end": 34.376,
+   "text": "I landed in a tree, in the road, and on a stage."
+  },
+  {
+   "scene": "",
+   "start": 34.716,
+   "end": 36.012,
+   "text": "I never knew where I'd land next."
+  },
+  {
+   "scene": "",
+   "start": 36.352,
+   "end": 38.304,
+   "text": "So I stayed home, with a clothespin on my nose."
+  },
+  {
+   "scene": "",
+   "start": 38.644,
+   "end": 40.735,
+   "text": "No more teleporting. No more Ruby the Rocket."
+  },
+  {
+   "scene": "",
+   "start": 41.075,
+   "end": 43.075,
+   "text": "Then my little brother Leo got lost at the town fair."
+  },
+  {
+   "scene": "",
+   "start": 43.415,
+   "end": 45.052,
+   "text": "Mom called me. She couldn't find him anywhere."
+  },
+  {
+   "scene": "",
+   "start": 45.392,
+   "end": 46.447,
+   "text": "I pulled off the clothespin."
+  },
+  {
+   "scene": "",
+   "start": 46.787,
+   "end": 48.273,
+   "text": "I pictured Leo as hard as I could."
+  },
+  {
+   "scene": "",
+   "start": 48.613,
+   "end": 49.258,
+   "text": "And sneezed."
+  },
+  {
+   "scene": "",
+   "start": 49.758,
+   "end": 51.12,
+   "text": "Leo looked up, and there I was."
+  },
+  {
+   "scene": "",
+   "start": 51.57,
+   "end": 52.665,
+   "text": "Where would your sneeze take you?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.28,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.39,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.499,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.828,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.937,
+   "line": 0
+  },
+  {
+   "w": "sneezed,",
+   "t": 1.047,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.397,
+   "line": 0
+  },
+  {
+   "w": "teleported",
+   "t": 1.507,
+   "line": 0
+  },
+  {
+   "w": "somewhere",
+   "t": 1.945,
+   "line": 0
+  },
+  {
+   "w": "new?",
+   "t": 2.273,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.904,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.984,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 3.184,
+   "line": 1
+  },
+  {
+   "w": "Ruby,",
+   "t": 3.314,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.804,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.914,
+   "line": 1
+  },
+  {
+   "w": "sneeze",
+   "t": 3.984,
+   "line": 1
+  },
+  {
+   "w": "more",
+   "t": 4.334,
+   "line": 1
+  },
+  {
+   "w": "than",
+   "t": 4.474,
+   "line": 1
+  },
+  {
+   "w": "anyone",
+   "t": 4.574,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 4.844,
+   "line": 1
+  },
+  {
+   "w": "know.",
+   "t": 4.924,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.558,
+   "line": 2
+  },
+  {
+   "w": "morning,",
+   "t": 5.708,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.048,
+   "line": 2
+  },
+  {
+   "w": "sneezed",
+   "t": 6.158,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 6.578,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.638,
+   "line": 2
+  },
+  {
+   "w": "breakfast",
+   "t": 6.708,
+   "line": 2
+  },
+  {
+   "w": "table.",
+   "t": 7.068,
+   "line": 2
+  },
+  {
+   "w": "Achoo!",
+   "t": 7.722,
+   "line": 3
+  },
+  {
+   "w": "Suddenly,",
+   "t": 8.042,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 8.372,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "t": 8.432,
+   "line": 3
+  },
+  {
+   "w": "standing",
+   "t": 8.522,
+   "line": 3
+  },
+  {
+   "w": "on",
+   "t": 8.822,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.892,
+   "line": 3
+  },
+  {
+   "w": "school",
+   "t": 8.952,
+   "line": 3
+  },
+  {
+   "w": "roof.",
+   "t": 9.222,
+   "line": 3
+  },
+  {
+   "w": "One",
+   "t": 9.836,
+   "line": 4
+  },
+  {
+   "w": "more",
+   "t": 9.936,
+   "line": 4
+  },
+  {
+   "w": "sneeze,",
+   "t": 10.056,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 10.476,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 10.566,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "t": 10.626,
+   "line": 4
+  },
+  {
+   "w": "back",
+   "t": 10.736,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "t": 10.926,
+   "line": 4
+  },
+  {
+   "w": "breakfast.",
+   "t": 11.006,
+   "line": 4
+  },
+  {
+   "w": "Mom",
+   "t": 11.781,
+   "line": 5
+  },
+  {
+   "w": "dropped",
+   "t": 12.011,
+   "line": 5
+  },
+  {
+   "w": "her",
+   "t": 12.261,
+   "line": 5
+  },
+  {
+   "w": "spoon.",
+   "t": 12.331,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "t": 13.114,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 13.224,
+   "line": 6
+  },
+  {
+   "w": "grabbed",
+   "t": 13.304,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 13.574,
+   "line": 6
+  },
+  {
+   "w": "pepper",
+   "t": 13.644,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "t": 13.964,
+   "line": 6
+  },
+  {
+   "w": "started",
+   "t": 14.074,
+   "line": 6
+  },
+  {
+   "w": "testing.",
+   "t": 14.324,
+   "line": 6
+  },
+  {
+   "w": "One",
+   "t": 15.045,
+   "line": 7
+  },
+  {
+   "w": "sneeze",
+   "t": 15.215,
+   "line": 7
+  },
+  {
+   "w": "took",
+   "t": 15.575,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "t": 15.725,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "t": 15.825,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 15.885,
+   "line": 7
+  },
+  {
+   "w": "food",
+   "t": 15.945,
+   "line": 7
+  },
+  {
+   "w": "court.",
+   "t": 16.165,
+   "line": 7
+  },
+  {
+   "w": "The",
+   "t": 16.813,
+   "line": 8
+  },
+  {
+   "w": "next",
+   "t": 16.873,
+   "line": 8
+  },
+  {
+   "w": "one",
+   "t": 17.063,
+   "line": 8
+  },
+  {
+   "w": "dropped",
+   "t": 17.223,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 17.483,
+   "line": 8
+  },
+  {
+   "w": "right",
+   "t": 17.593,
+   "line": 8
+  },
+  {
+   "w": "into",
+   "t": 17.813,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "t": 17.973,
+   "line": 8
+  },
+  {
+   "w": "pool!",
+   "t": 18.023,
+   "line": 8
+  },
+  {
+   "w": "Then",
+   "t": 18.737,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 18.827,
+   "line": 9
+  },
+  {
+   "w": "figured",
+   "t": 18.917,
+   "line": 9
+  },
+  {
+   "w": "out",
+   "t": 19.237,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 19.347,
+   "line": 9
+  },
+  {
+   "w": "secret.",
+   "t": 19.407,
+   "line": 9
+  },
+  {
+   "w": "If",
+   "t": 20.18,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 20.24,
+   "line": 10
+  },
+  {
+   "w": "pictured",
+   "t": 20.34,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 20.65,
+   "line": 10
+  },
+  {
+   "w": "place",
+   "t": 20.69,
+   "line": 10
+  },
+  {
+   "w": "really",
+   "t": 20.94,
+   "line": 10
+  },
+  {
+   "w": "hard,",
+   "t": 21.17,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 21.62,
+   "line": 10
+  },
+  {
+   "w": "sneeze",
+   "t": 21.68,
+   "line": 10
+  },
+  {
+   "w": "took",
+   "t": 22.04,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 22.19,
+   "line": 10
+  },
+  {
+   "w": "there.",
+   "t": 22.29,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 22.867,
+   "line": 11
+  },
+  {
+   "w": "was",
+   "t": 22.917,
+   "line": 11
+  },
+  {
+   "w": "never",
+   "t": 23.037,
+   "line": 11
+  },
+  {
+   "w": "late",
+   "t": 23.267,
+   "line": 11
+  },
+  {
+   "w": "for",
+   "t": 23.487,
+   "line": 11
+  },
+  {
+   "w": "school",
+   "t": 23.597,
+   "line": 11
+  },
+  {
+   "w": "again.",
+   "t": 23.857,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 24.511,
+   "line": 12
+  },
+  {
+   "w": "took",
+   "t": 24.551,
+   "line": 12
+  },
+  {
+   "w": "Grandpa",
+   "t": 24.691,
+   "line": 12
+  },
+  {
+   "w": "hot",
+   "t": 25.091,
+   "line": 12
+  },
+  {
+   "w": "soup",
+   "t": 25.291,
+   "line": 12
+  },
+  {
+   "w": "across",
+   "t": 25.451,
+   "line": 12
+  },
+  {
+   "w": "town",
+   "t": 25.711,
+   "line": 12
+  },
+  {
+   "w": "in",
+   "t": 25.951,
+   "line": 12
+  },
+  {
+   "w": "one",
+   "t": 26.051,
+   "line": 12
+  },
+  {
+   "w": "sneeze.",
+   "t": 26.191,
+   "line": 12
+  },
+  {
+   "w": "Everyone",
+   "t": 26.938,
+   "line": 13
+  },
+  {
+   "w": "started",
+   "t": 27.288,
+   "line": 13
+  },
+  {
+   "w": "calling",
+   "t": 27.568,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 27.818,
+   "line": 13
+  },
+  {
+   "w": "Ruby",
+   "t": 27.938,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 28.208,
+   "line": 13
+  },
+  {
+   "w": "Rocket.",
+   "t": 28.298,
+   "line": 13
+  },
+  {
+   "w": "But",
+   "t": 29.01,
+   "line": 14
+  },
+  {
+   "w": "then,",
+   "t": 29.1,
+   "line": 14
+  },
+  {
+   "w": "allergy",
+   "t": 29.32,
+   "line": 14
+  },
+  {
+   "w": "season",
+   "t": 29.76,
+   "line": 14
+  },
+  {
+   "w": "came.",
+   "t": 30.09,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 30.744,
+   "line": 15
+  },
+  {
+   "w": "sneezed",
+   "t": 30.794,
+   "line": 15
+  },
+  {
+   "w": "fifty",
+   "t": 31.134,
+   "line": 15
+  },
+  {
+   "w": "times",
+   "t": 31.364,
+   "line": 15
+  },
+  {
+   "w": "in",
+   "t": 31.704,
+   "line": 15
+  },
+  {
+   "w": "one",
+   "t": 31.824,
+   "line": 15
+  },
+  {
+   "w": "day.",
+   "t": 31.994,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 32.566,
+   "line": 16
+  },
+  {
+   "w": "landed",
+   "t": 32.626,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 32.896,
+   "line": 16
+  },
+  {
+   "w": "a",
+   "t": 32.966,
+   "line": 16
+  },
+  {
+   "w": "tree,",
+   "t": 33.006,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 33.296,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 33.356,
+   "line": 16
+  },
+  {
+   "w": "road,",
+   "t": 33.436,
+   "line": 16
+  },
+  {
+   "w": "and",
+   "t": 33.696,
+   "line": 16
+  },
+  {
+   "w": "on",
+   "t": 33.836,
+   "line": 16
+  },
+  {
+   "w": "a",
+   "t": 33.896,
+   "line": 16
+  },
+  {
+   "w": "stage.",
+   "t": 33.926,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 34.716,
+   "line": 17
+  },
+  {
+   "w": "never",
+   "t": 34.766,
+   "line": 17
+  },
+  {
+   "w": "knew",
+   "t": 34.966,
+   "line": 17
+  },
+  {
+   "w": "where",
+   "t": 35.146,
+   "line": 17
+  },
+  {
+   "w": "I'd",
+   "t": 35.276,
+   "line": 17
+  },
+  {
+   "w": "land",
+   "t": 35.396,
+   "line": 17
+  },
+  {
+   "w": "next.",
+   "t": 35.656,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 36.382,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 36.512,
+   "line": 18
+  },
+  {
+   "w": "stayed",
+   "t": 36.642,
+   "line": 18
+  },
+  {
+   "w": "home,",
+   "t": 36.772,
+   "line": 18
+  },
+  {
+   "w": "with",
+   "t": 37.058,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 37.188,
+   "line": 18
+  },
+  {
+   "w": "clothespin",
+   "t": 37.318,
+   "line": 18
+  },
+  {
+   "w": "on",
+   "t": 37.708,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 37.838,
+   "line": 18
+  },
+  {
+   "w": "nose.",
+   "t": 37.968,
+   "line": 18
+  },
+  {
+   "w": "No",
+   "t": 38.674,
+   "line": 19
+  },
+  {
+   "w": "more",
+   "t": 38.805,
+   "line": 19
+  },
+  {
+   "w": "teleporting.",
+   "t": 38.935,
+   "line": 19
+  },
+  {
+   "w": "No",
+   "t": 39.614,
+   "line": 19
+  },
+  {
+   "w": "more",
+   "t": 39.745,
+   "line": 19
+  },
+  {
+   "w": "Ruby",
+   "t": 39.875,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 40.136,
+   "line": 19
+  },
+  {
+   "w": "Rocket.",
+   "t": 40.267,
+   "line": 19
+  },
+  {
+   "w": "Then",
+   "t": 41.075,
+   "line": 20
+  },
+  {
+   "w": "my",
+   "t": 41.185,
+   "line": 20
+  },
+  {
+   "w": "little",
+   "t": 41.315,
+   "line": 20
+  },
+  {
+   "w": "brother",
+   "t": 41.475,
+   "line": 20
+  },
+  {
+   "w": "Leo",
+   "t": 41.705,
+   "line": 20
+  },
+  {
+   "w": "got",
+   "t": 41.935,
+   "line": 20
+  },
+  {
+   "w": "lost",
+   "t": 42.115,
+   "line": 20
+  },
+  {
+   "w": "at",
+   "t": 42.425,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 42.485,
+   "line": 20
+  },
+  {
+   "w": "town",
+   "t": 42.545,
+   "line": 20
+  },
+  {
+   "w": "fair.",
+   "t": 42.785,
+   "line": 20
+  },
+  {
+   "w": "Mom",
+   "t": 43.415,
+   "line": 21
+  },
+  {
+   "w": "called",
+   "t": 43.625,
+   "line": 21
+  },
+  {
+   "w": "me.",
+   "t": 43.875,
+   "line": 21
+  },
+  {
+   "w": "She",
+   "t": 44.055,
+   "line": 21
+  },
+  {
+   "w": "couldn't",
+   "t": 44.195,
+   "line": 21
+  },
+  {
+   "w": "find",
+   "t": 44.365,
+   "line": 21
+  },
+  {
+   "w": "him",
+   "t": 44.575,
+   "line": 21
+  },
+  {
+   "w": "anywhere.",
+   "t": 44.665,
+   "line": 21
+  },
+  {
+   "w": "I",
+   "t": 45.422,
+   "line": 22
+  },
+  {
+   "w": "pulled",
+   "t": 45.528,
+   "line": 22
+  },
+  {
+   "w": "off",
+   "t": 45.74,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 45.846,
+   "line": 22
+  },
+  {
+   "w": "clothespin.",
+   "t": 45.952,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 46.787,
+   "line": 23
+  },
+  {
+   "w": "pictured",
+   "t": 46.857,
+   "line": 23
+  },
+  {
+   "w": "Leo",
+   "t": 47.177,
+   "line": 23
+  },
+  {
+   "w": "as",
+   "t": 47.447,
+   "line": 23
+  },
+  {
+   "w": "hard",
+   "t": 47.557,
+   "line": 23
+  },
+  {
+   "w": "as",
+   "t": 47.767,
+   "line": 23
+  },
+  {
+   "w": "I",
+   "t": 47.847,
+   "line": 23
+  },
+  {
+   "w": "could.",
+   "t": 47.927,
+   "line": 23
+  },
+  {
+   "w": "And",
+   "t": 48.613,
+   "line": 24
+  },
+  {
+   "w": "sneezed.",
+   "t": 48.733,
+   "line": 24
+  },
+  {
+   "w": "Leo",
+   "t": 49.758,
+   "line": 25
+  },
+  {
+   "w": "looked",
+   "t": 49.948,
+   "line": 25
+  },
+  {
+   "w": "up,",
+   "t": 50.148,
+   "line": 25
+  },
+  {
+   "w": "and",
+   "t": 50.308,
+   "line": 25
+  },
+  {
+   "w": "there",
+   "t": 50.448,
+   "line": 25
+  },
+  {
+   "w": "I",
+   "t": 50.638,
+   "line": 25
+  },
+  {
+   "w": "was.",
+   "t": 50.768,
+   "line": 25
+  },
+  {
+   "w": "Where",
+   "t": 51.57,
+   "line": 26
+  },
+  {
+   "w": "would",
+   "t": 51.7,
+   "line": 26
+  },
+  {
+   "w": "your",
+   "t": 51.8,
+   "line": 26
+  },
+  {
+   "w": "sneeze",
+   "t": 51.89,
+   "line": 26
+  },
+  {
+   "w": "take",
+   "t": 52.22,
+   "line": 26
+  },
+  {
+   "w": "you?",
+   "t": 52.45,
+   "line": 26
+  }
+ ],
+ "total": 54.265
+}
