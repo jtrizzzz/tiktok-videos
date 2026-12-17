@@ -21,7 +21,7 @@ P
 M=$(mktemp -d)
 if git clone -q --depth 1 -b media "$REPO_URL" "$M" 2>/dev/null; then :; else git init -q -b media "$M"; fi
 cp $EP/$NAME "$M/$NAME"
-( cd "$M"; ls video_*.mp4 story_*.mp4 2>/dev/null | sort -t_ -k2 | head -n -4 | xargs -r rm -f
+( cd "$M"; { ls video_*.mp4 story_*.mp4 2>/dev/null || true; } | sort -t_ -k2 | head -n -4 | xargs -r rm -f
   git checkout -q --orphan fresh; git add -A
   git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Video $NAME"
   git push -q -f "$REPO_URL" HEAD:media )
