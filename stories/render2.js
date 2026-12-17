@@ -22,12 +22,14 @@ fs.writeFileSync(path.join(root, ep, 'segments.json'), JSON.stringify(segs.map(s
   const outDir = path.join(root, ep, 'scenes'); fs.mkdirSync(outDir, { recursive: true });
   const stills = arg('--stills'), only = arg('--only');
   if (stills) { const sd = path.join(root, ep, 'stills'); fs.mkdirSync(sd, { recursive: true });
+    const FI = fs.existsSync(path.join(sd, 'frames.json')) ? JSON.parse(fs.readFileSync(path.join(sd, 'frames.json'))) : {};
     const list = stills === 'mid' ? segs.map(s => +((s.start + s.end) / 2).toFixed(2)) : stills.split(',').map(Number);
     for (const ts of list) { const s = segs.find(s => ts >= s.start && ts < s.end) || segs[segs.length - 1];
       await p.evaluate(([sh, sg]) => window.setupShot(null, sh, sg), [s.shot, s]);
       const d = await p.evaluate(([lt, at]) => window.renderFrame(lt, at), [ts - s.start, ts]);
-      fs.writeFileSync(path.join(sd, `st_${ts.toFixed(2)}_${s.shot}.jpg`), Buffer.from(d.split(',')[1], 'base64')); console.log('still', ts, s.shot, JSON.stringify(await p.evaluate(() => window.camInfo()))); }
-    await b.close(); srv.close(); return; }
+      fs.writeFileSync(path.join(sd, `st_${ts.toFixed(2)}_${s.shot}.jpg`), Buffer.from(d.split(',')[1], 'base64'));
+      FI[`st_${ts.toFixed(2)}_${s.shot}.jpg`] = await p.evaluate(() => window.frameInfo()); console.log('still', ts, s.shot, JSON.stringify(await p.evaluate(() => window.camInfo()))); }
+    fs.writeFileSync(path.join(sd, 'frames.json'), JSON.stringify(FI, null, 1)); await b.close(); srv.close(); return; }
   for (let i = 0; i < segs.length; i++) { const s = segs[i]; const name = `s${String(i).padStart(2, '0')}_${s.shot}.mp4`; const final = path.join(outDir, name);
     if (only && !only.split(',').includes(String(i))) continue; if (!only && !process.argv.includes('--force') && fs.existsSync(final)) { console.log('skip', name); continue; }
     await p.evaluate(([sh, sg]) => window.setupShot(null, sh, sg), [s.shot, s]);

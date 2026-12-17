@@ -78,8 +78,35 @@ alignment, so captions match the audio exactly; captions are always the script w
 node render2.js episodes/epN --stills mid
 ```
 
-This writes one still per shot to `episodes/epN/stills/`. Look at ALL of them (contact sheets with PIL,
-then full size for anything doubtful). Fix and re-check until every shot passes:
+This writes one still per shot to `episodes/epN/stills/` plus `stills/frames.json` (where every face sits in
+the frame). Then run the automatic lighting and framing gate:
+
+```
+python3 check_stills.py episodes/epN
+```
+
+It must end with `CHECK_STILLS PASS`. Each FAIL line names the problem; fix the shot (usually the camera keys)
+and rerun the stills for the WHOLE episode, not only the changed shots, until it passes. Never bypass it by
+setting `c.closeup` / `c.wide` / `c.autoExposure = false` unless the narration truly calls for it.
+
+Lighting: the engine now auto-exposes every shot (stage2.js `autoExpose`), so do not hand-tune
+`toneMappingExposure` in shots. If a set still fails (blown-out white, washed out with no shadows, murky), fix
+the set's lights or materials instead (less hemi or key light, fewer pure-white surfaces near the camera).
+
+Camera framing rules (the gate enforces the numbers):
+- The caption sits at 62% of the frame height, so the subject's face goes in the upper half (face centre
+  between 20% and 50% from the top). The caption should land on the chest or below, never on a face.
+- Medium shot is the default: the subject's face is 8 to 20% of the frame height, the head has clear room
+  above it, the subject is roughly centred left to right.
+- Too zoomed in: face over 26% of the frame. Use it only for a deliberate close-up the line is about (a face
+  reaction, the clothespin on a nose) and mark that shot `c.closeup = true`.
+- Too far: face under 3.5% of the frame. Only for an establishing shot that shows a place, marked `c.wide = true`;
+  the very next shot must bring us back to the character.
+- Nobody important cut at the frame edge; nothing between the camera and the subject; whatever the line names
+  (the spoon, the pool, the soup) is clearly in frame.
+
+Then also look at ALL the stills by eye (contact sheets with PIL, full size for anything doubtful). Fix and
+re-check until every shot passes:
 
 - The picture matches what the narration says at that moment (no hallucinated objects or text;
   anything the narration names must be clearly visible, e.g. a pool must not be hidden).
@@ -93,6 +120,9 @@ then full size for anything doubtful). Fix and re-check until every shot passes:
 ```
 nohup node render2.js episodes/epN > episodes/epN/render.log 2>&1 &
 ```
+
+After the render, sample 3 frames per shot (25%, 50%, 75%) from the scene files and look at them; the mid
+still alone misses moments like a character popping in late or a flash. Re-render any shot that looks wrong.
 
 Poll with `sleep 540; grep -c done episodes/epN/render.log` until the count equals the number of shots in
 `episodes/epN/segments.json` and the process has exited (`pgrep -f render2.js`). About 1.5 s per frame.

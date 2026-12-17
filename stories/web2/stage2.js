@@ -49,7 +49,8 @@ window.setupShot = async (set, shot, seg) => {
   const c = { project: (x, y, z) => window.project(x, y, z), scene, camera, fx: { bloom, grade: g, renderer }, I, THREE, ov, cam: (keys, t, shake = 0) => camKeys(camera, keys, t, shake) };
   const update = SHOTS[shot](c);
   renderPass.scene = scene; renderPass.camera = camera;
-  cur = { scene, camera, update, seg, ov };
+  cur = { scene, camera, update, seg, ov, c };
+  cur.exposure = autoExpose(c);
   return true;
 };
 
@@ -124,6 +125,45 @@ window.renderFrame = (lt, absT, q = .92) => {
   grade.uniforms.flash.value = Math.max(grade.uniforms.flash.value * 0, ov.flash);
   composer.render(); ctx2.drawImage(glc, 0, 0); drawOverlay(ov, absT); drawCaption(absT);
   return out.toDataURL('image/jpeg', q);
+};
+// ---------- auto exposure ----------
+// Renders the shot at 25% and 75% of its length (no flash, no fade), measures the picture and lowers the
+// exposure until highlights stop clipping and the image is not washed out; lifts murky shots a little.
+// A shot opts out with c.autoExposure = false (e.g. a deliberately dark night scene).
+const meas = document.createElement('canvas'); meas.width = 108; meas.height = 192; const mctx = meas.getContext('2d', { willReadFrequently: true });
+function lumaStats() {
+  mctx.drawImage(glc, 0, 0, 108, 192); const d = mctx.getImageData(0, 0, 108, 192).data; const L = [];
+  for (let i = 0; i < d.length; i += 4) { const y = (i / 4 / 108) | 0; if (y > 192 * .55 && y < 192 * .69) continue; L.push((.299 * d[i] + .587 * d[i + 1] + .114 * d[i + 2]) / 255); }
+  L.sort((a, b) => a - b); const n = L.length; let m = 0, clip = 0; for (const v of L) { m += v; if (v > .96) clip++; }
+  return { mean: m / n, clip: clip / n, p5: L[(n * .05) | 0], p95: L[(n * .95) | 0] };
+}
+function renderAt(c, t) { const g = c.fx.grade; cur.ov.counter = null; cur.ov.pops = []; cur.ov.speed = 0; cur.ov.flash = 0; cur.update(t); g.flash.value = 0; const f = g.fade.value; g.fade.value = 0; composer.render(); g.fade.value = f; return lumaStats(); }
+function autoExpose(c) {
+  if (c.autoExposure === false) return renderer.toneMappingExposure;
+  let e = renderer.toneMappingExposure; const ts = [c.I.dur * .25, c.I.dur * .75];
+  for (let k = 0; k < 6; k++) {
+    renderer.toneMappingExposure = e; const S = ts.map(t => renderAt(c, t));
+    const clip = Math.max(...S.map(s => s.clip)), mean = Math.max(...S.map(s => s.mean)), p5 = Math.max(...S.map(s => s.p5)), lo = Math.min(...S.map(s => s.mean));
+    if (clip > .03 || mean > .74 || p5 > .52) e *= .88; else if (lo < .38 && e < 1.15) e *= 1.1; else break;
+    if (e < .45) { e = .45; break; }
+  }
+  renderer.toneMappingExposure = e; return e;
+}
+// ---------- framing meter ----------
+// For every visible character: projected face box (skull) in 0..1 frame units. Used by check_stills.py.
+const corner = new THREE.Vector3();
+window.frameInfo = () => {
+  const out = []; if (!cur) return out; cur.scene.updateMatrixWorld(true);
+  cur.scene.traverse(o => {
+    if (!o.setFace || !o.userData || !o.userData.head) return; let vis = true; for (let q = o; q; q = q.parent) if (!q.visible) vis = false; if (!vis || o.scale.x < .05) return;
+    const sk = o.userData.head.children[1]; if (!sk || !sk.geometry) return; sk.geometry.computeBoundingBox(); const bb = sk.geometry.boundingBox;
+    let x0 = 9, x1 = -9, y0 = 9, y1 = -9, behind = false;
+    for (const X of [bb.min.x, bb.max.x]) for (const Y of [bb.min.y, bb.max.y]) for (const Z of [bb.min.z, bb.max.z]) { corner.set(X, Y, Z).applyMatrix4(sk.matrixWorld).project(cur.camera); if (corner.z > 1 || corner.z < -1) behind = true; const px = (corner.x + 1) / 2, py = (1 - corner.y) / 2; x0 = Math.min(x0, px); x1 = Math.max(x1, px); y0 = Math.min(y0, py); y1 = Math.max(y1, py); }
+    if (behind) return; if (x1 < 0 || x0 > 1 || y1 < 0 || y0 > 1) return;
+    out.push({ x0: +x0.toFixed(3), x1: +x1.toFixed(3), y0: +y0.toFixed(3), y1: +y1.toFixed(3), h: +(y1 - y0).toFixed(3) });
+  });
+  out.sort((a, b) => b.h - a.h);
+  const c = cur.c; return { people: out, exposure: +renderer.toneMappingExposure.toFixed(3), closeup: !!c.closeup, wide: !!c.wide, night: c.autoExposure === false };
 };
 window.camInfo = () => [cur.camera.position.toArray().map(v=>+v.toFixed(2)), cur.camera.fov];
 window.stageReady = true;
