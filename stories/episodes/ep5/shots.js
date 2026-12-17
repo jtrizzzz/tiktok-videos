@@ -142,7 +142,7 @@ export const SHOTS = {
   // ---------------- L3 ----------------
   achoo_kitchen(c) {
     const { m } = kitchenScene(c); const p = ruby(c, 0, .8, -4.4, 0); const T = teleport(c, p); const ts = w(c, 'achoo', 0, .1) + .06; const mist = mistFx(c, p);
-    return t => { c.cam([{ t: 0, p: [1.2, 6.1, 3.4], l: [0, 5.1, -4.4], fov: 40 }, { t: c.I.dur, p: [1.2, 6.1, 3.0], l: [0, 5.1, -4.4], fov: 40 }], t, t > ts ? .04 * Math.exp(-(t - ts) * 5) : 0);
+    return t => { c.cam([{ t: 0, p: [1.2, 6.1, 3.4], l: [0, 3.7, -4.4], fov: 40 }, { t: c.I.dur, p: [1.2, 6.1, 3.0], l: [0, 3.7, -4.4], fov: 40 }], t, t > ts ? .04 * Math.exp(-(t - ts) * 5) : 0);
       seatRuby(p); sneezePose(p, t, ts, 'shock'); if (t < ts - .02) { p.userData.head.rotation.x = -.38; p.userData.torso.rotation.x = -.1; p.setFace('shock'); }
       T.out(t, ts + .12); mist(t, ts); m.reset(); m.idle(t); m.setFace(t > ts + .2 ? 'shock' : 'smile'); popAt(c, 'ACHOO!', YEL, [0, 8.0, -4.4], ts, t); };
   },
@@ -181,28 +181,28 @@ export const SHOTS = {
   },
   pepper_shake(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15); const pp = pepper(); const fix = holdR(p, pp, [0, -2.0, .15]); const dust = K.sparkles(40, '#5d4037', 12); dust.material.size = .35; c.scene.add(dust);
-    return t => { c.cam([{ t: 0, p: [-1.8, 5.2, 9.6], l: [-2.8, 4.7, 0.5], fov: 40 }, { t: c.I.dur, p: [-1.9, 5.2, 9.0], l: [-2.8, 4.8, 0.5], fov: 40 }], t);
+    return t => { c.cam([{ t: 0, p: [-1.8, 5.2, 9.6], l: [-2.8, 3.6, 0.5], fov: 40 }, { t: c.I.dur, p: [-1.9, 5.2, 9.0], l: [-2.8, 3.7, 0.5], fov: 40 }], t);
       p.reset(); p.idle(t, .3); const u = p.userData; u.armR.rotation.x = -2.05 - .15 * Math.sin(t * 22); u.armR.rotation.z = -.45; fix(); pp.rotation.z = -Math.PI * .7; pp.position.z = .5; p.setFace(t > .35 ? 'nervous' : 'smug');
       const h = handWorld(p, 'R'); dust.position.set(h.x - .5, h.y - .6, h.z + .2); dust.burst((t % .5) + .1, 1.2); };
   },
   // ---------------- L7 ----------------
   foodcourt_pop(c) {
     S.foodcourt(c); c.fx.renderer.toneMappingExposure = .6; c.fx.grade.contrast.value = 1.16; const p = ruby(c, 10, 0, 6, -.1); const T = teleport(c, p); const ch = add(c, CAST.chef(), 16, 0, -16.4, 0, 1);
-    const ks = kidsAt(c, [[5.6, 3.0, .9, 3], [14.6, 8.0, -1.2, 7], [9.0, -4.0, .2, 9]]); const tp = .12;
-    return t => { c.cam([{ t: 0, p: [12.6, 6.4, 21], l: [10.4, 5.2, 2], fov: 44 }, { t: c.I.dur, p: [12.4, 6.2, 19.6], l: [10.4, 5.2, 2], fov: 44 }], t);
+    const ks = kidsAt(c, [[6.8, -1.5, .9, 3], [13.0, -2.5, -1.2, 7], [9.0, -6.0, .2, 9]]); const tp = .12;
+    return t => { c.cam([{ t: 0, p: [12.2, 6.6, 24], l: [10.2, 2.4, 1], fov: 44 }, { t: c.I.dur, p: [12.0, 6.4, 22.6], l: [10.2, 2.4, 1], fov: 44 }], t);
       p.reset(); p.idle(t); p.setFace(t < .7 ? 'shock' : 'happy'); if (t > .7) p.wave(t, 'R'); T.in(t, tp);
       ch.reset(); ch.idle(t); ch.setFace(t > tp + .15 ? 'shock' : 'smile'); ks.forEach((k, i) => { k.reset(); k.idle(t + i); k.rotation.y = lerp(k.userData.r0 ??= k.rotation.y, face2(k.position.x, k.position.z, 10, 6), smooth(tp + .1, tp + .35, t)); k.setFace(t > tp + .15 ? 'shock' : 'smile'); }); };
   },
   // ---------------- L8 ----------------
   pool_drop(c) {
     S.mansion(c); noCoins(c); const p = ruby(c, 0, 9, -13, .2); const T = teleport(c, p);
-    return t => { c.cam([{ t: 0, p: [9, 12, 8], l: [0, 6.0, -13], fov: 48 }, { t: c.I.dur, p: [8.6, 11.4, 7], l: [0, 4.4, -13], fov: 48 }], t);
+    return t => { c.cam([{ t: 0, p: [9, 12, 8], l: [0, 8.6, -13], fov: 48 }, { t: c.I.dur, p: [8.6, 11.4, 7], l: [0, 6.4, -13], fov: 48 }], t);
       const a = Math.max(0, t - .3); T.B.set(0, 9 - 4.9 * a * a, -13); T.in(t, .05); p.reset(); const u = p.userData; u.armL.rotation.z = -2.4 - Math.sin(t * 14) * .3; u.armR.rotation.z = 2.4 + Math.sin(t * 14) * .3; u.legL.rotation.x = Math.sin(t * 12) * .4; u.legR.rotation.x = -Math.sin(t * 12) * .4; p.setFace('shock'); };
   },
   pool_splash(c) {
     S.mansion(c); noCoins(c); const p = ruby(c, 0, -3.1, -13, .3); const sp = K.sparkles(70, '#b3e5fc', 21); sp.material.size = .7; c.scene.add(sp); const sp2 = K.sparkles(50, '#ffffff', 22); c.scene.add(sp2);
     const rings = [0, 1, 2].map(() => { const r = new THREE.Mesh(new THREE.RingGeometry(.9, 1.1, 48), new THREE.MeshBasicMaterial({ color: '#e1f5fe', transparent: true, depthWrite: false })); r.rotation.x = -Math.PI / 2; r.position.set(0, .23, -13); c.scene.add(r); return r; });
-    return t => { c.cam([{ t: 0, p: [6.5, 5.0, -2.5], l: [0, 1.6, -13], fov: 42 }, { t: c.I.dur, p: [6.2, 4.9, -3.6], l: [0, 1.7, -13], fov: 42 }], t, .05 * Math.exp(-t * 4));
+    return t => { c.cam([{ t: 0, p: [6.5, 5.0, -2.5], l: [0, .5, -13], fov: 42 }, { t: c.I.dur, p: [6.2, 4.9, -3.6], l: [0, .6, -13], fov: 42 }], t, .05 * Math.exp(-t * 4));
       const k = smooth(0, .25, t); p.position.y = lerp(-6, -3.1, k) + Math.sin(t * 4) * .1; p.reset(); if (t > .45) p.cheer(t); p.setFace(t < .45 ? 'shock' : 'happy');
       sp.position.set(0, .3, -13); sp.burst(Math.min(t, 1.05) + .02, 9); sp2.position.set(0, .3, -13); sp2.burst(Math.min(t * .9, 1.05) + .02, 6);
       rings.forEach((r, i) => { const a = Math.max(0, t - i * .25); r.scale.setScalar(1 + a * 4); r.material.opacity = clamp(.8 - a * .6); }); };
@@ -210,15 +210,15 @@ export const SHOTS = {
   // ---------------- L9 ----------------
   ruby_secret(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15); const sp = K.sparkles(30, '#fff3a0', 3); c.scene.add(sp);
-    return t => { c.cam([{ t: 0, p: [-2.2, 5.0, 8.8], l: [-3, 4.6, 0.5], fov: 40 }, { t: c.I.dur, p: [-2.3, 5.0, 8.0], l: [-3, 4.7, 0.5], fov: 40 }], t);
+    return t => { c.cam([{ t: 0, p: [-2.2, 5.0, 11.2], l: [-3, 3.4, 0.5], fov: 40 }, { t: c.I.dur, p: [-2.3, 5.0, 10.4], l: [-3, 3.5, 0.5], fov: 40 }], t);
       p.reset(); p.idle(t); p.raise('R', smooth(.05, .35, t)); p.setFace(t < .3 ? 'smile' : 'smug'); const h = headWorld(p); sp.position.set(h.x + .6, h.y + 1.6, h.z); sp.burst(Math.max(0, t - .3) % 1.05, 2.5); sp.visible = t > .3; };
   },
   // ---------------- L10 ----------------
   picture_hard(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15); const b = thought(c, miniSchool()); const sp = K.sparkles(40, '#e0b0ff', 13); c.scene.add(sp);
-    return t => { c.cam([{ t: 0, p: [-1.8, 5.6, 12.6], l: [-1.8, 5.8, 0.5], fov: 42 }, { t: c.I.dur, p: [-1.9, 5.5, 11.0], l: [-1.8, 5.9, 0.5], fov: 42 }], t);
+    return t => { c.cam([{ t: 0, p: [-1.2, 5.4, 17.0], l: [-1.2, 3.9, 0.5], fov: 42 }, { t: c.I.dur, p: [-1.3, 5.4, 15.6], l: [-1.2, 4.0, 0.5], fov: 42 }], t);
       p.reset(); p.idle(t, .3); const u = p.userData; u.armL.rotation.z = -.35; u.armR.rotation.z = .35; u.torso.position.y = -.05; p.setFace('blink');
-      const h = headWorld(p); b.position.set(h.x + 1.9, h.y + 3.3, h.z + .5); b.quaternion.copy(c.camera.quaternion); b.scale.setScalar(popK(t - .15) * .8);
+      const h = headWorld(p); b.position.set(h.x + 3.0, h.y + 3.2, h.z + .5); b.quaternion.copy(c.camera.quaternion); b.scale.setScalar(popK(t - .15) * .75);
       sp.position.set(h.x, h.y + .4, h.z); sp.burst((t * .9) % 1.05, 2); };
   },
   sneeze_there(c) {
@@ -247,7 +247,7 @@ export const SHOTS = {
   grandpa_soup(c) {
     S.homeYard(c); chair(c, 3.4, -12.2, -.9, '#8d6e63'); const g = add(c, MK.grandpa(), 3.4, .8, -12.2, -.9, 1.0);
     const p = ruby(c, -.6, 0, -10.4, face2(-.6, -10.4, 3.4, -12.2) - .75); const T = teleport(c, p); const bw = soupBowl(c); const tp = .08;
-    return t => { c.cam([{ t: 0, p: [4.0, 5.6, 2.4], l: [0.8, 4.0, -11.4], fov: 42 }, { t: c.I.dur, p: [3.8, 5.5, 1.2], l: [0.8, 4.0, -11.4], fov: 42 }], t);
+    return t => { c.cam([{ t: 0, p: [4.6, 6.0, 5.6], l: [1.6, 3.6, -11.4], fov: 42 }, { t: c.I.dur, p: [4.4, 5.9, 4.4], l: [1.6, 3.6, -11.4], fov: 42 }], t);
       p.reset(); p.idle(t, .4); const u = p.userData; u.armL.rotation.x = u.armR.rotation.x = -1.0; u.armL.rotation.z = .12; u.armR.rotation.z = -.12; p.blinkAt(t, 'happy'); T.in(t, tp);
       const hl = handWorld(p, 'L'), hr = handWorld(p, 'R'); bw.position.set((hl.x + hr.x) / 2, (hl.y + hr.y) / 2 + .5 * p.scale.x / RS, (hl.z + hr.z) / 2); bw.scale.setScalar(Math.max(1e-3, p.scale.x / RS)); bw.steam(t); bw.visible = p.visible;
       g.reset(); g.sit(); g.idle(t, .3); if (t > tp + .3) { g.userData.armL.rotation.z = -1.2; g.userData.armR.rotation.z = 1.2; } g.setFace(t < tp + .3 ? 'shock' : 'happy'); };
@@ -255,8 +255,8 @@ export const SHOTS = {
   // ---------------- L13 ----------------
   rocket_cheer(c) {
     S.schoolyard(c); const p = ruby(c, 4, 0, 6, 0); const sp = K.sparkles(70, '#ffe08a', 12); c.scene.add(sp);
-    const ks = kidsAt(c, [[-1.2, 4.2, .9, 21], [9.4, 4.0, -.9, 22], [-.2, 9.6, 2.2, 23], [8.6, 10, -2.3, 24], [-3.6, 0.5, .7, 25], [11.6, .6, -.8, 26]]);
-    return t => { c.cam([{ t: 0, p: [4.8, 5.6, 24], l: [4, 4.6, 4], fov: 44 }, { t: c.I.dur, p: [4.7, 5.4, 22.2], l: [4, 4.7, 4], fov: 44 }], t);
+    const ks = kidsAt(c, [[1.0, 3.6, .9, 21], [7.0, 3.6, -.9, 22], [1.8, -0.4, .7, 23], [6.2, -0.4, -.8, 24], [3.0, -3.0, .3, 25], [5.4, -3.0, -.3, 26]]);
+    return t => { c.cam([{ t: 0, p: [4.8, 5.6, 24], l: [4, 2.7, 4], fov: 44 }, { t: c.I.dur, p: [4.7, 5.4, 22.2], l: [4, 2.8, 4], fov: 44 }], t);
       p.reset(); p.cheer(t); p.setFace('happy'); ks.forEach((k, i) => { k.reset(); k.cheer(t + i * .3); k.setFace('happy'); }); sp.position.set(4, 7.5, 6); sp.burst((t % 1.1) + .1, 6); };
   },
   // ---------------- L14 ----------------
@@ -269,10 +269,10 @@ export const SHOTS = {
   fifty_sneezes(c) {
     S.town(c); c.fx.grade.warm.value = .6; const pc = pollenCloud(c, [-6, 0, 30], 260, [16, 9, 14], 10);
     const spots = [[-10.5, .35, 31, .3], [-4, 0, 33, -.3], [-8, .35, 35, .5], [1, 0, 31, -.6], [-10.5, .35, 28, .2], [-2.5, 0, 35.5, -.2], [-6, 0, 30, .1], [2, 0, 34, -.5], [-9.5, .35, 33, .4], [-1, 0, 29, -.1]];
-    const p = ruby(c, 0, 0, 0); const sp = K.sparkles(40, TP, 7); c.scene.add(sp); const step = .15;
-    return t => { c.cam([{ t: 0, p: [-3.5, 5.6, 43], l: [-4, 3.4, 28], fov: 44 }, { t: c.I.dur, p: [-3.5, 5.5, 42], l: [-4, 3.4, 28], fov: 44 }], t);
+    const p = ruby(c, 0, 0, 0); const sp = K.sparkles(40, TP, 7); c.scene.add(sp); const step = .2;
+    return t => { c.cam([{ t: 0, p: [-3.5, 5.6, 43], l: [-4, 2.0, 28], fov: 44 }, { t: c.I.dur, p: [-3.5, 5.5, 42], l: [-4, 2.0, 28], fov: 44 }], t);
       const i = Math.max(0, Math.floor(t / step)), a = t - i * step, s = spots[i % spots.length]; p.position.set(s[0], s[1], s[2]); p.rotation.y = s[3]; p.reset(); p.idle(t);
-      const k = Math.min(1.1, popK(a + .02)); p.scale.setScalar(RS * k); p.position.y = s[1] + 3 * RS * (1 - k); p.setFace(i % 2 ? 'blink' : 'shock'); p.userData.head.rotation.x = i % 2 ? .4 : -.2;
+      const k = a < .06 ? Math.max(.05, a / .06) : 1; p.scale.setScalar(RS * k); p.position.y = s[1] + 3 * RS * (1 - k); p.setFace(i % 2 ? 'blink' : 'shock'); p.userData.head.rotation.x = i % 2 ? .4 : -.2;
       sp.position.set(s[0], s[1] + 2.7, s[2]); sp.burst(a + .02, 5); pc(t);
       const n = Math.round(lerp(1, 50, smooth(.05, c.I.dur - .3, t))); c.ov.counter = { text: 'ACHOO x' + n, dir: 0, pop: n === 50 ? Math.max(0, 1 - (t - (c.I.dur - .3)) / .2) : 0 }; };
   },
@@ -290,8 +290,8 @@ export const SHOTS = {
   },
   land_stage(c) {
     fair(c); const p = ruby(c, 0, 1, -5, 0); const T = teleport(c, p, TP, 10);
-    const ks = kidsAt(c, [[-4.5, 3.5, Math.PI - .3, 31], [-1.2, 5.4, Math.PI - .1, 32], [3.2, 4.2, Math.PI + .25, 33], [6.2, 6.6, Math.PI + .4, 34], [-6.8, 7.4, Math.PI - .4, 35]]);
-    return t => { c.cam([{ t: 0, p: [2.0, 10.5, 21], l: [0, 4.6, -5], fov: 46 }, { t: c.I.dur, p: [1.9, 10.2, 19.8], l: [0, 4.6, -5], fov: 46 }], t);
+    const ks = kidsAt(c, [[-2.8, -1.0, Math.PI - .2, 31], [2.8, -1.0, Math.PI + .2, 33]]);
+    return t => { c.cam([{ t: 0, p: [0.8, 9.0, 23], l: [0, 3.6, -5], fov: 42 }, { t: c.I.dur, p: [0.8, 8.8, 21.8], l: [0, 3.6, -5], fov: 46 }], t);
       p.reset(); p.idle(t); p.setFace(t < .4 ? 'shock' : 'nervous'); if (t > .4) p.wave(t, 'R'); T.in(t, .04); ks.forEach((k, i) => { k.reset(); k.idle(t + i); k.userData.armL.rotation.z = -.5; k.userData.armR.rotation.z = .5; }); };
   },
   // ---------------- L17 ----------------
@@ -303,12 +303,12 @@ export const SHOTS = {
   // ---------------- L18 ----------------
   stay_home(c) {
     bedroomR(c); const p = ruby(c, -5, 0, -8.4, Math.PI, { pin: true });
-    return t => { c.cam([{ t: 0, p: [-2.6, 5.2, 2.0], l: [-5, 5.6, -10], fov: 42 }, { t: c.I.dur, p: [-2.9, 5.2, 1.0], l: [-5, 5.6, -10], fov: 42 }], t);
+    return t => { c.cam([{ t: 0, p: [-2.6, 5.2, 2.0], l: [-5, 3.2, -10], fov: 42 }, { t: c.I.dur, p: [-2.9, 5.2, 1.0], l: [-5, 3.2, -10], fov: 42 }], t);
       p.reset(); p.idle(t, .3); p.userData.head.rotation.x = .1; };
   },
   pin_close(c) {
-    bedroomR(c); const p = ruby(c, -5, 0, -8.4, .35, { pin: true });
-    return t => { c.cam([{ t: 0, p: [-2.8, 5.2, -1.6], l: [-4.8, 4.5, -8.4], fov: 40 }, { t: c.I.dur, p: [-3.0, 5.2, -2.2], l: [-4.8, 4.5, -8.4], fov: 40 }], t);
+    c.closeup = true; bedroomR(c); const p = ruby(c, -5, 0, -8.4, .35, { pin: true });
+    return t => { c.cam([{ t: 0, p: [-2.8, 5.2, -1.6], l: [-4.8, 3.8, -8.4], fov: 40 }, { t: c.I.dur, p: [-3.0, 5.2, -2.2], l: [-4.8, 3.8, -8.4], fov: 40 }], t);
       p.reset(); p.idle(t, .3); p.blinkAt(t, 'sad'); };
   },
   // ---------------- L19 ----------------
@@ -324,9 +324,9 @@ export const SHOTS = {
   },
   // ---------------- L20 ----------------
   fair_wide(c) {
-    fair(c); const ppl = kidsAt(c, [[-9, 6, .4, 51], [-4, 10, 2.2, 52], [3, 8, -.5, 53], [9, 4, -2.4, 54], [12, 12, 3.0, 55], [-12, 14, 1.0, 56], [-18, 0, .8, 57], [18, -1, -1, 58], [0, 16, 3.1, 59], [6, 18, 2.6, 60]]);
-    const ad = [add(c, CAST.teacher(), -6, 0, 18, 2.6, 1.05), add(c, CAST.reporter(), 14, 0, 6, -1.4, 1.05), add(c, CAST.chef(), -14, 0, 8, .6, 1.05)];
-    return t => { c.cam([{ t: 0, p: [4, 26, 46], l: [0, 2, 0], fov: 46 }, { t: c.I.dur, p: [3, 23.5, 42], l: [0, 2, 0], fov: 46 }], t);
+    fair(c); const ppl = kidsAt(c, [[-6, 3, .4, 51], [-3, 6, 2.2, 52], [3, 5, -.5, 53], [6, 2, -2.4, 54], [5, 8, 3.0, 55], [-5, 8, 1.0, 56], [-6.5, -1, .8, 57], [6.5, -1, -1, 58], [0, 8, 3.1, 59], [2.5, 1, 2.6, 60]]);
+    const ad = [add(c, CAST.teacher(), -2, 0, 3, 2.6, 1.05), add(c, CAST.reporter(), 6, 0, 5.5, -1.4, 1.05), add(c, CAST.chef(), -6, 0, 5, .6, 1.05)];
+    return t => { c.cam([{ t: 0, p: [3, 15, 44], l: [0, -1.5, -2], fov: 46 }, { t: c.I.dur, p: [2.6, 14, 40], l: [0, -1.5, -2], fov: 46 }], t);
       ppl.forEach((k, i) => { k.reset(); k.walk(t + i, .7, .5); k.position.x += Math.sin(k.rotation.y) * .03; k.position.z += Math.cos(k.rotation.y) * .03; k.blinkAt(t + i, 'happy'); }); ad.forEach((a, i) => { a.reset(); a.idle(t + i); }); };
   },
   leo_lost(c) {
@@ -342,14 +342,14 @@ export const SHOTS = {
   },
   ruby_phone(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15, { pin: true }); const ph = phone(); const fix = holdR(p, ph, [0, -2.0, .12]);
-    return t => { c.cam([{ t: 0, p: [-1.9, 5.2, 9.0], l: [-2.9, 4.6, 0.6], fov: 40 }, { t: c.I.dur, p: [-2.0, 5.2, 8.3], l: [-2.9, 4.6, 0.6], fov: 40 }], t);
+    return t => { c.cam([{ t: 0, p: [-1.9, 5.2, 9.0], l: [-2.9, 3.7, 0.6], fov: 40 }, { t: c.I.dur, p: [-2.0, 5.2, 8.3], l: [-2.9, 3.7, 0.6], fov: 40 }], t);
       p.reset(); p.idle(t, .4); const u = p.userData; u.armR.rotation.x = -1.35; u.armR.rotation.z = -.35; fix(); ph.rotation.y = Math.PI; p.setFace('shock'); };
   },
   // ---------------- L22 ----------------
   pin_off(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15, { pin: true }); const tp = w(c, 'pulled', 0, .15) + .1; const pin = p.pin; const sp = K.sparkles(14, '#ffffff', 14); sp.material.size = .45; sp.visible = false; c.scene.add(sp);
     const hand = p.userData.armR.children[1];
-    return t => { c.cam([{ t: 0, p: [-1.3, 5.2, 10.2], l: [-1.8, 4.6, 0.6], fov: 40 }, { t: c.I.dur, p: [-1.4, 5.2, 9.5], l: [-1.8, 4.6, 0.6], fov: 40 }], t);
+    return t => { c.cam([{ t: 0, p: [-1.8, 5.2, 12.4], l: [-2.3, 3.8, 0.6], fov: 40 }, { t: c.I.dur, p: [-1.9, 5.2, 11.6], l: [-2.3, 3.8, 0.6], fov: 40 }], t);
       p.reset(); p.idle(t, .3); const u = p.userData; const r = smooth(0, tp - .02, t), o = smooth(tp, tp + .3, t);
       u.armR.rotation.z = lerp(0, -.62, r) * (1 - o) + .3 * o; u.armR.rotation.x = lerp(0, -2.28, r) * (1 - o) - 1.45 * o;
       if (t >= tp && pin.parent !== hand) { hand.add(pin); pin.position.set(0, -.2, .55); pin.rotation.set(-1.0, 0, 0); }
@@ -359,9 +359,9 @@ export const SHOTS = {
   // ---------------- L23 ----------------
   picture_leo(c) {
     bedroomR(c); const p = ruby(c, -3, 0, 1, .15); const mini = MK.leo(); mini.scale.setScalar(.27); mini.position.y = -.95; mini.setFace('sad'); const b = thought(c, mini); const sp = K.sparkles(40, '#e0b0ff', 13); c.scene.add(sp);
-    return t => { c.cam([{ t: 0, p: [-1.8, 5.6, 12.6], l: [-1.8, 5.8, 0.5], fov: 42 }, { t: c.I.dur, p: [-1.9, 5.5, 10.8], l: [-1.8, 5.9, 0.5], fov: 42 }], t);
+    return t => { c.cam([{ t: 0, p: [-1.2, 5.4, 17.0], l: [-1.2, 3.9, 0.5], fov: 42 }, { t: c.I.dur, p: [-1.3, 5.4, 15.4], l: [-1.2, 4.0, 0.5], fov: 42 }], t);
       p.reset(); p.idle(t, .3); const u = p.userData; u.armL.rotation.z = -.35; u.armR.rotation.z = .35; p.setFace(t < .3 ? 'determined' : 'blink');
-      const h = headWorld(p); b.position.set(h.x + 1.9, h.y + 3.3, h.z + .5); b.quaternion.copy(c.camera.quaternion); b.scale.setScalar(popK(t - .25) * .8);
+      const h = headWorld(p); b.position.set(h.x + 3.0, h.y + 3.2, h.z + .5); b.quaternion.copy(c.camera.quaternion); b.scale.setScalar(popK(t - .25) * .75);
       mini.reset(); mini.userData.head.rotation.y = Math.sin(t * 2.2) * .4; sp.position.set(h.x, h.y + .4, h.z); sp.burst((t * .9) % 1.05, 2); };
   },
   // ---------------- L24 ----------------
