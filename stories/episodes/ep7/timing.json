@@ -1,0 +1,1318 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.679,
+   "text": "What if every time you clapped, time froze for five seconds?"
+  },
+  {
+   "scene": "",
+   "start": 3.019,
+   "end": 4.719,
+   "text": "My name is Kai, and I clap at everything."
+  },
+  {
+   "scene": "",
+   "start": 5.059,
+   "end": 7.048,
+   "text": "The first time, my mom dropped a plate in the kitchen."
+  },
+  {
+   "scene": "",
+   "start": 7.388,
+   "end": 9.01,
+   "text": "I clapped, and the plate just stopped in midair."
+  },
+  {
+   "scene": "",
+   "start": 9.35,
+   "end": 10.846,
+   "text": "Mom was frozen too, like a statue."
+  },
+  {
+   "scene": "",
+   "start": 11.186,
+   "end": 13.059,
+   "text": "I grabbed the plate, and then time started again."
+  },
+  {
+   "scene": "",
+   "start": 13.399,
+   "end": 14.499,
+   "text": "Mom never even noticed."
+  },
+  {
+   "scene": "",
+   "start": 14.839,
+   "end": 17.72,
+   "text": "So I tested it at recess. One clap, and the whole playground froze."
+  },
+  {
+   "scene": "",
+   "start": 18.06,
+   "end": 19.539,
+   "text": "I won every game of tag that week."
+  },
+  {
+   "scene": "",
+   "start": 19.879,
+   "end": 21.738,
+   "text": "Soon, the clumsy baker downtown hired me."
+  },
+  {
+   "scene": "",
+   "start": 22.078,
+   "end": 23.847,
+   "text": "Every time a cake fell, I clapped and caught it."
+  },
+  {
+   "scene": "",
+   "start": 24.187,
+   "end": 26.159,
+   "text": "He paid me ten dollars for every cake I saved."
+  },
+  {
+   "scene": "",
+   "start": 26.499,
+   "end": 28.23,
+   "text": "By summer, I had saved three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 28.57,
+   "end": 29.805,
+   "text": "Everyone called me Freeze Kid."
+  },
+  {
+   "scene": "",
+   "start": 30.145,
+   "end": 31.345,
+   "text": "But then came the school concert."
+  },
+  {
+   "scene": "",
+   "start": 31.685,
+   "end": 33.736,
+   "text": "When the band finished, I clapped as loud as I could."
+  },
+  {
+   "scene": "",
+   "start": 34.076,
+   "end": 35.779,
+   "text": "The whole crowd froze in total silence."
+  },
+  {
+   "scene": "",
+   "start": 36.119,
+   "end": 38.382,
+   "text": "The band thought nobody liked their song. They looked so sad."
+  },
+  {
+   "scene": "",
+   "start": 38.722,
+   "end": 41.006,
+   "text": "So I stopped clapping. I sat on my hands every day."
+  },
+  {
+   "scene": "",
+   "start": 41.346,
+   "end": 42.831,
+   "text": "No more cakes. No more Freeze Kid."
+  },
+  {
+   "scene": "",
+   "start": 43.171,
+   "end": 45.927,
+   "text": "Then one day at the park, my little sister Pip climbed the tallest slide."
+  },
+  {
+   "scene": "",
+   "start": 46.267,
+   "end": 47.422,
+   "text": "At the very top, she slipped."
+  },
+  {
+   "scene": "",
+   "start": 47.722,
+   "end": 49.623,
+   "text": "Without thinking, I clapped as hard as I could."
+  },
+  {
+   "scene": "",
+   "start": 49.963,
+   "end": 51.964,
+   "text": "Pip froze in midair. I ran under her and caught her."
+  },
+  {
+   "scene": "",
+   "start": 52.304,
+   "end": 54.538,
+   "text": "Now I clap for everything again. Especially for Pip."
+  },
+  {
+   "scene": "",
+   "start": 54.888,
+   "end": 56.477,
+   "text": "What would you do with five frozen seconds?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.62,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.84,
+   "line": 0
+  },
+  {
+   "w": "clapped,",
+   "t": 0.91,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "froze",
+   "t": 1.6,
+   "line": 0
+  },
+  {
+   "w": "for",
+   "t": 1.93,
+   "line": 0
+  },
+  {
+   "w": "five",
+   "t": 2.01,
+   "line": 0
+  },
+  {
+   "w": "seconds?",
+   "t": 2.26,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 3.019,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 3.099,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 3.269,
+   "line": 1
+  },
+  {
+   "w": "Kai,",
+   "t": 3.369,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.709,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.889,
+   "line": 1
+  },
+  {
+   "w": "clap",
+   "t": 3.959,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "t": 4.219,
+   "line": 1
+  },
+  {
+   "w": "everything.",
+   "t": 4.299,
+   "line": 1
+  },
+  {
+   "w": "The",
+   "t": 5.059,
+   "line": 2
+  },
+  {
+   "w": "first",
+   "t": 5.119,
+   "line": 2
+  },
+  {
+   "w": "time,",
+   "t": 5.339,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 5.599,
+   "line": 2
+  },
+  {
+   "w": "mom",
+   "t": 5.759,
+   "line": 2
+  },
+  {
+   "w": "dropped",
+   "t": 6.029,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 6.269,
+   "line": 2
+  },
+  {
+   "w": "plate",
+   "t": 6.299,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "t": 6.529,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.589,
+   "line": 2
+  },
+  {
+   "w": "kitchen.",
+   "t": 6.659,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 7.388,
+   "line": 3
+  },
+  {
+   "w": "clapped,",
+   "t": 7.448,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 7.758,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 7.848,
+   "line": 3
+  },
+  {
+   "w": "plate",
+   "t": 7.908,
+   "line": 3
+  },
+  {
+   "w": "just",
+   "t": 8.128,
+   "line": 3
+  },
+  {
+   "w": "stopped",
+   "t": 8.298,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "t": 8.578,
+   "line": 3
+  },
+  {
+   "w": "midair.",
+   "t": 8.638,
+   "line": 3
+  },
+  {
+   "w": "Mom",
+   "t": 9.35,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "t": 9.56,
+   "line": 4
+  },
+  {
+   "w": "frozen",
+   "t": 9.69,
+   "line": 4
+  },
+  {
+   "w": "too,",
+   "t": 10.0,
+   "line": 4
+  },
+  {
+   "w": "like",
+   "t": 10.22,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 10.38,
+   "line": 4
+  },
+  {
+   "w": "statue.",
+   "t": 10.41,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 11.186,
+   "line": 5
+  },
+  {
+   "w": "grabbed",
+   "t": 11.246,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 11.516,
+   "line": 5
+  },
+  {
+   "w": "plate,",
+   "t": 11.576,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 11.926,
+   "line": 5
+  },
+  {
+   "w": "then",
+   "t": 12.056,
+   "line": 5
+  },
+  {
+   "w": "time",
+   "t": 12.176,
+   "line": 5
+  },
+  {
+   "w": "started",
+   "t": 12.486,
+   "line": 5
+  },
+  {
+   "w": "again.",
+   "t": 12.836,
+   "line": 5
+  },
+  {
+   "w": "Mom",
+   "t": 13.399,
+   "line": 6
+  },
+  {
+   "w": "never",
+   "t": 13.639,
+   "line": 6
+  },
+  {
+   "w": "even",
+   "t": 13.869,
+   "line": 6
+  },
+  {
+   "w": "noticed.",
+   "t": 14.049,
+   "line": 6
+  },
+  {
+   "w": "So",
+   "t": 14.839,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 14.929,
+   "line": 7
+  },
+  {
+   "w": "tested",
+   "t": 15.029,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "t": 15.349,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "t": 15.419,
+   "line": 7
+  },
+  {
+   "w": "recess.",
+   "t": 15.489,
+   "line": 7
+  },
+  {
+   "w": "One",
+   "t": 16.129,
+   "line": 7
+  },
+  {
+   "w": "clap,",
+   "t": 16.309,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 16.569,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 16.659,
+   "line": 7
+  },
+  {
+   "w": "whole",
+   "t": 16.719,
+   "line": 7
+  },
+  {
+   "w": "playground",
+   "t": 16.879,
+   "line": 7
+  },
+  {
+   "w": "froze.",
+   "t": 17.299,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 18.06,
+   "line": 8
+  },
+  {
+   "w": "won",
+   "t": 18.1,
+   "line": 8
+  },
+  {
+   "w": "every",
+   "t": 18.27,
+   "line": 8
+  },
+  {
+   "w": "game",
+   "t": 18.52,
+   "line": 8
+  },
+  {
+   "w": "of",
+   "t": 18.72,
+   "line": 8
+  },
+  {
+   "w": "tag",
+   "t": 18.79,
+   "line": 8
+  },
+  {
+   "w": "that",
+   "t": 19.13,
+   "line": 8
+  },
+  {
+   "w": "week.",
+   "t": 19.29,
+   "line": 8
+  },
+  {
+   "w": "Soon,",
+   "t": 19.879,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 20.179,
+   "line": 9
+  },
+  {
+   "w": "clumsy",
+   "t": 20.239,
+   "line": 9
+  },
+  {
+   "w": "baker",
+   "t": 20.579,
+   "line": 9
+  },
+  {
+   "w": "downtown",
+   "t": 20.839,
+   "line": 9
+  },
+  {
+   "w": "hired",
+   "t": 21.269,
+   "line": 9
+  },
+  {
+   "w": "me.",
+   "t": 21.579,
+   "line": 9
+  },
+  {
+   "w": "Every",
+   "t": 22.078,
+   "line": 10
+  },
+  {
+   "w": "time",
+   "t": 22.248,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 22.468,
+   "line": 10
+  },
+  {
+   "w": "cake",
+   "t": 22.508,
+   "line": 10
+  },
+  {
+   "w": "fell,",
+   "t": 22.718,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 23.008,
+   "line": 10
+  },
+  {
+   "w": "clapped",
+   "t": 23.098,
+   "line": 10
+  },
+  {
+   "w": "and",
+   "t": 23.418,
+   "line": 10
+  },
+  {
+   "w": "caught",
+   "t": 23.508,
+   "line": 10
+  },
+  {
+   "w": "it.",
+   "t": 23.708,
+   "line": 10
+  },
+  {
+   "w": "He",
+   "t": 24.187,
+   "line": 11
+  },
+  {
+   "w": "paid",
+   "t": 24.247,
+   "line": 11
+  },
+  {
+   "w": "me",
+   "t": 24.427,
+   "line": 11
+  },
+  {
+   "w": "ten",
+   "t": 24.517,
+   "line": 11
+  },
+  {
+   "w": "dollars",
+   "t": 24.747,
+   "line": 11
+  },
+  {
+   "w": "for",
+   "t": 25.117,
+   "line": 11
+  },
+  {
+   "w": "every",
+   "t": 25.217,
+   "line": 11
+  },
+  {
+   "w": "cake",
+   "t": 25.427,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 25.677,
+   "line": 11
+  },
+  {
+   "w": "saved.",
+   "t": 25.767,
+   "line": 11
+  },
+  {
+   "w": "By",
+   "t": 26.499,
+   "line": 12
+  },
+  {
+   "w": "summer,",
+   "t": 26.579,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 26.909,
+   "line": 12
+  },
+  {
+   "w": "had",
+   "t": 26.999,
+   "line": 12
+  },
+  {
+   "w": "saved",
+   "t": 27.109,
+   "line": 12
+  },
+  {
+   "w": "three",
+   "t": 27.379,
+   "line": 12
+  },
+  {
+   "w": "hundred",
+   "t": 27.599,
+   "line": 12
+  },
+  {
+   "w": "dollars.",
+   "t": 27.819,
+   "line": 12
+  },
+  {
+   "w": "Everyone",
+   "t": 28.57,
+   "line": 13
+  },
+  {
+   "w": "called",
+   "t": 28.92,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 29.13,
+   "line": 13
+  },
+  {
+   "w": "Freeze",
+   "t": 29.21,
+   "line": 13
+  },
+  {
+   "w": "Kid.",
+   "t": 29.5,
+   "line": 13
+  },
+  {
+   "w": "But",
+   "t": 30.145,
+   "line": 14
+  },
+  {
+   "w": "then",
+   "t": 30.235,
+   "line": 14
+  },
+  {
+   "w": "came",
+   "t": 30.385,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 30.575,
+   "line": 14
+  },
+  {
+   "w": "school",
+   "t": 30.645,
+   "line": 14
+  },
+  {
+   "w": "concert.",
+   "t": 30.905,
+   "line": 14
+  },
+  {
+   "w": "When",
+   "t": 31.685,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 31.775,
+   "line": 15
+  },
+  {
+   "w": "band",
+   "t": 31.835,
+   "line": 15
+  },
+  {
+   "w": "finished,",
+   "t": 32.055,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 32.475,
+   "line": 15
+  },
+  {
+   "w": "clapped",
+   "t": 32.565,
+   "line": 15
+  },
+  {
+   "w": "as",
+   "t": 32.875,
+   "line": 15
+  },
+  {
+   "w": "loud",
+   "t": 32.975,
+   "line": 15
+  },
+  {
+   "w": "as",
+   "t": 33.265,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 33.365,
+   "line": 15
+  },
+  {
+   "w": "could.",
+   "t": 33.435,
+   "line": 15
+  },
+  {
+   "w": "The",
+   "t": 34.076,
+   "line": 16
+  },
+  {
+   "w": "whole",
+   "t": 34.136,
+   "line": 16
+  },
+  {
+   "w": "crowd",
+   "t": 34.286,
+   "line": 16
+  },
+  {
+   "w": "froze",
+   "t": 34.626,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 34.956,
+   "line": 16
+  },
+  {
+   "w": "total",
+   "t": 35.066,
+   "line": 16
+  },
+  {
+   "w": "silence.",
+   "t": 35.326,
+   "line": 16
+  },
+  {
+   "w": "The",
+   "t": 36.119,
+   "line": 17
+  },
+  {
+   "w": "band",
+   "t": 36.179,
+   "line": 17
+  },
+  {
+   "w": "thought",
+   "t": 36.379,
+   "line": 17
+  },
+  {
+   "w": "nobody",
+   "t": 36.559,
+   "line": 17
+  },
+  {
+   "w": "liked",
+   "t": 36.909,
+   "line": 17
+  },
+  {
+   "w": "their",
+   "t": 37.069,
+   "line": 17
+  },
+  {
+   "w": "song.",
+   "t": 37.169,
+   "line": 17
+  },
+  {
+   "w": "They",
+   "t": 37.649,
+   "line": 17
+  },
+  {
+   "w": "looked",
+   "t": 37.739,
+   "line": 17
+  },
+  {
+   "w": "so",
+   "t": 37.869,
+   "line": 17
+  },
+  {
+   "w": "sad.",
+   "t": 38.019,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 38.722,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 38.812,
+   "line": 18
+  },
+  {
+   "w": "stopped",
+   "t": 38.862,
+   "line": 18
+  },
+  {
+   "w": "clapping.",
+   "t": 39.142,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 39.732,
+   "line": 18
+  },
+  {
+   "w": "sat",
+   "t": 39.812,
+   "line": 18
+  },
+  {
+   "w": "on",
+   "t": 40.012,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 40.072,
+   "line": 18
+  },
+  {
+   "w": "hands",
+   "t": 40.202,
+   "line": 18
+  },
+  {
+   "w": "every",
+   "t": 40.512,
+   "line": 18
+  },
+  {
+   "w": "day.",
+   "t": 40.712,
+   "line": 18
+  },
+  {
+   "w": "No",
+   "t": 41.346,
+   "line": 19
+  },
+  {
+   "w": "more",
+   "t": 41.476,
+   "line": 19
+  },
+  {
+   "w": "cakes.",
+   "t": 41.646,
+   "line": 19
+  },
+  {
+   "w": "No",
+   "t": 41.976,
+   "line": 19
+  },
+  {
+   "w": "more",
+   "t": 42.136,
+   "line": 19
+  },
+  {
+   "w": "Freeze",
+   "t": 42.276,
+   "line": 19
+  },
+  {
+   "w": "Kid.",
+   "t": 42.566,
+   "line": 19
+  },
+  {
+   "w": "Then",
+   "t": 43.171,
+   "line": 20
+  },
+  {
+   "w": "one",
+   "t": 43.281,
+   "line": 20
+  },
+  {
+   "w": "day",
+   "t": 43.461,
+   "line": 20
+  },
+  {
+   "w": "at",
+   "t": 43.601,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 43.661,
+   "line": 20
+  },
+  {
+   "w": "park,",
+   "t": 43.721,
+   "line": 20
+  },
+  {
+   "w": "my",
+   "t": 44.171,
+   "line": 20
+  },
+  {
+   "w": "little",
+   "t": 44.291,
+   "line": 20
+  },
+  {
+   "w": "sister",
+   "t": 44.451,
+   "line": 20
+  },
+  {
+   "w": "Pip",
+   "t": 44.701,
+   "line": 20
+  },
+  {
+   "w": "climbed",
+   "t": 44.901,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 45.141,
+   "line": 20
+  },
+  {
+   "w": "tallest",
+   "t": 45.201,
+   "line": 20
+  },
+  {
+   "w": "slide.",
+   "t": 45.531,
+   "line": 20
+  },
+  {
+   "w": "At",
+   "t": 46.267,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 46.337,
+   "line": 21
+  },
+  {
+   "w": "very",
+   "t": 46.407,
+   "line": 21
+  },
+  {
+   "w": "top,",
+   "t": 46.607,
+   "line": 21
+  },
+  {
+   "w": "she",
+   "t": 46.917,
+   "line": 21
+  },
+  {
+   "w": "slipped.",
+   "t": 47.067,
+   "line": 21
+  },
+  {
+   "w": "Without",
+   "t": 47.722,
+   "line": 22
+  },
+  {
+   "w": "thinking,",
+   "t": 47.972,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 48.352,
+   "line": 22
+  },
+  {
+   "w": "clapped",
+   "t": 48.442,
+   "line": 22
+  },
+  {
+   "w": "as",
+   "t": 48.772,
+   "line": 22
+  },
+  {
+   "w": "hard",
+   "t": 48.872,
+   "line": 22
+  },
+  {
+   "w": "as",
+   "t": 49.112,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 49.212,
+   "line": 22
+  },
+  {
+   "w": "could.",
+   "t": 49.282,
+   "line": 22
+  },
+  {
+   "w": "Pip",
+   "t": 49.963,
+   "line": 23
+  },
+  {
+   "w": "froze",
+   "t": 50.103,
+   "line": 23
+  },
+  {
+   "w": "in",
+   "t": 50.413,
+   "line": 23
+  },
+  {
+   "w": "midair.",
+   "t": 50.473,
+   "line": 23
+  },
+  {
+   "w": "I",
+   "t": 50.993,
+   "line": 23
+  },
+  {
+   "w": "ran",
+   "t": 51.083,
+   "line": 23
+  },
+  {
+   "w": "under",
+   "t": 51.283,
+   "line": 23
+  },
+  {
+   "w": "her",
+   "t": 51.443,
+   "line": 23
+  },
+  {
+   "w": "and",
+   "t": 51.533,
+   "line": 23
+  },
+  {
+   "w": "caught",
+   "t": 51.623,
+   "line": 23
+  },
+  {
+   "w": "her.",
+   "t": 51.833,
+   "line": 23
+  },
+  {
+   "w": "Now",
+   "t": 52.304,
+   "line": 24
+  },
+  {
+   "w": "I",
+   "t": 52.494,
+   "line": 24
+  },
+  {
+   "w": "clap",
+   "t": 52.584,
+   "line": 24
+  },
+  {
+   "w": "for",
+   "t": 52.814,
+   "line": 24
+  },
+  {
+   "w": "everything",
+   "t": 52.914,
+   "line": 24
+  },
+  {
+   "w": "again.",
+   "t": 53.224,
+   "line": 24
+  },
+  {
+   "w": "Especially",
+   "t": 53.714,
+   "line": 24
+  },
+  {
+   "w": "for",
+   "t": 54.154,
+   "line": 24
+  },
+  {
+   "w": "Pip.",
+   "t": 54.264,
+   "line": 24
+  },
+  {
+   "w": "What",
+   "t": 54.888,
+   "line": 25
+  },
+  {
+   "w": "would",
+   "t": 54.978,
+   "line": 25
+  },
+  {
+   "w": "you",
+   "t": 55.068,
+   "line": 25
+  },
+  {
+   "w": "do",
+   "t": 55.158,
+   "line": 25
+  },
+  {
+   "w": "with",
+   "t": 55.278,
+   "line": 25
+  },
+  {
+   "w": "five",
+   "t": 55.398,
+   "line": 25
+  },
+  {
+   "w": "frozen",
+   "t": 55.698,
+   "line": 25
+  },
+  {
+   "w": "seconds?",
+   "t": 56.048,
+   "line": 25
+  }
+ ],
+ "total": 58.077
+}

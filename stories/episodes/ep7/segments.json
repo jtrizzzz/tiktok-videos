@@ -1,0 +1,306 @@
+[
+ {
+  "shot": "hook_clap",
+  "start": 0,
+  "end": 1.29,
+  "f0": 0,
+  "f1": 39,
+  "line": 0
+ },
+ {
+  "shot": "hook_frozen",
+  "start": 1.29,
+  "end": 2.919,
+  "f0": 39,
+  "f1": 88,
+  "line": 0
+ },
+ {
+  "shot": "kai_intro",
+  "start": 2.919,
+  "end": 3.649,
+  "f0": 88,
+  "f1": 109,
+  "line": 1
+ },
+ {
+  "shot": "kai_clap",
+  "start": 3.649,
+  "end": 4.959,
+  "f0": 109,
+  "f1": 149,
+  "line": 1
+ },
+ {
+  "shot": "mom_drop",
+  "start": 4.959,
+  "end": 7.288,
+  "f0": 149,
+  "f1": 219,
+  "line": 2
+ },
+ {
+  "shot": "kitchen_clap",
+  "start": 7.288,
+  "end": 7.698,
+  "f0": 219,
+  "f1": 231,
+  "line": 3
+ },
+ {
+  "shot": "plate_stop",
+  "start": 7.698,
+  "end": 9.25,
+  "f0": 231,
+  "f1": 278,
+  "line": 3
+ },
+ {
+  "shot": "mom_statue",
+  "start": 9.25,
+  "end": 11.086,
+  "f0": 278,
+  "f1": 333,
+  "line": 4
+ },
+ {
+  "shot": "grab_plate",
+  "start": 11.086,
+  "end": 11.866,
+  "f0": 333,
+  "f1": 356,
+  "line": 5
+ },
+ {
+  "shot": "time_again",
+  "start": 11.866,
+  "end": 13.299,
+  "f0": 356,
+  "f1": 399,
+  "line": 5
+ },
+ {
+  "shot": "mom_noticed",
+  "start": 13.299,
+  "end": 14.739,
+  "f0": 399,
+  "f1": 442,
+  "line": 6
+ },
+ {
+  "shot": "recess_clap",
+  "start": 14.739,
+  "end": 16.509,
+  "f0": 442,
+  "f1": 495,
+  "line": 7
+ },
+ {
+  "shot": "yard_frozen",
+  "start": 16.509,
+  "end": 17.96,
+  "f0": 495,
+  "f1": 539,
+  "line": 7
+ },
+ {
+  "shot": "tag_win",
+  "start": 17.96,
+  "end": 19.779,
+  "f0": 539,
+  "f1": 593,
+  "line": 8
+ },
+ {
+  "shot": "bakery_hire",
+  "start": 19.779,
+  "end": 21.978,
+  "f0": 593,
+  "f1": 659,
+  "line": 9
+ },
+ {
+  "shot": "cake_fall",
+  "start": 21.978,
+  "end": 22.948,
+  "f0": 659,
+  "f1": 688,
+  "line": 10
+ },
+ {
+  "shot": "cake_catch",
+  "start": 22.948,
+  "end": 24.087,
+  "f0": 688,
+  "f1": 723,
+  "line": 10
+ },
+ {
+  "shot": "paid_ten",
+  "start": 24.087,
+  "end": 26.399,
+  "f0": 723,
+  "f1": 792,
+  "line": 11
+ },
+ {
+  "shot": "saved_300",
+  "start": 26.399,
+  "end": 28.47,
+  "f0": 792,
+  "f1": 854,
+  "line": 12
+ },
+ {
+  "shot": "freeze_kid",
+  "start": 28.47,
+  "end": 30.045,
+  "f0": 854,
+  "f1": 901,
+  "line": 13
+ },
+ {
+  "shot": "concert_wide",
+  "start": 30.045,
+  "end": 31.585,
+  "f0": 901,
+  "f1": 948,
+  "line": 14
+ },
+ {
+  "shot": "band_finish",
+  "start": 31.585,
+  "end": 32.415,
+  "f0": 948,
+  "f1": 972,
+  "line": 15
+ },
+ {
+  "shot": "concert_clap",
+  "start": 32.415,
+  "end": 33.976,
+  "f0": 972,
+  "f1": 1019,
+  "line": 15
+ },
+ {
+  "shot": "crowd_frozen",
+  "start": 33.976,
+  "end": 36.019,
+  "f0": 1019,
+  "f1": 1081,
+  "line": 16
+ },
+ {
+  "shot": "band_sad",
+  "start": 36.019,
+  "end": 38.622,
+  "f0": 1081,
+  "f1": 1159,
+  "line": 17
+ },
+ {
+  "shot": "stop_clap",
+  "start": 38.622,
+  "end": 39.672,
+  "f0": 1159,
+  "f1": 1190,
+  "line": 18
+ },
+ {
+  "shot": "sit_hands",
+  "start": 39.672,
+  "end": 41.246,
+  "f0": 1190,
+  "f1": 1237,
+  "line": 18
+ },
+ {
+  "shot": "no_cakes",
+  "start": 41.246,
+  "end": 41.916,
+  "f0": 1237,
+  "f1": 1257,
+  "line": 19
+ },
+ {
+  "shot": "no_freeze",
+  "start": 41.916,
+  "end": 43.071,
+  "f0": 1257,
+  "f1": 1292,
+  "line": 19
+ },
+ {
+  "shot": "park_wide",
+  "start": 43.071,
+  "end": 44.111,
+  "f0": 1292,
+  "f1": 1323,
+  "line": 20
+ },
+ {
+  "shot": "pip_climb",
+  "start": 44.111,
+  "end": 46.167,
+  "f0": 1323,
+  "f1": 1385,
+  "line": 20
+ },
+ {
+  "shot": "pip_slip",
+  "start": 46.167,
+  "end": 47.622,
+  "f0": 1385,
+  "f1": 1429,
+  "line": 21
+ },
+ {
+  "shot": "big_clap",
+  "start": 47.622,
+  "end": 49.863,
+  "f0": 1429,
+  "f1": 1496,
+  "line": 22
+ },
+ {
+  "shot": "pip_frozen",
+  "start": 49.863,
+  "end": 50.933,
+  "f0": 1496,
+  "f1": 1528,
+  "line": 23
+ },
+ {
+  "shot": "pip_caught",
+  "start": 50.933,
+  "end": 52.204,
+  "f0": 1528,
+  "f1": 1566,
+  "line": 23
+ },
+ {
+  "shot": "clap_again",
+  "start": 52.204,
+  "end": 53.654,
+  "f0": 1566,
+  "f1": 1610,
+  "line": 24
+ },
+ {
+  "shot": "clap_pip",
+  "start": 53.654,
+  "end": 54.788,
+  "f0": 1610,
+  "f1": 1644,
+  "line": 24
+ },
+ {
+  "shot": "kai_ask",
+  "start": 54.788,
+  "end": 58.077,
+  "f0": 1644,
+  "f1": 1742,
+  "line": 25
+ }
+]
