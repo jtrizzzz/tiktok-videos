@@ -1,0 +1,1255 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.105,
+   "text": "What if your shadow could stand up and help you with anything?"
+  },
+  {
+   "scene": "",
+   "start": 2.445,
+   "end": 5.399,
+   "text": "My name is Milo, and one morning, my shadow peeled right off the floor."
+  },
+  {
+   "scene": "",
+   "start": 5.739,
+   "end": 7.225,
+   "text": "It waved at me, so I named him Dusk."
+  },
+  {
+   "scene": "",
+   "start": 7.565,
+   "end": 9.447,
+   "text": "Dusk cleaned my whole messy room in ten seconds."
+  },
+  {
+   "scene": "",
+   "start": 9.787,
+   "end": 11.844,
+   "text": "Mom thought I did it, so she gave me five dollars."
+  },
+  {
+   "scene": "",
+   "start": 12.184,
+   "end": 14.623,
+   "text": "That gave me an idea. Shadow help, five dollars a job."
+  },
+  {
+   "scene": "",
+   "start": 14.963,
+   "end": 17.131,
+   "text": "Dusk carried groceries for Grandma June next door."
+  },
+  {
+   "scene": "",
+   "start": 17.471,
+   "end": 19.486,
+   "text": "He washed cars and raked giant piles of leaves."
+  },
+  {
+   "scene": "",
+   "start": 19.826,
+   "end": 21.369,
+   "text": "In one month, I made two hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 21.709,
+   "end": 23.069,
+   "text": "Everyone called me the Shadow Boss."
+  },
+  {
+   "scene": "",
+   "start": 23.409,
+   "end": 25.201,
+   "text": "But then, Dusk started doing things on his own."
+  },
+  {
+   "scene": "",
+   "start": 25.541,
+   "end": 27.823,
+   "text": "He knocked over the cookie jar in class, and I got blamed."
+  },
+  {
+   "scene": "",
+   "start": 28.163,
+   "end": 29.625,
+   "text": "That night, Dusk would not even look at me."
+  },
+  {
+   "scene": "",
+   "start": 29.965,
+   "end": 32.597,
+   "text": "Then I got it. Dusk had worked every single day, and he was tired."
+  },
+  {
+   "scene": "",
+   "start": 32.937,
+   "end": 35.147,
+   "text": "So I closed my shadow business and gave him a day off."
+  },
+  {
+   "scene": "",
+   "start": 35.487,
+   "end": 37.074,
+   "text": "We played tag at the park all afternoon."
+  },
+  {
+   "scene": "",
+   "start": 37.414,
+   "end": 38.87,
+   "text": "Dusk was laughing for the first time."
+  },
+  {
+   "scene": "",
+   "start": 39.21,
+   "end": 41.109,
+   "text": "As the sun went down, Dusk started to fade away."
+  },
+  {
+   "scene": "",
+   "start": 41.509,
+   "end": 42.671,
+   "text": "No light means no shadow."
+  },
+  {
+   "scene": "",
+   "start": 43.011,
+   "end": 44.949,
+   "text": "I grabbed my flashlight and pointed it at the ground."
+  },
+  {
+   "scene": "",
+   "start": 45.289,
+   "end": 46.968,
+   "text": "And there he was, my best friend, back again."
+  },
+  {
+   "scene": "",
+   "start": 47.308,
+   "end": 49.399,
+   "text": "Now Dusk works one day a week, and we play the rest."
+  },
+  {
+   "scene": "",
+   "start": 49.749,
+   "end": 50.939,
+   "text": "What would you ask your shadow to do?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "your",
+   "t": 0.41,
+   "line": 0
+  },
+  {
+   "w": "shadow",
+   "t": 0.5,
+   "line": 0
+  },
+  {
+   "w": "could",
+   "t": 0.81,
+   "line": 0
+  },
+  {
+   "w": "stand",
+   "t": 0.94,
+   "line": 0
+  },
+  {
+   "w": "up",
+   "t": 1.22,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "help",
+   "t": 1.44,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.59,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "t": 1.66,
+   "line": 0
+  },
+  {
+   "w": "anything?",
+   "t": 1.76,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.445,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.525,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.715,
+   "line": 1
+  },
+  {
+   "w": "Milo,",
+   "t": 2.835,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.435,
+   "line": 1
+  },
+  {
+   "w": "one",
+   "t": 3.555,
+   "line": 1
+  },
+  {
+   "w": "morning,",
+   "t": 3.675,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 3.935,
+   "line": 1
+  },
+  {
+   "w": "shadow",
+   "t": 4.065,
+   "line": 1
+  },
+  {
+   "w": "peeled",
+   "t": 4.375,
+   "line": 1
+  },
+  {
+   "w": "right",
+   "t": 4.715,
+   "line": 1
+  },
+  {
+   "w": "off",
+   "t": 4.905,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.995,
+   "line": 1
+  },
+  {
+   "w": "floor.",
+   "t": 5.065,
+   "line": 1
+  },
+  {
+   "w": "It",
+   "t": 5.739,
+   "line": 2
+  },
+  {
+   "w": "waved",
+   "t": 5.809,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 6.089,
+   "line": 2
+  },
+  {
+   "w": "me,",
+   "t": 6.159,
+   "line": 2
+  },
+  {
+   "w": "so",
+   "t": 6.319,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.449,
+   "line": 2
+  },
+  {
+   "w": "named",
+   "t": 6.529,
+   "line": 2
+  },
+  {
+   "w": "him",
+   "t": 6.779,
+   "line": 2
+  },
+  {
+   "w": "Dusk.",
+   "t": 6.889,
+   "line": 2
+  },
+  {
+   "w": "Dusk",
+   "t": 7.565,
+   "line": 3
+  },
+  {
+   "w": "cleaned",
+   "t": 7.745,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "t": 7.955,
+   "line": 3
+  },
+  {
+   "w": "whole",
+   "t": 8.075,
+   "line": 3
+  },
+  {
+   "w": "messy",
+   "t": 8.285,
+   "line": 3
+  },
+  {
+   "w": "room",
+   "t": 8.555,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "t": 8.735,
+   "line": 3
+  },
+  {
+   "w": "ten",
+   "t": 8.835,
+   "line": 3
+  },
+  {
+   "w": "seconds.",
+   "t": 9.035,
+   "line": 3
+  },
+  {
+   "w": "Mom",
+   "t": 9.787,
+   "line": 4
+  },
+  {
+   "w": "thought",
+   "t": 10.007,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 10.167,
+   "line": 4
+  },
+  {
+   "w": "did",
+   "t": 10.257,
+   "line": 4
+  },
+  {
+   "w": "it,",
+   "t": 10.437,
+   "line": 4
+  },
+  {
+   "w": "so",
+   "t": 10.627,
+   "line": 4
+  },
+  {
+   "w": "she",
+   "t": 10.737,
+   "line": 4
+  },
+  {
+   "w": "gave",
+   "t": 10.847,
+   "line": 4
+  },
+  {
+   "w": "me",
+   "t": 11.037,
+   "line": 4
+  },
+  {
+   "w": "five",
+   "t": 11.137,
+   "line": 4
+  },
+  {
+   "w": "dollars.",
+   "t": 11.397,
+   "line": 4
+  },
+  {
+   "w": "That",
+   "t": 12.184,
+   "line": 5
+  },
+  {
+   "w": "gave",
+   "t": 12.284,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "t": 12.474,
+   "line": 5
+  },
+  {
+   "w": "an",
+   "t": 12.584,
+   "line": 5
+  },
+  {
+   "w": "idea.",
+   "t": 12.644,
+   "line": 5
+  },
+  {
+   "w": "Shadow",
+   "t": 13.204,
+   "line": 5
+  },
+  {
+   "w": "help,",
+   "t": 13.484,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 13.714,
+   "line": 5
+  },
+  {
+   "w": "dollars",
+   "t": 13.954,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "t": 14.194,
+   "line": 5
+  },
+  {
+   "w": "job.",
+   "t": 14.234,
+   "line": 5
+  },
+  {
+   "w": "Dusk",
+   "t": 14.963,
+   "line": 6
+  },
+  {
+   "w": "carried",
+   "t": 15.153,
+   "line": 6
+  },
+  {
+   "w": "groceries",
+   "t": 15.423,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "t": 15.913,
+   "line": 6
+  },
+  {
+   "w": "Grandma",
+   "t": 15.993,
+   "line": 6
+  },
+  {
+   "w": "June",
+   "t": 16.403,
+   "line": 6
+  },
+  {
+   "w": "next",
+   "t": 16.643,
+   "line": 6
+  },
+  {
+   "w": "door.",
+   "t": 16.863,
+   "line": 6
+  },
+  {
+   "w": "He",
+   "t": 17.471,
+   "line": 7
+  },
+  {
+   "w": "washed",
+   "t": 17.531,
+   "line": 7
+  },
+  {
+   "w": "cars",
+   "t": 17.781,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 18.111,
+   "line": 7
+  },
+  {
+   "w": "raked",
+   "t": 18.201,
+   "line": 7
+  },
+  {
+   "w": "giant",
+   "t": 18.441,
+   "line": 7
+  },
+  {
+   "w": "piles",
+   "t": 18.741,
+   "line": 7
+  },
+  {
+   "w": "of",
+   "t": 19.031,
+   "line": 7
+  },
+  {
+   "w": "leaves.",
+   "t": 19.091,
+   "line": 7
+  },
+  {
+   "w": "In",
+   "t": 19.826,
+   "line": 8
+  },
+  {
+   "w": "one",
+   "t": 19.906,
+   "line": 8
+  },
+  {
+   "w": "month,",
+   "t": 20.036,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 20.246,
+   "line": 8
+  },
+  {
+   "w": "made",
+   "t": 20.376,
+   "line": 8
+  },
+  {
+   "w": "two",
+   "t": 20.566,
+   "line": 8
+  },
+  {
+   "w": "hundred",
+   "t": 20.726,
+   "line": 8
+  },
+  {
+   "w": "dollars.",
+   "t": 20.936,
+   "line": 8
+  },
+  {
+   "w": "Everyone",
+   "t": 21.709,
+   "line": 9
+  },
+  {
+   "w": "called",
+   "t": 22.059,
+   "line": 9
+  },
+  {
+   "w": "me",
+   "t": 22.259,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 22.349,
+   "line": 9
+  },
+  {
+   "w": "Shadow",
+   "t": 22.409,
+   "line": 9
+  },
+  {
+   "w": "Boss.",
+   "t": 22.699,
+   "line": 9
+  },
+  {
+   "w": "But",
+   "t": 23.409,
+   "line": 10
+  },
+  {
+   "w": "then,",
+   "t": 23.499,
+   "line": 10
+  },
+  {
+   "w": "Dusk",
+   "t": 23.749,
+   "line": 10
+  },
+  {
+   "w": "started",
+   "t": 24.019,
+   "line": 10
+  },
+  {
+   "w": "doing",
+   "t": 24.289,
+   "line": 10
+  },
+  {
+   "w": "things",
+   "t": 24.489,
+   "line": 10
+  },
+  {
+   "w": "on",
+   "t": 24.729,
+   "line": 10
+  },
+  {
+   "w": "his",
+   "t": 24.809,
+   "line": 10
+  },
+  {
+   "w": "own.",
+   "t": 24.939,
+   "line": 10
+  },
+  {
+   "w": "He",
+   "t": 25.541,
+   "line": 11
+  },
+  {
+   "w": "knocked",
+   "t": 25.601,
+   "line": 11
+  },
+  {
+   "w": "over",
+   "t": 25.871,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 25.961,
+   "line": 11
+  },
+  {
+   "w": "cookie",
+   "t": 26.021,
+   "line": 11
+  },
+  {
+   "w": "jar",
+   "t": 26.251,
+   "line": 11
+  },
+  {
+   "w": "in",
+   "t": 26.521,
+   "line": 11
+  },
+  {
+   "w": "class,",
+   "t": 26.591,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 27.111,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 27.211,
+   "line": 11
+  },
+  {
+   "w": "got",
+   "t": 27.251,
+   "line": 11
+  },
+  {
+   "w": "blamed.",
+   "t": 27.431,
+   "line": 11
+  },
+  {
+   "w": "That",
+   "t": 28.163,
+   "line": 12
+  },
+  {
+   "w": "night,",
+   "t": 28.273,
+   "line": 12
+  },
+  {
+   "w": "Dusk",
+   "t": 28.503,
+   "line": 12
+  },
+  {
+   "w": "would",
+   "t": 28.793,
+   "line": 12
+  },
+  {
+   "w": "not",
+   "t": 28.893,
+   "line": 12
+  },
+  {
+   "w": "even",
+   "t": 29.023,
+   "line": 12
+  },
+  {
+   "w": "look",
+   "t": 29.173,
+   "line": 12
+  },
+  {
+   "w": "at",
+   "t": 29.353,
+   "line": 12
+  },
+  {
+   "w": "me.",
+   "t": 29.433,
+   "line": 12
+  },
+  {
+   "w": "Then",
+   "t": 29.965,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 30.055,
+   "line": 13
+  },
+  {
+   "w": "got",
+   "t": 30.125,
+   "line": 13
+  },
+  {
+   "w": "it.",
+   "t": 30.365,
+   "line": 13
+  },
+  {
+   "w": "Dusk",
+   "t": 30.685,
+   "line": 13
+  },
+  {
+   "w": "had",
+   "t": 30.865,
+   "line": 13
+  },
+  {
+   "w": "worked",
+   "t": 30.955,
+   "line": 13
+  },
+  {
+   "w": "every",
+   "t": 31.175,
+   "line": 13
+  },
+  {
+   "w": "single",
+   "t": 31.395,
+   "line": 13
+  },
+  {
+   "w": "day,",
+   "t": 31.685,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 31.925,
+   "line": 13
+  },
+  {
+   "w": "he",
+   "t": 32.015,
+   "line": 13
+  },
+  {
+   "w": "was",
+   "t": 32.075,
+   "line": 13
+  },
+  {
+   "w": "tired.",
+   "t": 32.185,
+   "line": 13
+  },
+  {
+   "w": "So",
+   "t": 32.937,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 33.027,
+   "line": 14
+  },
+  {
+   "w": "closed",
+   "t": 33.107,
+   "line": 14
+  },
+  {
+   "w": "my",
+   "t": 33.447,
+   "line": 14
+  },
+  {
+   "w": "shadow",
+   "t": 33.577,
+   "line": 14
+  },
+  {
+   "w": "business",
+   "t": 33.867,
+   "line": 14
+  },
+  {
+   "w": "and",
+   "t": 34.267,
+   "line": 14
+  },
+  {
+   "w": "gave",
+   "t": 34.437,
+   "line": 14
+  },
+  {
+   "w": "him",
+   "t": 34.617,
+   "line": 14
+  },
+  {
+   "w": "a",
+   "t": 34.697,
+   "line": 14
+  },
+  {
+   "w": "day",
+   "t": 34.737,
+   "line": 14
+  },
+  {
+   "w": "off.",
+   "t": 34.927,
+   "line": 14
+  },
+  {
+   "w": "We",
+   "t": 35.487,
+   "line": 15
+  },
+  {
+   "w": "played",
+   "t": 35.547,
+   "line": 15
+  },
+  {
+   "w": "tag",
+   "t": 35.757,
+   "line": 15
+  },
+  {
+   "w": "at",
+   "t": 35.957,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 36.017,
+   "line": 15
+  },
+  {
+   "w": "park",
+   "t": 36.077,
+   "line": 15
+  },
+  {
+   "w": "all",
+   "t": 36.357,
+   "line": 15
+  },
+  {
+   "w": "afternoon.",
+   "t": 36.537,
+   "line": 15
+  },
+  {
+   "w": "Dusk",
+   "t": 37.414,
+   "line": 16
+  },
+  {
+   "w": "was",
+   "t": 37.674,
+   "line": 16
+  },
+  {
+   "w": "laughing",
+   "t": 37.784,
+   "line": 16
+  },
+  {
+   "w": "for",
+   "t": 38.184,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 38.254,
+   "line": 16
+  },
+  {
+   "w": "first",
+   "t": 38.324,
+   "line": 16
+  },
+  {
+   "w": "time.",
+   "t": 38.554,
+   "line": 16
+  },
+  {
+   "w": "As",
+   "t": 39.21,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 39.28,
+   "line": 17
+  },
+  {
+   "w": "sun",
+   "t": 39.35,
+   "line": 17
+  },
+  {
+   "w": "went",
+   "t": 39.55,
+   "line": 17
+  },
+  {
+   "w": "down,",
+   "t": 39.69,
+   "line": 17
+  },
+  {
+   "w": "Dusk",
+   "t": 40.05,
+   "line": 17
+  },
+  {
+   "w": "started",
+   "t": 40.29,
+   "line": 17
+  },
+  {
+   "w": "to",
+   "t": 40.6,
+   "line": 17
+  },
+  {
+   "w": "fade",
+   "t": 40.68,
+   "line": 17
+  },
+  {
+   "w": "away.",
+   "t": 40.77,
+   "line": 17
+  },
+  {
+   "w": "No",
+   "t": 41.509,
+   "line": 18
+  },
+  {
+   "w": "light",
+   "t": 41.639,
+   "line": 18
+  },
+  {
+   "w": "means",
+   "t": 41.899,
+   "line": 18
+  },
+  {
+   "w": "no",
+   "t": 42.139,
+   "line": 18
+  },
+  {
+   "w": "shadow.",
+   "t": 42.269,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 43.011,
+   "line": 19
+  },
+  {
+   "w": "grabbed",
+   "t": 43.061,
+   "line": 19
+  },
+  {
+   "w": "my",
+   "t": 43.371,
+   "line": 19
+  },
+  {
+   "w": "flashlight",
+   "t": 43.501,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 44.031,
+   "line": 19
+  },
+  {
+   "w": "pointed",
+   "t": 44.141,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 44.401,
+   "line": 19
+  },
+  {
+   "w": "at",
+   "t": 44.461,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 44.521,
+   "line": 19
+  },
+  {
+   "w": "ground.",
+   "t": 44.581,
+   "line": 19
+  },
+  {
+   "w": "And",
+   "t": 45.289,
+   "line": 20
+  },
+  {
+   "w": "there",
+   "t": 45.379,
+   "line": 20
+  },
+  {
+   "w": "he",
+   "t": 45.489,
+   "line": 20
+  },
+  {
+   "w": "was,",
+   "t": 45.589,
+   "line": 20
+  },
+  {
+   "w": "my",
+   "t": 45.869,
+   "line": 20
+  },
+  {
+   "w": "best",
+   "t": 45.999,
+   "line": 20
+  },
+  {
+   "w": "friend,",
+   "t": 46.209,
+   "line": 20
+  },
+  {
+   "w": "back",
+   "t": 46.499,
+   "line": 20
+  },
+  {
+   "w": "again.",
+   "t": 46.699,
+   "line": 20
+  },
+  {
+   "w": "Now",
+   "t": 47.308,
+   "line": 21
+  },
+  {
+   "w": "Dusk",
+   "t": 47.478,
+   "line": 21
+  },
+  {
+   "w": "works",
+   "t": 47.748,
+   "line": 21
+  },
+  {
+   "w": "one",
+   "t": 47.968,
+   "line": 21
+  },
+  {
+   "w": "day",
+   "t": 48.108,
+   "line": 21
+  },
+  {
+   "w": "a",
+   "t": 48.228,
+   "line": 21
+  },
+  {
+   "w": "week,",
+   "t": 48.278,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 48.648,
+   "line": 21
+  },
+  {
+   "w": "we",
+   "t": 48.738,
+   "line": 21
+  },
+  {
+   "w": "play",
+   "t": 48.818,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 49.008,
+   "line": 21
+  },
+  {
+   "w": "rest.",
+   "t": 49.088,
+   "line": 21
+  },
+  {
+   "w": "What",
+   "t": 49.749,
+   "line": 22
+  },
+  {
+   "w": "would",
+   "t": 49.839,
+   "line": 22
+  },
+  {
+   "w": "you",
+   "t": 49.929,
+   "line": 22
+  },
+  {
+   "w": "ask",
+   "t": 50.009,
+   "line": 22
+  },
+  {
+   "w": "your",
+   "t": 50.189,
+   "line": 22
+  },
+  {
+   "w": "shadow",
+   "t": 50.279,
+   "line": 22
+  },
+  {
+   "w": "to",
+   "t": 50.559,
+   "line": 22
+  },
+  {
+   "w": "do?",
+   "t": 50.659,
+   "line": 22
+  }
+ ],
+ "total": 52.539
+}

@@ -1,0 +1,21 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "poof", "word": "peeled", "gain": 0.4},
+  {"type": "boing", "word": "waved", "gain": 0.25},
+  {"type": "clicks", "shot": "clean_fly"},
+  {"type": "ding", "word": "seconds", "gain": 0.35},
+  {"type": "ding", "word": "dollars", "shot": "mom_pay", "gain": 0.45},
+  {"type": "ding", "word": "idea", "gain": 0.35},
+  {"type": "ding", "word": "june", "shot": "june_pay", "gain": 0.4},
+  {"type": "ding", "word": "cars", "gain": 0.35},
+  {"type": "ding", "word": "leaves", "gain": 0.35},
+  {"type": "ticks", "shot": "money_200"},
+  {"type": "ding", "word": "dollars", "shot": "money_200", "gain": 0.45},
+  {"type": "ding", "word": "boss", "gain": 0.45},
+  {"type": "boom", "word": "jar", "gain": 0.35},
+  {"type": "buzzer", "word": "blamed", "gain": 0.25},
+  {"type": "boing", "word": "tag", "gain": 0.3},
+  {"type": "click", "word": "pointed", "gain": 0.7},
+  {"type": "ding", "word": "friend", "gain": 0.45},
+  {"type": "ding", "word": "play", "gain": 0.35}
+ ]}

@@ -1,0 +1,282 @@
+[
+ {
+  "shot": "hook_peel",
+  "start": 0,
+  "end": 1.29,
+  "f0": 0,
+  "f1": 39,
+  "line": 0
+ },
+ {
+  "shot": "hook_help",
+  "start": 1.29,
+  "end": 2.345,
+  "f0": 39,
+  "f1": 70,
+  "line": 0
+ },
+ {
+  "shot": "milo_intro",
+  "start": 2.345,
+  "end": 3.875,
+  "f0": 70,
+  "f1": 116,
+  "line": 1
+ },
+ {
+  "shot": "shadow_peel",
+  "start": 3.875,
+  "end": 5.639,
+  "f0": 116,
+  "f1": 169,
+  "line": 1
+ },
+ {
+  "shot": "dusk_wave",
+  "start": 5.639,
+  "end": 7.465,
+  "f0": 169,
+  "f1": 224,
+  "line": 2
+ },
+ {
+  "shot": "clean_fly",
+  "start": 7.465,
+  "end": 8.675,
+  "f0": 224,
+  "f1": 260,
+  "line": 3
+ },
+ {
+  "shot": "clean_done",
+  "start": 8.675,
+  "end": 9.687,
+  "f0": 260,
+  "f1": 291,
+  "line": 3
+ },
+ {
+  "shot": "mom_pay",
+  "start": 9.687,
+  "end": 12.084,
+  "f0": 291,
+  "f1": 363,
+  "line": 4
+ },
+ {
+  "shot": "idea",
+  "start": 12.084,
+  "end": 13.144,
+  "f0": 363,
+  "f1": 394,
+  "line": 5
+ },
+ {
+  "shot": "help_sign",
+  "start": 13.144,
+  "end": 14.863,
+  "f0": 394,
+  "f1": 446,
+  "line": 5
+ },
+ {
+  "shot": "groceries",
+  "start": 14.863,
+  "end": 15.933,
+  "f0": 446,
+  "f1": 478,
+  "line": 6
+ },
+ {
+  "shot": "june_pay",
+  "start": 15.933,
+  "end": 17.371,
+  "f0": 478,
+  "f1": 521,
+  "line": 6
+ },
+ {
+  "shot": "wash_car",
+  "start": 17.371,
+  "end": 18.141,
+  "f0": 521,
+  "f1": 544,
+  "line": 7
+ },
+ {
+  "shot": "rake_leaves",
+  "start": 18.141,
+  "end": 19.726,
+  "f0": 544,
+  "f1": 592,
+  "line": 7
+ },
+ {
+  "shot": "money_200",
+  "start": 19.726,
+  "end": 21.609,
+  "f0": 592,
+  "f1": 648,
+  "line": 8
+ },
+ {
+  "shot": "shadow_boss",
+  "start": 21.609,
+  "end": 23.309,
+  "f0": 648,
+  "f1": 699,
+  "line": 9
+ },
+ {
+  "shot": "dusk_own",
+  "start": 23.309,
+  "end": 25.441,
+  "f0": 699,
+  "f1": 763,
+  "line": 10
+ },
+ {
+  "shot": "jar_knock",
+  "start": 25.441,
+  "end": 27.051,
+  "f0": 763,
+  "f1": 812,
+  "line": 11
+ },
+ {
+  "shot": "blamed",
+  "start": 27.051,
+  "end": 28.063,
+  "f0": 812,
+  "f1": 842,
+  "line": 11
+ },
+ {
+  "shot": "dusk_sulk",
+  "start": 28.063,
+  "end": 29.865,
+  "f0": 842,
+  "f1": 896,
+  "line": 12
+ },
+ {
+  "shot": "milo_realize",
+  "start": 29.865,
+  "end": 30.625,
+  "f0": 896,
+  "f1": 919,
+  "line": 13
+ },
+ {
+  "shot": "dusk_tired",
+  "start": 30.625,
+  "end": 32.837,
+  "f0": 919,
+  "f1": 985,
+  "line": 13
+ },
+ {
+  "shot": "closed_sign",
+  "start": 32.837,
+  "end": 34.377,
+  "f0": 985,
+  "f1": 1031,
+  "line": 14
+ },
+ {
+  "shot": "day_off",
+  "start": 34.377,
+  "end": 35.387,
+  "f0": 1031,
+  "f1": 1062,
+  "line": 14
+ },
+ {
+  "shot": "play_tag",
+  "start": 35.387,
+  "end": 37.314,
+  "f0": 1062,
+  "f1": 1119,
+  "line": 15
+ },
+ {
+  "shot": "dusk_laugh",
+  "start": 37.314,
+  "end": 39.11,
+  "f0": 1119,
+  "f1": 1173,
+  "line": 16
+ },
+ {
+  "shot": "sunset",
+  "start": 39.11,
+  "end": 39.99,
+  "f0": 1173,
+  "f1": 1200,
+  "line": 17
+ },
+ {
+  "shot": "dusk_fade",
+  "start": 39.99,
+  "end": 41.409,
+  "f0": 1200,
+  "f1": 1242,
+  "line": 17
+ },
+ {
+  "shot": "milo_worry",
+  "start": 41.409,
+  "end": 42.911,
+  "f0": 1242,
+  "f1": 1287,
+  "line": 18
+ },
+ {
+  "shot": "grab_light",
+  "start": 42.911,
+  "end": 43.971,
+  "f0": 1287,
+  "f1": 1319,
+  "line": 19
+ },
+ {
+  "shot": "point_light",
+  "start": 43.971,
+  "end": 45.189,
+  "f0": 1319,
+  "f1": 1356,
+  "line": 19
+ },
+ {
+  "shot": "dusk_back",
+  "start": 45.189,
+  "end": 47.208,
+  "f0": 1356,
+  "f1": 1416,
+  "line": 20
+ },
+ {
+  "shot": "now_work",
+  "start": 47.208,
+  "end": 48.588,
+  "f0": 1416,
+  "f1": 1458,
+  "line": 21
+ },
+ {
+  "shot": "now_play",
+  "start": 48.588,
+  "end": 49.649,
+  "f0": 1458,
+  "f1": 1489,
+  "line": 21
+ },
+ {
+  "shot": "milo_ask",
+  "start": 49.649,
+  "end": 52.539,
+  "f0": 1489,
+  "f1": 1576,
+  "line": 22
+ }
+]
