@@ -166,7 +166,7 @@ export const SHOTS = {
     return t => { const k = growK(t, tg, .6); sf.scale.setScalar(k);
       p.reset(); p.idle(t, .4); p.userData.torso.rotation.x = t < tg ? .1 : 0; const u = smooth(tg + .05, tg + .35, t); p.userData.armR.rotation.x = lerp(a, -.2, u); p.userData.head.rotation.x = -.55 * u; p.setFace(t < tg ? 'smile' : t < tg + .5 ? 'shock' : 'happy');
       sp(t, tg, [7.5, SOIL + 1.4, 1.6]);
-      c.cam([{ t: 0, p: [3.2, 4.0, 11], l: [7.0, 3.3, 0.8], fov: 40 }, { t: tg, p: [3.2, 4.0, 11], l: [7.0, 3.4, 0.8], fov: 40 }, { t: tg + .7, p: [1.5, 4.6, 23], l: [7.2, 8.6, 0.8], fov: 46, e: 'out' }, { t: c.I.dur + .2, p: [1.4, 4.6, 23.5], l: [7.2, 8.8, 0.8], fov: 46 }], t);
+      c.cam([{ t: 0, p: [3.2, 4.0, 11], l: [7.0, 3.3, 0.8], fov: 40 }, { t: tg, p: [3.2, 4.0, 11], l: [7.0, 3.4, 0.8], fov: 40 }, { t: tg + .7, p: [3.6, 3.0, 16.5], l: [7.5, 14.6, 0.8], fov: 46, e: 'out' }, { t: c.I.dur + .2, p: [3.4, 3.0, 17.2], l: [7.5, 14.9, 0.8], fov: 46 }], t);
       popAt(c, 'x10', GREEN, [7.5, 17.8, 1.6], tg + .45, t, .08); c.ov.speed = t > tg ? .6 * Math.exp(-(t - tg) * 2.5) : 0; };
   },
   // ---------------- L1 ----------------
@@ -184,7 +184,7 @@ export const SHOTS = {
   wilt_close(c) {
     garden(c, { wilted: [[7.6, 1], [12.4, 1]] }); const s = sprout(); s.scale.setScalar(1.5); s.position.set(10, SOIL, 2); c.scene.add(s); const p = felix(c, 10.2, 0, -1.3, 0);
     return t => { s.setDroop(smooth(.1, c.I.dur - .1, t)); p.reset(); p.idle(t, .3); p.userData.head.rotation.x = .4; p.setFace('sad');
-      c.cam([{ t: 0, p: [11.2, 3.5, 6.6], l: [10.1, 3.1, 1.4], fov: 38 }, { t: c.I.dur, p: [10.9, 3.4, 5.8], l: [10.1, 3.0, 1.4], fov: 38 }], t); };
+      c.cam([{ t: 0, p: [12.2, 5.0, 10.6], l: [10.1, 3.0, 1.0], fov: 38 }, { t: c.I.dur, p: [12.0, 4.9, 9.9], l: [10.1, 2.9, 1.0], fov: 38 }], t); };
   },
   // ---------------- L3 ----------------
   morning_walk(c) {
@@ -205,7 +205,7 @@ export const SHOTS = {
     const p = felix(c, 7.5, 0, -1, 0); const a = reachTo(p, 'R', [7.5, SOIL + .72 + .2, 1.6], .3); const z0 = p.position.z, x0 = p.position.x; const tg = .04;
     return t => { tp.scale.setScalar(growK(t, tg, .5)); const u = smooth(.05, .5, t);
       p.reset(); p.position.z = z0 - 2.0 * u; p.position.x = x0 - .9 * u; p.rotation.y = .3 * u; p.userData.torso.rotation.x = .3 * (1 - u) - .1 * u; p.userData.armR.rotation.x = lerp(a, -.3, u); p.userData.armL.rotation.x = -.6 * u; p.userData.head.rotation.x = -.5 * u; p.setFace(t < .7 ? 'shock' : 'happy');
-      c.cam([{ t: 0, p: [3.8, 4.0, 11.0], l: [6.8, 3.6, 0.6], fov: 44 }, { t: .55, p: [2.6, 4.8, 17.5], l: [6.8, 5.0, 0.4], fov: 46, e: 'out' }, { t: c.I.dur + .3, p: [2.5, 4.9, 18], l: [6.8, 5.1, 0.4], fov: 46 }], t, t > tg ? .05 * Math.exp(-(t - tg) * 3) : 0);
+      c.cam([{ t: 0, p: [3.8, 4.0, 11.0], l: [6.8, 3.6, 0.6], fov: 44 }, { t: .55, p: [2.6, 6.2, 18.5], l: [6.6, 4.0, 0.2], fov: 48, e: 'out' }, { t: c.I.dur + .3, p: [2.5, 6.3, 19], l: [6.6, 4.1, 0.2], fov: 48 }], t, t > tg ? .05 * Math.exp(-(t - tg) * 3) : 0);
       popAt(c, 'x10', GREEN, [8.6, 10.2, 1.6], tg + .35, t); c.ov.speed = .7 * Math.exp(-t * 2.2); };
   },
   // ---------------- L5 ----------------
@@ -228,7 +228,7 @@ export const SHOTS = {
   // ---------------- L7 ----------------
   sunflowers(c) {
     garden(c); const sfs = [8.2, 10.6, 13].map(x => { const s = sunflower(); s.position.set(x, SOIL, 1.6); s.scale.setScalar(.1); c.scene.add(s); return s; });
-    const p = felix(c, 10.4, 0, 6.4, Math.PI);
+    const p = felix(c, 10.4, 0, 6.4, Math.PI); p.visible = false;
     return t => { sfs.forEach((s, i) => s.scale.setScalar(growK(t, .02 + i * .07, .45))); p.reset(); p.idle(t); p.userData.head.rotation.x = -.6; p.cheer(t);
       c.cam([{ t: 0, p: [12.4, 2.2, 17.5], l: [10.6, 7.8, 1.6], fov: 52 }, { t: c.I.dur, p: [12.6, 2.2, 18.5], l: [10.6, 8.4, 1.6], fov: 52 }], t); };
   },
@@ -261,9 +261,9 @@ export const SHOTS = {
   // ---------------- L9 ----------------
   fair_prize(c) {
     fair(c); const pk = pumpkin(); pk.position.set(0, 1, -6.2); c.scene.add(pk);
-    const p = felix(c, -5.6, 1, -3.4, .5); const jd = add(c, MK.judge(), 5.8, 1, -3.2, -Math.PI / 2 + .2, 1.08);
+    const p = felix(c, -5.6, 1, -3.4, .5); const jd = add(c, MK.judge(), 3.0, 1, -3.6, -Math.PI / 2 + .2, 1.08);
     const ros = rosette(); c.scene.add(ros); const tf = w(c, 'first', 0, .2); const pin = new THREE.Vector3(1.3, 4.6, -1.5);
-    const ks = kidsAt(c, [[-6.6, 2.4, Math.PI - .3, 1], [-4.6, 5.6, Math.PI - .4, 2], [5.4, 2.0, Math.PI + .3, 3], [7.0, 5.0, Math.PI + .4, 4], [-8, 8, Math.PI - .4, 5], [8.6, 8.4, Math.PI + .4, 6]]);
+    const ks = kidsAt(c, [[-6.6, 2.4, Math.PI - .3, 1], [5.4, 2.0, Math.PI + .3, 3]]);
     return t => { jd.reset(); jd.idle(t); jd.blinkAt(t, 'smile'); const u = smooth(tf - .4, tf, t); jd.userData.armR.rotation.x = -1.3 * u; jd.userData.armR.rotation.z = -.3 * u;
       if (t < tf) { const h = handWorld(jd, 'R'); ros.position.set(h.x - .2, h.y + .2, h.z + .3); } else ros.position.copy(pin); ros.rotation.y = 0;
       p.reset(); if (t > tf) p.cheer(t); else p.idle(t); p.setFace(t > tf ? 'happy' : 'smile');
@@ -272,23 +272,23 @@ export const SHOTS = {
   },
   // ---------------- L10 ----------------
   carrot_school(c) {
-    S.schoolyard(c); lyingCarrot(c, 4, 0); const p = felix(c, 7.4, 0, 6.2, -.5);
-    const ks = kidsAt(c, [[0.4, -5.5, 1.2, 11], [0.6, -1.2, 1.4, 12], [1.2, 2.6, 1.6, 13], [7.6, -6.5, -1.0, 14], [7.8, -2.6, -1.3, 15], [-1.6, -8.5, .9, 16], [5.6, -9.5, -.4, 17], [9.6, 1.0, -1.6, 18]]);
+    S.schoolyard(c); lyingCarrot(c, 4, 0); const p = felix(c, 3.4, 0, -6.6, 0);
+    const ks = kidsAt(c, [[0.4, -5.5, 1.2, 11], [0.6, -1.2, 1.4, 12], [1.2, 2.6, 1.6, 13], [6.4, -6.5, -1.0, 14], [6.6, -2.6, -1.3, 15], [-1.6, -8.5, .9, 16], [6.8, 1.0, -1.6, 18]]);
     return t => { p.reset(); p.idle(t); p.wave(t, 'R'); p.blinkAt(t, 'happy'); ks.forEach((k, i) => { k.reset(); k.cheer(t + i * .35); k.setFace('happy'); });
       c.cam([{ t: 0, p: [5.2, 16, 16.5], l: [3.6, 0, -3], fov: 46 }, { t: c.I.dur, p: [5.2, 15.4, 15.6], l: [3.6, 0, -3], fov: 46 }], t); };
   },
   kids_eat(c) {
     S.schoolyard(c); lyingCarrot(c, 4, 0);
-    const ks = kidsAt(c, [[1.0, 4.0, .3, 21], [5.2, 6.4, -.1, 22]]); const sl = ks.map(() => carrotSlice(c));
+    const ks = kidsAt(c, [[1.6, 4.0, .3, 21], [4.6, 5.6, -.15, 22]]); const sl = ks.map(() => carrotSlice(c));
     return t => { ks.forEach((k, i) => { k.reset(); k.idle(t + i); const u = k.userData; u.armR.rotation.x = -1.55 + Math.sin(t * 6 + i) * .1; u.armR.rotation.z = -.35; const h = handWorld(k, 'R'); sl[i].position.set(h.x, h.y + .55, h.z + .25); sl[i].rotation.set(Math.PI / 2 - .2, 0, 0); k.setFace(Math.sin(t * 9 + i * 2) > 0 ? 'chew' : 'happy'); });
       c.cam([{ t: 0, p: [4.0, 5.4, 17.5], l: [3.2, 4.3, 4.6], fov: 44 }, { t: c.I.dur, p: [4.0, 5.3, 16.6], l: [3.2, 4.3, 4.6], fov: 44 }], t); };
   },
   // ---------------- L11 ----------------
   garden_king(c) {
     fair(c, 'GARDEN KING'); const p = felix(c, 0, 1, -4.2, 0, { crown: true }); const sp = K.sparkles(70, '#ffe08a', 12); c.scene.add(sp);
-    const ks = kidsAt(c, [[-6.4, 2.6, Math.PI - .4, 31], [-4.6, 5.6, Math.PI - .3, 32], [4.8, 2.4, Math.PI + .4, 33], [6.6, 5.4, Math.PI + .3, 34], [-8.2, 7.6, Math.PI - .4, 35], [8.4, 8, Math.PI + .4, 36]]);
+    const ks = [];
     return t => { p.reset(); p.idle(t); p.wave(t, 'R'); p.blinkAt(t, 'happy'); ks.forEach((k, i) => { k.reset(); k.cheer(t + i * .3); k.setFace('happy'); }); sp.position.set(0, 8, -4); sp.burst((t % 1.1) + .1, 6);
-      c.cam([{ t: 0, p: [0, 6.2, 19], l: [0, 6.4, -6], fov: 48 }, { t: c.I.dur, p: [0, 6.0, 17.5], l: [0, 6.4, -6], fov: 48 }], t); };
+      c.cam([{ t: 0, p: [0, 7.0, 15.5], l: [0, 4.8, -6], fov: 48 }, { t: c.I.dur, p: [0, 6.9, 14.5], l: [0, 4.8, -6], fov: 48 }], t); };
   },
   // ---------------- L12 ----------------
   trip(c) {
@@ -299,7 +299,7 @@ export const SHOTS = {
   },
   // ---------------- L13 ----------------
   hands_grass(c) {
-    garden(c); const p = felix(c, -6, 0, 2.2, 0); const F = fallPose(p); F(1, 0); lawn(c, false, handSkip(p)); const hl = handWorld(p, 'L'), hr = handWorld(p, 'R'); const mid = [(hl.x + hr.x) / 2, 0, (hl.z + hr.z) / 2];
+    c.closeup = true; garden(c); const p = felix(c, -6, 0, 2.2, 0); const F = fallPose(p); F(1, 0); lawn(c, false, handSkip(p)); const hl = handWorld(p, 'L'), hr = handWorld(p, 'R'); const mid = [(hl.x + hr.x) / 2, 0, (hl.z + hr.z) / 2];
     const tl = w(c, 'landed', 0, .6); const sp = sparkleFx(c, '#c6ff9a', 40, 9);
     return t => { F(1, t); sp(t, tl, [mid[0], .4, mid[2]], 3);
       c.cam([{ t: 0, p: [mid[0] + 7.0, 5.2, mid[2] + 3.6], l: [mid[0], 1.0, mid[2] - .6], fov: 40 }, { t: c.I.dur, p: [mid[0] + 6.4, 4.9, mid[2] + 3.3], l: [mid[0], 1.0, mid[2] - .6], fov: 40 }], t); };
@@ -308,7 +308,7 @@ export const SHOTS = {
   lawn_up(c) {
     garden(c); const p = felix(c, -6, 0, 2.2, 0); const F = fallPose(p); F(1, 0); const L = lawn(c, true, handSkip(p)); const ts = w(c, 'shot', 0, .45);
     return t => { const g = growK(t, ts, .45, 1, 10); L.setH(g, 1 + (g - 1) / 9 * 2.5); F(1, t); p.setFace(t > ts ? 'shock' : 'nervous');
-      c.cam([{ t: 0, p: [0.5, 6.5, 13], l: [-6, 2.2, 2.0], fov: 46 }, { t: ts, p: [0.5, 6.5, 13], l: [-6, 2.2, 2.0], fov: 46 }, { t: c.I.dur + .2, p: [2.5, 13.5, 21], l: [-6, 5.0, 1.0], fov: 48, e: 'out' }], t, t > ts ? .05 * Math.exp(-(t - ts) * 3) : 0);
+      c.cam([{ t: 0, p: [-2.0, 7.5, 12.5], l: [-6.2, -1.6, 0.6], fov: 46 }, { t: ts, p: [-2.0, 7.5, 12.5], l: [-6.2, -1.6, 0.6], fov: 46 }, { t: c.I.dur + .2, p: [-3.0, 16.5, 15.0], l: [-6.2, -5.0, -1.6], fov: 48, e: 'out' }], t, t > ts ? .05 * Math.exp(-(t - ts) * 3) : 0);
       c.ov.speed = t > ts ? .6 * Math.exp(-(t - ts) * 2.5) : 0; };
   },
   lawn_door(c) {
@@ -319,7 +319,7 @@ export const SHOTS = {
   // ---------------- L15 ----------------
   mom_lost(c) {
     const cam = [-1.6, 6.4, -3.2], mp = [-4.4, -9.2];
-    garden(c); const L = lawn(c, true, (x, z) => { const ax = cam[0] - mp[0], az = cam[2] - mp[1]; const k = clamp(((x - mp[0]) * ax + (z - mp[1]) * az) / (ax * ax + az * az)); const dx = x - (mp[0] + ax * k), dz = z - (mp[1] + az * k); return dx * dx + dz * dz < 2.2 * 2.2; }); L.setH(10, 3.5);
+    c.closeup = true; garden(c); const L = lawn(c, true, (x, z) => { const ax = cam[0] - mp[0], az = cam[2] - mp[1]; const k = clamp(((x - mp[0]) * ax + (z - mp[1]) * az) / (ax * ax + az * az)); const dx = x - (mp[0] + ax * k), dz = z - (mp[1] + az * k); return dx * dx + dz * dz < 2.2 * 2.2; }); L.setH(10, 3.5);
     const m = add(c, MK.mom(), mp[0], 0, mp[1], face2(mp[0], mp[1], cam[0], cam[2]) + .3, 1.05);
     return t => { m.reset(); m.idle(t); const u = m.userData; u.armL.rotation.x = u.armR.rotation.x = -1.25; u.armL.rotation.z = -.5 - Math.sin(t * 5) * .15; u.armR.rotation.z = .5 + Math.sin(t * 5) * .15; u.head.rotation.y = Math.sin(t * 2.6) * .45; m.setFace('nervous');
       c.cam([{ t: 0, p: cam, l: [mp[0], 5.0, mp[1]], fov: 50 }, { t: c.I.dur, p: [cam[0] + .3, cam[1], cam[2] + .4], l: [mp[0], 5.0, mp[1]], fov: 50 }], t); };
@@ -366,7 +366,7 @@ export const SHOTS = {
   farmers_sad(c) {
     orchard(c); c.fx.grade.warm.value = 1.2; const fm = farmers(c, [[8.4, 4.6, .3], [11, 4.4, 0], [13.6, 4.6, -.3]]);
     return t => { fm.forEach((f, i) => { f.reset(); f.idle(t + i, .3); f.userData.head.rotation.x = .3; f.blinkAt(t + i * .4, 'sad'); });
-      c.cam([{ t: 0, p: [12.6, 5.6, 20.5], l: [11, 4.4, 6], fov: 44 }, { t: c.I.dur, p: [12.4, 5.5, 19.2], l: [11, 4.4, 6], fov: 44 }], t); };
+      c.cam([{ t: 0, p: [11, 6.0, 24.5], l: [11, 4.2, 4.5], fov: 44 }, { t: c.I.dur, p: [11, 5.9, 23.5], l: [11, 4.2, 4.5], fov: 44 }], t); };
   },
   // ---------------- L21 ----------------
   farmers_look(c) {
@@ -374,8 +374,8 @@ export const SHOTS = {
     const p = felix(c, 10.2, 0, 15.5, Math.PI, { gloves: true }); const tt = w(c, 'turned', 0, .3);
     const r0 = [Math.PI / 2 - .3, Math.PI * .1, -Math.PI / 2 + .3];
     return t => { const u = smooth(tt, tt + .35, t); fm.forEach((f, i) => { f.reset(); f.idle(t + i, .3); const r1 = face2(f.position.x, f.position.z, 10.2, 15.5); f.rotation.y = lerp(r0[i], r1, u); f.userData.head.rotation.x = .3 * (1 - u); f.setFace(u > .5 ? 'shock' : 'sad'); });
-      p.reset(); p.idle(t, .3);
-      c.cam([{ t: 0, p: [12.6, 6.4, 22.5], l: [10.6, 4.4, 6], fov: 42 }, { t: c.I.dur + .4, p: [12.2, 6.2, 21], l: [10.6, 4.4, 6], fov: 42 }], t); };
+      p.visible = false;
+      c.cam([{ t: 0, p: [10.6, 5.8, 23.5], l: [11, 4.2, 4.5], fov: 44 }, { t: c.I.dur + .4, p: [10.6, 5.7, 22.0], l: [11, 4.2, 4.5], fov: 44 }], t); };
   },
   // ---------------- L22 ----------------
   gloves_off(c) {
@@ -397,22 +397,22 @@ export const SHOTS = {
     const tt = w(c, 'touched', 0, .1); const sp = sparkleFx(c, '#c6ff9a', 50, 11);
     return t => { const k = smooth(tt + .1, tt + .5, t); T.alive(k); c.fx.grade.warm.value = 1.2 * (1 - k * .6); p.reset(); p.userData.torso.rotation.x = .05; p.userData.armR.rotation.x = lerp(0, a, smooth(0, tt, t)); p.setFace(t > tt + .2 ? 'happy' : 'determined');
       sp(t, tt + .05, [0, 8.5, 0], 6);
-      c.cam([{ t: 0, p: [-8.8, 4.0, -0.6], l: [0.3, 4.9, 1.0], fov: 52 }, { t: c.I.dur, p: [-8.3, 4.0, -0.5], l: [0.3, 5.0, 1.0], fov: 52 }], t); };
+      c.cam([{ t: 0, p: [-9.6, 5.6, -0.8], l: [0.3, 3.4, 1.0], fov: 52 }, { t: c.I.dur, p: [-9.1, 5.6, -0.7], l: [0.3, 3.5, 1.0], fov: 52 }], t); };
   },
   tree_giant(c) {
-    const O = orchard(c); const T = O.T0; T.alive(1); c.fx.grade.warm.value = .5; const p = felix(c, 0, 0, 1.6, Math.PI);
+    c.wide = true; const O = orchard(c); const T = O.T0; T.alive(1); c.fx.grade.warm.value = .5; const p = felix(c, 0, 0, 1.6, Math.PI);
     const fm = farmers(c, [[-7, 7, .6], [6.5, 8.5, -.5], [10, 2, -1.2]]);
     return t => { const s = growK(t, .02, 1.0, 1, 10); T.scale.setScalar(s); const rt = .7 * s; p.reset(); p.position.z = Math.max(1.6, rt + 1.3); p.cheer(t); p.setFace('shock');
-      fm.forEach((f, i) => { f.reset(); f.cheer(t + i * .3); f.setFace('happy'); });
+      fm.forEach((f, i) => { f.reset(); f.cheer(t + i * .3); f.setFace('happy'); f.visible = t < .2; }); p.visible = t < .2; if (t >= .2) c.scene.traverse(o => { if (o.setFace) o.visible = false; });
       c.cam([{ t: 0, p: [10, 5, 30], l: [0, 9, 0], fov: 50 }, { t: 1.0, p: [55, 12, 175], l: [0, 64, 0], fov: 50, e: 'out' }, { t: c.I.dur + .5, p: [56, 12, 180], l: [0, 65, 0], fov: 50 }], t, .04 * Math.exp(-t * 2));
       popAt(c, 'x10', GREEN, [0, 140, 0], .7, t); c.ov.speed = .7 * Math.exp(-t * 2); };
   },
   // ---------------- L24 ----------------
   felix_ask(c) {
     const O = orchard(c); const T = O.T0; T.alive(1); T.scale.setScalar(10); c.fx.grade.warm.value = .5; const p = felix(c, 4, 0, 90, .1);
-    const fm = farmers(c, [[-3, 80, .3], [11, 79, -.4]]);
+    const fm = farmers(c, [[2.4, 82, .3], [6.0, 81.5, -.4]]);
     return t => { p.reset(); p.idle(t, .4); p.blinkAt(t, 'smile'); fm.forEach((f, i) => { f.reset(); f.cheer(t + i * .4); f.setFace('happy'); });
-      c.cam([{ t: 0, p: [5.6, 3.0, 102], l: [3.4, 30, 40], fov: 60 }, { t: c.I.dur, p: [5.4, 3.1, 100.5], l: [3.4, 30.5, 40], fov: 60 }], t);
+      c.cam([{ t: 0, p: [6.0, 5.6, 103.5], l: [4.0, 3.9, 90], fov: 44 }, { t: c.I.dur, p: [5.9, 5.6, 102.5], l: [4.0, 4.0, 90], fov: 44 }], t);
       c.fx.grade.fade.value = smooth(c.I.dur - .5, c.I.dur, t); };
   },
 };
