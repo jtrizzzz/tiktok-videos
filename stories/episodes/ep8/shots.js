@@ -123,6 +123,8 @@ function park(c, mode = 'day') {
   const sw = new THREE.Group(); const sm = mat('#8e24aa', { rough: .5 }); for (const x of [-4, 4]) for (const z of [-1, 1]) { const l = box(.25, 8.6, .25, sm); l.position.set(x, 4.1, z * 1.6); l.rotation.x = z * .18; sw.add(l); } const bar = box(8.4, .3, .3, sm); bar.position.y = 8.2; sw.add(bar);
   for (const x of [-1.8, 1.8]) { const seat = box(1.6, .2, .8, mat('#263238')); seat.position.set(x, 2, 0); sw.add(seat); for (const s of [-.7, .7]) { const rp = box(.06, 6.2, .06, mat('#9e9e9e')); rp.position.set(x + s, 5.1, 0); sw.add(rp); } }
   sw.traverse(m => { if (m.isMesh) m.castShadow = true; }); sw.position.set(-14, 0, -2); scene.add(sw);
+  scene.add(K.grass({ cx: 6, cz: 6, r: 40, n: 48000, colors: mode === 'twilight' ? ['#3f7d36', '#4a8c3e', '#356d2e'] : undefined, exclude: (x, z) => Math.hypot(x, z - 2) < 9.3 || (Math.abs(x + 14) < 4.6 && Math.abs(z + 2) < 2.4) }));
+  scene.add(K.flowers({ x: 14, z: -4, w: 8, d: 2, n: 260 })); scene.add(K.flowers({ x: -6, z: 12, w: 6, d: 2, n: 200, seed: 9 }));
   for (let i = 0; i < 7; i++) { const t = K.roundTree(1.1 + r() * .3, ['#5cb85c', '#4caf50', '#7cc94a'][i % 3], r); t.position.set((i % 2 ? 1 : -1) * (20 + r() * 8), 0, -20 + i * 5); scene.add(t); }
   return { L };
 }

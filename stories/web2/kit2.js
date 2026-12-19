@@ -174,10 +174,43 @@ export function palm(h = 12, r = Math.random) {
   return g;
 }
 export function roundTree(scale = 1, leaf = '#6cc644', r = Math.random) {
-  const g = new THREE.Group(); const t = cyl(.5, .7, 4, mat('#8b5a2b', { rough: .9 }), 10); t.position.y = 2; g.add(t);
-  const lm = mat(leaf, { rough: .75 }); for (let i = 0; i < 5; i++) { const s = sphere(1.9 + r() * .8, lm, 18); s.position.set((r() - .5) * 2.4, 5.4 + r() * 1.6, (r() - .5) * 2.4); g.add(s); }
+  const g = new THREE.Group(); const t = cyl(.45, .75, 5, mat('#7a5230', { rough: .95 }), 10); t.position.y = 2.5; g.add(t);
+  for (const a of [.8, 2.6, 4.4]) { const br = cyl(.12, .25, 2.4, mat('#7a5230', { rough: .95 }), 6); br.position.set(Math.cos(a) * .7, 4.8, Math.sin(a) * .7); br.rotation.set(Math.sin(a) * .7, 0, -Math.cos(a) * .7); g.add(br); }
+  // fluffy canopy: many small faceted clumps in three shades
+  const base = new THREE.Color(leaf), cols = [base.clone().multiplyScalar(.78), base, base.clone().lerp(new THREE.Color('#e8f5a0'), .22)];
+  const geo = new THREE.IcosahedronGeometry(1, 1), N = 46, im = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: .85, flatShading: true }), N);
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), sc = new THREE.Vector3();
+  for (let i = 0; i < N; i++) { const th = r() * 6.28, ph = Math.acos(1 - 2 * r()) * .85, rad = 2.6 + r() * .6; v.set(Math.sin(ph) * Math.cos(th) * rad, 6.6 + Math.cos(ph) * rad * .8, Math.sin(ph) * Math.sin(th) * rad);
+    const k = .8 + r() * .7; sc.set(k, k * .85, k); e.set(r() * 3, r() * 3, r() * 3); q.setFromEuler(e); m4.compose(v, q, sc); im.setMatrixAt(i, m4); im.setColorAt(i, cols[v.y > 7.4 ? 2 : v.y < 5.8 ? 0 : (i % 3 === 0 ? 0 : 1)]); }
+  im.castShadow = true; im.receiveShadow = true; g.add(im);
+  const core = sphere(2.6, mat(cols[0].getStyle(), { rough: .9 }), 14); core.position.y = 6.6; core.scale.y = .8; g.add(core);
   g.scale.setScalar(scale); return g;
 }
+// dense grass blades. o: { cx, cz, r (radius) or w/d (rect), n, h, colors, exclude(x, z) -> true to skip }
+export function grass(o = {}) {
+  const n = o.n ?? 26000, h = o.h ?? .42, r = rng(o.seed ?? 17), cols = (o.colors ?? ['#3f8a2c', '#4f9a35', '#5aa83c', '#357a26', '#6bb544', '#2f6e22']).map(c => new THREE.Color(c));
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute([-.045, 0, 0, .045, 0, 0, 0, 1, 0], 3)); geo.computeVertexNormals();
+  const im = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: .9, side: THREE.DoubleSide }), n);
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), sc = new THREE.Vector3(); let k = 0;
+  for (let tries = 0; k < n && tries < n * 3; tries++) {
+    let x, z; if (o.w) { x = (o.cx ?? 0) + (r() - .5) * o.w; z = (o.cz ?? 0) + (r() - .5) * o.d; } else { const a = r() * 6.28, d = Math.pow(r(), .85) * (o.r ?? 40); x = (o.cx ?? 0) + Math.cos(a) * d; z = (o.cz ?? 0) + Math.sin(a) * d; }
+    if (o.exclude && o.exclude(x, z)) continue;
+    const hh = h * (.55 + r() * .9); v.set(x, 0, z); e.set((r() - .5) * .5, r() * 6.28, (r() - .5) * .5); q.setFromEuler(e); sc.set(1 + r() * .6, hh, 1); m4.compose(v, q, sc); im.setMatrixAt(k, m4); im.setColorAt(k, cols[(r() * cols.length) | 0]); k++; }
+  im.count = k; im.receiveShadow = true; im.castShadow = false; return im;
+}
+// flower bed: little pastel blossoms on stems. o: { x, z, w, d, n, colors }
+export function flowers(o = {}) {
+  const n = o.n ?? 400, r = rng(o.seed ?? 5), cols = (o.colors ?? ['#ffffff', '#ffd1e8', '#f7a8d8', '#c9b6ff', '#fff4a8', '#ffb3c1']).map(c => new THREE.Color(c));
+  const g = new THREE.Group(); const head = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.16, 0), new THREE.MeshStandardMaterial({ roughness: .6 }), n);
+  const stem = new THREE.InstancedMesh(new THREE.CylinderGeometry(.02, .02, 1, 4), mat('#4f9a35'), n); const leaf = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.2, 0), mat('#5aa83c', { rough: .8 }), n);
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), sc = new THREE.Vector3(), e = new THREE.Euler();
+  for (let i = 0; i < n; i++) { const x = (o.x ?? 0) + (r() - .5) * (o.w ?? 4), z = (o.z ?? 0) + (r() - .5) * (o.d ?? 2), hh = .5 + r() * .7;
+    v.set(x, hh, z); sc.set(1.3, .7, 1.3); e.set(0, r() * 6, 0); q.setFromEuler(e); m4.compose(v, q, sc); head.setMatrixAt(i, m4); head.setColorAt(i, cols[(r() * cols.length) | 0]);
+    v.set(x, hh / 2, z); sc.set(1, hh, 1); q.identity(); m4.compose(v, q, sc); stem.setMatrixAt(i, m4);
+    v.set(x + (r() - .5) * .3, .18, z + (r() - .5) * .3); sc.set(1.2, .5, 1.2); e.set(0, r() * 6, 0); q.setFromEuler(e); m4.compose(v, q, sc); leaf.setMatrixAt(i, m4); }
+  head.castShadow = true; leaf.receiveShadow = true; g.add(head, stem, leaf); return g;
+}
+export function sidingTex(c = '#f4ead8') { return canvasTex(512, 512, (x, w, h) => { x.fillStyle = c; x.fillRect(0, 0, w, h); for (let i = 0; i < 16; i++) { const y = i * 32; x.fillStyle = 'rgba(0,0,0,.13)'; x.fillRect(0, y + 28, w, 4); x.fillStyle = 'rgba(255,255,255,.12)'; x.fillRect(0, y, w, 3); } }, [3, 3]); }
 export function bush(scale = 1, c = '#4fb848') { const g = new THREE.Group(), m = mat(c, { rough: .8 }); for (let i = 0; i < 3; i++) { const s = sphere(1 + i * .15, m, 14); s.position.set(i * 1.1 - 1.1, .8, (i % 2) * .4); g.add(s); } g.scale.setScalar(scale); return g; }
 export function signTex(text, o = {}) {
   return canvasTex(o.w || 1024, o.h || 256, (x, w, h) => {
@@ -218,7 +251,7 @@ export function sparkles(n = 40, color = '#fff6a8', seed = 1) {
 }
 export function setShadow(l, size, res = 2048) { l.shadow.mapSize.set(res, res); const c = l.shadow.camera; c.left = -size; c.right = size; c.top = size; c.bottom = -size; c.near = 1; c.far = 500; l.shadow.bias = -.0004; l.shadow.normalBias = .05; }
 export function dayLook(scene, o = {}) {
-  scene.fog = new THREE.Fog(o.fog || '#cfeaff', o.near ?? 160, o.far ?? 700);
+  scene.fog = new THREE.Fog(o.fog || '#d6ecff', o.near ?? 120, o.far ?? 640);
   const hemi = new THREE.HemisphereLight(o.sky || '#d6eeff', o.gnd || '#9fc77a', o.hemi ?? 1.0); scene.add(hemi);
   const sun = new THREE.DirectionalLight(o.sunColor || '#fff3df', o.sun ?? 2.3); const f = o.focus || [0, 0, 0];
   sun.position.set(f[0] + 40, f[1] + 70, f[2] + 50); sun.target.position.set(...f); sun.castShadow = true; setShadow(sun, o.shadow || 40); scene.add(sun, sun.target);

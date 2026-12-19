@@ -54,6 +54,7 @@ export function town(c) {
     if (r() > .5) { const b = K.bush(1, '#43a047'); b.position.set(s * 19, 0, z - 6); g.add(b); }
     if (r() > .6) { const cr = car1(['#ff595e', '#1982c4', '#ffca3a', '#8ac926', '#ffffff', '#6a4c93'][(r() * 6) | 0]); cr.scale.setScalar(.85); cr.position.set(s * 5.5, 0, z + (r() - .5) * 10); g.add(cr); }
   }
+  g.add(K.grass({ cx: 0, cz: 0, r: 60, n: 48000, exclude: (x, z) => Math.abs(x) < 13 || (Math.abs(x) > 19 && Math.abs(x) < 37) || Math.abs(z + 60) < 9 }));
   // town hall landmark
   const hall = new THREE.Group(); const hb = box(30, 14, 20, mat('#fff8e7')); hb.position.y = 7; hall.add(hb);
   for (let i = 0; i < 6; i++) { const col = cyl(.8, .8, 12, mat('#ffffff'), 16); col.position.set(-12.5 + i * 5, 6, 10.5); hall.add(col); }
@@ -147,6 +148,7 @@ export function schoolyard(c) {
   const sg = K.sign('SUNNY HILLS SCHOOL', 22, 3, { bg: '#ffffff', color: '#e53935', size: 130, border: '#e53935' }); sg.position.set(0, 12.6, 7.2); school.add(sg);
   school.position.set(4, 0, -32); scene.add(school);
   for (let i = 0; i < 6; i++) { const p = i % 2 ? K.palm(12 + r() * 3, r) : K.roundTree(1, '#5cb85c', r); p.position.set((i < 3 ? -1 : 1) * (14 + r() * 4) + 4, 0, -16 + (i % 3) * 14); scene.add(p); }
+  scene.add(K.grass({ cx: 2, cz: 4, r: 44, n: 48000, exclude: (x, z) => (x > -37.5 && x < -6.5 && z > -7.5 && z < 15.5) || (x > -2.2 && x < 10.2) || z < -24.5 }));
   for (let i = 0; i < 2; i++) { const bench = new THREE.Group(); const s = box(6, .4, 1.6, mat('#8d6e63'), .05); s.position.y = 2; bench.add(s); const bk = box(6, 1.4, .3, mat('#8d6e63'), .05); bk.position.set(0, 3, -.7); bench.add(bk); for (const x of [-2.6, 2.6]) { const l = box(.3, 2, 1.4, mat('#424242')); l.position.set(x, 1, 0); bench.add(l); } bench.position.set(14, 0, -6 + i * 12); bench.rotation.y = -Math.PI / 2; scene.add(bench); }
   return { L };
 }
@@ -223,7 +225,7 @@ export function homeYard(c, o = {}) {
   const L = night ? K.nightLook(scene, { focus: [4, 0, -6], shadow: 40, hemi: .75, moon: 1.1, fog: '#1e2a5a' }) : K.dayLook(scene, { focus: [0, 0, -6], shadow: 42 });
   scene.add(K.ground(1400, night ? '#3d8a3a' : '#7bd35a'));
   const hs = new THREE.Group();
-  const wall = box(22, 12, 14, mat('#ffe0b2', { rough: .8 })); wall.position.y = 6; hs.add(wall);
+  const wall = box(22, 12, 14, mat('#ffe0b2', { rough: .8, map: K.sidingTex('#ffe0b2') })); wall.position.y = 6; hs.add(wall);
   const sh = new THREE.Shape(); sh.moveTo(-12.2, 0); sh.lineTo(12.2, 0); sh.lineTo(0, 7); sh.lineTo(-12.2, 0);
   const rg = new THREE.ExtrudeGeometry(sh, { depth: 15.6, bevelEnabled: false }); rg.translate(0, 0, -7.8);
   const roof = new THREE.Mesh(rg, mat('#e53935', { rough: .7 })); roof.position.y = 12; roof.castShadow = roof.receiveShadow = true; hs.add(roof);
@@ -240,5 +242,8 @@ export function homeYard(c, o = {}) {
   for (const s of [-1, 1]) { const rail = box(16.5, .3, .2, tm); rail.position.set(s * 12.2, 1.6, 22); scene.add(rail); }
   for (const [x, z] of [[-20, -12], [22, -10], [-26, 6], [28, 8]]) { const t = K.roundTree(1.3, '#5cb85c', r); t.position.set(x, 0, z); scene.add(t); }
   for (const x of [-9, -6, 6, 9]) { const b = K.bush(.9, '#43a047'); b.position.set(x, 0, -15.6); scene.add(b); }
+  scene.add(K.grass({ cx: 0, cz: 0, r: 46, n: 52000, exclude: (x, z) => (Math.abs(x) < 2.6 && z > -17.5 && z < 23.5) || (Math.abs(x) < 11.6 && z < -16.6 && z > -31.5) }));
+  for (const s of [-1, 1]) scene.add(K.flowers({ x: s * 7.5, z: -14.4, w: 6.5, d: 1.4, n: 260, seed: s > 0 ? 3 : 4 }));
+  for (const s of [-1, 1]) scene.add(K.flowers({ x: s * 3.4, z: 6, w: .9, d: 20, n: 240, seed: s > 0 ? 7 : 8 }));
   return { L, house: hs, doorPos: [0, 0, -16.9] };
 }

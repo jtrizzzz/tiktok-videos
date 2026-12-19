@@ -3,6 +3,8 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { clamp, smooth, ease, lerp } from './kit2.js';
@@ -20,6 +22,9 @@ const envTex = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(
 const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 });
 const composer = new EffectComposer(renderer, rt); composer.setPixelRatio(1); composer.setSize(W, H);
 const renderPass = new RenderPass(new THREE.Scene(), new THREE.PerspectiveCamera()); composer.addPass(renderPass);
+// HQ look: soft contact shadows (GTAO) and depth of field focused on what the camera looks at
+const gtao = new GTAOPass(new THREE.Scene(), new THREE.PerspectiveCamera(), W, H); gtao.blendIntensity = .85; composer.addPass(gtao);
+const bokeh = new BokehPass(new THREE.Scene(), new THREE.PerspectiveCamera(), { focus: 10, aperture: .0008, maxblur: .007 }); composer.addPass(bokeh);
 const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .25, .45, 1.0); composer.addPass(bloom);
 composer.addPass(new OutputPass());
 const grade = new ShaderPass({
@@ -43,11 +48,16 @@ window.setupShot = async (set, shot, seg) => {
   const scene = new THREE.Scene(); scene.environment = envTex; scene.background = new THREE.Color('#87cefa');
   const camera = new THREE.PerspectiveCamera(45, W / H, .1, 3000);
   bloom.strength = .25; bloom.radius = .45; bloom.threshold = 1.0; renderer.toneMappingExposure = .92;
-  const g = grade.uniforms; g.vig.value = .16; g.grain.value = .012; g.fade.value = 0; g.flash.value = 0; g.sat.value = 1.22; g.contrast.value = 1.1; g.warm.value = 0;
+  const g = grade.uniforms; g.vig.value = .16; g.grain.value = .012; g.fade.value = 0; g.flash.value = 0; g.sat.value = 1.18; g.contrast.value = 1.07; g.warm.value = .3; g.vig.value = .22;
   const I = makeInfo(seg);
   const ov = { counter: null, pops: [], speed: 0, flash: 0 };
   const c = { project: (x, y, z) => window.project(x, y, z), scene, camera, fx: { bloom, grade: g, renderer }, I, THREE, ov, cam: (keys, t, shake = 0) => camKeys(camera, keys, t, shake) };
   const update = SHOTS[shot](c);
+  // HQ lighting: less flat fill, stronger key, so shapes get real light and shade (auto-exposure rebalances brightness)
+  if (c.hq !== false && c.relight !== false) scene.traverse(o => { if (o.isHemisphereLight) o.intensity *= .62; else if (o.isDirectionalLight && o.castShadow) { o.intensity *= 1.25; o.shadow.radius = 4; o.shadow.mapSize.set(4096, 4096); } });
+  const hq = c.hq !== false; gtao.enabled = hq; bokeh.enabled = hq && c.dof !== false; gtao.scene = scene; gtao.camera = camera; bokeh.scene = scene; bokeh.camera = camera;
+  gtao.updateGtaoMaterial({ radius: c.aoRadius ?? .9, distanceExponent: 1.4, thickness: 1.2, scale: 1.0, samples: 12 }); gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 12 });
+  bokeh.uniforms.aperture.value = c.aperture ?? .0022; bokeh.uniforms.maxblur.value = c.maxblur ?? .011;
   renderPass.scene = scene; renderPass.camera = camera;
   cur = { scene, camera, update, seg, ov, c };
   cur.exposure = autoExpose(c);
@@ -70,7 +80,7 @@ function camKeys(camera, keys, t, shake) {
   const P = a.p.map((v, i) => lerp(v, b.p[i], u)), L = a.l.map((v, i) => lerp(v, b.l[i], u));
   const n = k => Math.sin(t * 1.9 + k) * .6 + Math.sin(t * 3.7 + k * 2.3) * .3 + Math.sin(t * 9.1 + k * 4.1) * .1;
   camera.position.set(P[0] + n(1) * shake, P[1] + n(2) * shake, P[2] + n(3) * shake);
-  camera.lookAt(L[0] + n(4) * shake * .4, L[1] + n(5) * shake * .4, L[2]);
+  camera.lookAt(L[0] + n(4) * shake * .4, L[1] + n(5) * shake * .4, L[2]); camera.userData.target = L;
   if (a.roll || b.roll) camera.rotateZ(lerp(a.roll || 0, b.roll || 0, u));
   const fov = lerp(a.fov ?? 45, b.fov ?? 45, u); if (camera.fov !== fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
 }
@@ -137,7 +147,7 @@ window.project = (x, y, z) => { v3.set(x, y, z).project(cur.camera); return [(v3
 window.renderFrame = (lt, absT, q = .92) => {
   grade.uniforms.time.value = absT;
   const ov = cur.ov; ov.counter = null; ov.pops = []; ov.speed = 0; ov.flash = 0;
-  cur.update(lt);
+  cur.update(lt); setFocus();
   grade.uniforms.flash.value = Math.max(grade.uniforms.flash.value * 0, ov.flash);
   composer.render(); ctx2.drawImage(glc, 0, 0); drawOverlay(ov, absT); drawCaption(absT);
   return out.toDataURL('image/jpeg', q);
@@ -153,7 +163,9 @@ function lumaStats() {
   L.sort((a, b) => a - b); const n = L.length; let m = 0, clip = 0; for (const v of L) { m += v; if (v > .96) clip++; }
   return { mean: m / n, clip: clip / n, p5: L[(n * .05) | 0], p95: L[(n * .95) | 0] };
 }
-function renderAt(c, t) { const g = c.fx.grade; cur.ov.counter = null; cur.ov.pops = []; cur.ov.speed = 0; cur.ov.flash = 0; cur.update(t); g.flash.value = 0; const f = g.fade.value; g.fade.value = 0; composer.render(); g.fade.value = f; return lumaStats(); }
+const _tv = new THREE.Vector3();
+function setFocus() { const cam = cur.camera, T = cam.userData.target; if (!T) return; const d = cur.c.focusDist ?? cam.position.distanceTo(_tv.set(T[0], T[1], T[2])); bokeh.uniforms.focus.value = d; }
+function renderAt(c, t) { const g = c.fx.grade; cur.ov.counter = null; cur.ov.pops = []; cur.ov.speed = 0; cur.ov.flash = 0; cur.update(t); setFocus(); g.flash.value = 0; const f = g.fade.value; g.fade.value = 0; composer.render(); g.fade.value = f; return lumaStats(); }
 function autoExpose(c) {
   if (c.autoExposure === false) return renderer.toneMappingExposure;
   let e = renderer.toneMappingExposure; const ts = [c.I.dur * .25, c.I.dur * .75];
