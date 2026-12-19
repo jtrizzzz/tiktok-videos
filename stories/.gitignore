@@ -8,3 +8,10 @@ episodes/*/*.wav
 episodes/*/list.txt
 episodes/*/render.log
 node_modules
+pets/*/scenes/
+pets/*/stills/
+pets/*/qa/
+pets/*/*.mp4
+pets/*/*.wav
+pets/*/list.txt
+pets/*/render.log
