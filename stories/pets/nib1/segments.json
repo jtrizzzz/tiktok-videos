@@ -1,0 +1,138 @@
+[
+ {
+  "shot": "staff_speaker",
+  "start": 0,
+  "end": 1.06,
+  "f0": 0,
+  "f1": 32,
+  "line": 0
+ },
+ {
+  "shot": "speaker_close",
+  "start": 1.06,
+  "end": 2.287,
+  "f0": 32,
+  "f1": 69,
+  "line": 0
+ },
+ {
+  "shot": "staff_command",
+  "start": 2.287,
+  "end": 4.342,
+  "f0": 69,
+  "f1": 130,
+  "line": 1
+ },
+ {
+  "shot": "nib_interest",
+  "start": 4.342,
+  "end": 5.656,
+  "f0": 130,
+  "f1": 170,
+  "line": 2
+ },
+ {
+  "shot": "night_cage",
+  "start": 5.656,
+  "end": 6.976,
+  "f0": 170,
+  "f1": 209,
+  "line": 3
+ },
+ {
+  "shot": "nib_ahem",
+  "start": 6.976,
+  "end": 8.414,
+  "f0": 209,
+  "f1": 252,
+  "line": 3
+ },
+ {
+  "shot": "nib_order",
+  "start": 8.414,
+  "end": 9.98,
+  "f0": 252,
+  "f1": 299,
+  "line": 4
+ },
+ {
+  "shot": "speaker_thousand",
+  "start": 9.98,
+  "end": 12.409,
+  "f0": 299,
+  "f1": 372,
+  "line": 5
+ },
+ {
+  "shot": "nib_close_enough",
+  "start": 12.409,
+  "end": 13.777,
+  "f0": 372,
+  "f1": 413,
+  "line": 6
+ },
+ {
+  "shot": "door_walk",
+  "start": 13.777,
+  "end": 16.038,
+  "f0": 413,
+  "f1": 481,
+  "line": 7
+ },
+ {
+  "shot": "door_boxes",
+  "start": 16.038,
+  "end": 16.998,
+  "f0": 481,
+  "f1": 510,
+  "line": 8
+ },
+ {
+  "shot": "staff_shock",
+  "start": 16.998,
+  "end": 18.081,
+  "f0": 510,
+  "f1": 542,
+  "line": 8
+ },
+ {
+  "shot": "staff_ask",
+  "start": 18.081,
+  "end": 20.278,
+  "f0": 542,
+  "f1": 608,
+  "line": 9
+ },
+ {
+  "shot": "speaker_name",
+  "start": 20.278,
+  "end": 22.578,
+  "f0": 608,
+  "f1": 677,
+  "line": 10
+ },
+ {
+  "shot": "staff_look",
+  "start": 22.578,
+  "end": 23.914,
+  "f0": 677,
+  "f1": 717,
+  "line": 11
+ },
+ {
+  "shot": "nib_carrot",
+  "start": 23.914,
+  "end": 25.531,
+  "f0": 717,
+  "f1": 766,
+  "line": 12
+ },
+ {
+  "shot": "nib_worth",
+  "start": 25.531,
+  "end": 28.464,
+  "f0": 766,
+  "f1": 854,
+  "line": 13
+ }
+]

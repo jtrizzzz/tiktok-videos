@@ -1,0 +1,16 @@
+[
+ {"text": "The Staff bought a talking speaker.", "shots": [["staff_speaker", 0], ["speaker_close", 4]]},
+ {"text": "It does whatever you tell it.", "shots": [["staff_command", 0]]},
+ {"text": "Interesting.", "shots": [["nib_interest", 0]], "gap": 0.45},
+ {"text": "So at three in the morning, I cleared my throat.", "shots": [["night_cage", 0], ["nib_ahem", 6]]},
+ {"text": "\"Order one carrot.\"", "shots": [["nib_order", 0]]},
+ {"text": "It said, \"Ordering one thousand carrots.\"", "shots": [["speaker_thousand", 0]]},
+ {"text": "Close enough.", "shots": [["nib_close_enough", 0]], "gap": 0.5},
+ {"text": "The next morning, the doorbell rang.", "shots": [["door_walk", 0]]},
+ {"text": "Twelve boxes. All carrots.", "shots": [["door_boxes", 0], ["staff_shock", 2]]},
+ {"text": "The Staff asked, \"Who ordered this?\"", "shots": [["staff_ask", 0]]},
+ {"text": "The speaker said, \"Lord Nibbleton.\"", "shots": [["speaker_name", 0]], "gap": 0.45},
+ {"text": "She looked at me.", "shots": [["staff_look", 0]]},
+ {"text": "I looked at my carrot.", "shots": [["nib_carrot", 0]], "gap": 0.4},
+ {"text": "Absolutely worth it.", "shots": [["nib_worth", 0]]}
+]

@@ -8,7 +8,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { clamp, smooth, ease, lerp } from './kit2.js';
 
 const EP = new URLSearchParams(location.search).get('ep');
-const { SHOTS } = await import(`/${EP}/shots.js`);
+const { SHOTS, CAPTION_MODE } = await import(`/${EP}/shots.js`);
 const W = 1080, H = 1920;
 const glc = document.getElementById('gl'), out = document.getElementById('out');
 glc.width = W; glc.height = H; out.width = W; out.height = H;
@@ -104,6 +104,7 @@ function drawOverlay(ov, absT) {
   }
 }
 function drawCaption(absT) {
+  if (CAPTION_MODE === 'line') return drawLineCaption(absT);
   let i = -1; for (let k = 0; k < words.length; k++) if (words[k].t <= absT) i = k;
   if (i < 0) return; const w = words[i], next = words[i + 1];
   const end = next && next.line === w.line ? next.t : lineEnds[w.line] + .2; if (absT > end) return;
@@ -114,6 +115,21 @@ function drawCaption(absT) {
   ctx2.shadowColor = 'rgba(0,0,0,.35)'; ctx2.shadowBlur = 16; ctx2.shadowOffsetY = 6;
   ctx2.textAlign = 'center'; ctx2.textBaseline = 'middle'; ctx2.lineJoin = 'round'; ctx2.lineWidth = 22; ctx2.strokeStyle = '#000'; ctx2.strokeText(txt, 0, 0);
   ctx2.shadowColor = 'transparent'; ctx2.fillStyle = RED.has(key) ? '#ff5a4f' : GREEN.has(key) ? '#7dff7a' : '#d8ec32'; ctx2.fillText(txt, 0, 0);
+  ctx2.restore();
+}
+// whole-sentence captions (pet series): the full line appears at its start, wrapped to fit, emphasis words in gold
+function drawLineCaption(absT) {
+  let i = -1; for (let k = 0; k < words.length; k++) if (words[k].t <= absT) i = k;
+  if (i < 0) return; const line = words[i].line; if (absT > lineEnds[line] + .25) return;
+  const ws = words.filter(w => w.line === line); const t0 = ws[0].t, age = absT - t0, s = 1 + .12 * (1 - smooth(0, .1, age));
+  let size = 92; const fit = () => { ctx2.font = `700 ${size}px Fredoka`; const rows = [[]]; let wd = 0; const sp = ctx2.measureText(' ').width;
+    for (const w of ws) { const m = ctx2.measureText(w.w).width; if (rows[rows.length - 1].length && wd + sp + m > W * .84) { rows.push([]); wd = 0; } const r = rows[rows.length - 1]; wd += (r.length ? sp : 0) + m; r.push(w); } return rows; };
+  let rows = fit(); while (rows.length > 2 && size > 60) { size -= 6; rows = fit(); }
+  ctx2.save(); ctx2.translate(W / 2, H * .62); ctx2.scale(s, s); ctx2.textBaseline = 'middle'; ctx2.lineJoin = 'round'; ctx2.textAlign = 'left';
+  const lh = size * 1.12, sp = ctx2.measureText(' ').width;
+  rows.forEach((r, ri) => { const tw = r.reduce((a, w, j) => a + ctx2.measureText(w.w).width + (j ? sp : 0), 0); let x = -tw / 2; const y = (ri - (rows.length - 1) / 2) * lh;
+    for (const w of r) { const key = w.w.toLowerCase().replace(/[^a-z0-9']/g, ''); ctx2.lineWidth = 16; ctx2.strokeStyle = '#141414'; ctx2.strokeText(w.w, x, y);
+      ctx2.fillStyle = RED.has(key) ? '#ff6a5c' : GREEN.has(key) ? '#ffd23f' : '#ffffff'; ctx2.fillText(w.w, x, y); x += ctx2.measureText(w.w).width + sp; } });
   ctx2.restore();
 }
 const v3 = new THREE.Vector3();

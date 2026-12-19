@@ -1,0 +1,40 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "ding",
+   "word": "interesting",
+   "gain": 0.3
+  },
+  {
+   "type": "click",
+   "word": "cleared",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "thousand",
+   "gain": 0.45
+  },
+  {
+   "type": "ding",
+   "word": "rang",
+   "gain": 0.5
+  },
+  {
+   "type": "boom",
+   "word": "twelve",
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "word": "nibbleton.\"",
+   "gain": 0.45
+  },
+  {
+   "type": "boing",
+   "word": "me",
+   "gain": 0.3
+  }
+ ]
+}
