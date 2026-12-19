@@ -1,0 +1,50 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "ding",
+   "word": "mirror",
+   "gain": 0.4
+  },
+  {
+   "type": "click",
+   "word": "monocle",
+   "gain": 0.4
+  },
+  {
+   "type": "boing",
+   "word": "bold",
+   "gain": 0.3
+  },
+  {
+   "type": "click",
+   "word": "eyebrow",
+   "gain": 0.4
+  },
+  {
+   "type": "boom",
+   "word": "staring",
+   "gain": 0.3
+  },
+  {
+   "type": "ding",
+   "word": "four",
+   "gain": 0.4
+  },
+  {
+   "type": "boing",
+   "word": "me",
+   "gain": 0.3
+  },
+  {
+   "type": "ding",
+   "word": "handsome",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "everything",
+   "gain": 0.45
+  }
+ ]
+}

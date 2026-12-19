@@ -1,0 +1,401 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.215,
+   "text": "The Staff put a mirror in my cage."
+  },
+  {
+   "scene": "",
+   "start": 2.555,
+   "end": 4.778,
+   "text": "Inside it lived another guinea pig."
+  },
+  {
+   "scene": "",
+   "start": 5.118,
+   "end": 6.833,
+   "text": "He was wearing my monocle."
+  },
+  {
+   "scene": "",
+   "start": 7.173,
+   "end": 8.391,
+   "text": "And my bow tie."
+  },
+  {
+   "scene": "",
+   "start": 8.731,
+   "end": 9.34,
+   "text": "Bold."
+  },
+  {
+   "scene": "",
+   "start": 9.79,
+   "end": 11.327,
+   "text": "I raised one eyebrow."
+  },
+  {
+   "scene": "",
+   "start": 11.667,
+   "end": 12.539,
+   "text": "So did he."
+  },
+  {
+   "scene": "",
+   "start": 12.939,
+   "end": 15.349,
+   "text": "So I challenged him to a staring contest."
+  },
+  {
+   "scene": "",
+   "start": 15.689,
+   "end": 17.594,
+   "text": "Four hours. Neither of us blinked."
+  },
+  {
+   "scene": "",
+   "start": 17.934,
+   "end": 19.964,
+   "text": "The Staff said, \"That's just you, silly.\""
+  },
+  {
+   "scene": "",
+   "start": 20.304,
+   "end": 20.854,
+   "text": "Me?"
+  },
+  {
+   "scene": "",
+   "start": 21.305,
+   "end": 23.335,
+   "text": "But he's devastatingly handsome."
+  },
+  {
+   "scene": "",
+   "start": 23.735,
+   "end": 24.24,
+   "text": "Oh."
+  },
+  {
+   "scene": "",
+   "start": 24.74,
+   "end": 26.412,
+   "text": "Well. That explains everything."
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "Staff",
+   "t": 0.31,
+   "line": 0
+  },
+  {
+   "w": "put",
+   "t": 0.66,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 0.82,
+   "line": 0
+  },
+  {
+   "w": "mirror",
+   "t": 0.86,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "t": 1.43,
+   "line": 0
+  },
+  {
+   "w": "my",
+   "t": 1.5,
+   "line": 0
+  },
+  {
+   "w": "cage.",
+   "t": 1.66,
+   "line": 0
+  },
+  {
+   "w": "Inside",
+   "t": 2.555,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "t": 3.035,
+   "line": 1
+  },
+  {
+   "w": "lived",
+   "t": 3.135,
+   "line": 1
+  },
+  {
+   "w": "another",
+   "t": 3.735,
+   "line": 1
+  },
+  {
+   "w": "guinea",
+   "t": 4.025,
+   "line": 1
+  },
+  {
+   "w": "pig.",
+   "t": 4.395,
+   "line": 1
+  },
+  {
+   "w": "He",
+   "t": 5.118,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "t": 5.208,
+   "line": 2
+  },
+  {
+   "w": "wearing",
+   "t": 5.358,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 5.958,
+   "line": 2
+  },
+  {
+   "w": "monocle.",
+   "t": 6.138,
+   "line": 2
+  },
+  {
+   "w": "And",
+   "t": 7.173,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "t": 7.273,
+   "line": 3
+  },
+  {
+   "w": "bow",
+   "t": 7.503,
+   "line": 3
+  },
+  {
+   "w": "tie.",
+   "t": 7.853,
+   "line": 3
+  },
+  {
+   "w": "Bold.",
+   "t": 8.731,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 9.79,
+   "line": 5
+  },
+  {
+   "w": "raised",
+   "t": 9.9,
+   "line": 5
+  },
+  {
+   "w": "one",
+   "t": 10.41,
+   "line": 5
+  },
+  {
+   "w": "eyebrow.",
+   "t": 10.78,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "t": 11.667,
+   "line": 6
+  },
+  {
+   "w": "did",
+   "t": 11.897,
+   "line": 6
+  },
+  {
+   "w": "he.",
+   "t": 12.147,
+   "line": 6
+  },
+  {
+   "w": "So",
+   "t": 12.939,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 13.069,
+   "line": 7
+  },
+  {
+   "w": "challenged",
+   "t": 13.169,
+   "line": 7
+  },
+  {
+   "w": "him",
+   "t": 13.649,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "t": 14.049,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 14.169,
+   "line": 7
+  },
+  {
+   "w": "staring",
+   "t": 14.209,
+   "line": 7
+  },
+  {
+   "w": "contest.",
+   "t": 14.699,
+   "line": 7
+  },
+  {
+   "w": "Four",
+   "t": 15.689,
+   "line": 8
+  },
+  {
+   "w": "hours.",
+   "t": 15.969,
+   "line": 8
+  },
+  {
+   "w": "Neither",
+   "t": 16.549,
+   "line": 8
+  },
+  {
+   "w": "of",
+   "t": 16.889,
+   "line": 8
+  },
+  {
+   "w": "us",
+   "t": 16.969,
+   "line": 8
+  },
+  {
+   "w": "blinked.",
+   "t": 17.109,
+   "line": 8
+  },
+  {
+   "w": "The",
+   "t": 17.934,
+   "line": 9
+  },
+  {
+   "w": "Staff",
+   "t": 17.994,
+   "line": 9
+  },
+  {
+   "w": "said,",
+   "t": 18.284,
+   "line": 9
+  },
+  {
+   "w": "\"That's",
+   "t": 18.794,
+   "line": 9
+  },
+  {
+   "w": "just",
+   "t": 19.014,
+   "line": 9
+  },
+  {
+   "w": "you,",
+   "t": 19.304,
+   "line": 9
+  },
+  {
+   "w": "silly.\"",
+   "t": 19.464,
+   "line": 9
+  },
+  {
+   "w": "Me?",
+   "t": 20.304,
+   "line": 10
+  },
+  {
+   "w": "But",
+   "t": 21.305,
+   "line": 11
+  },
+  {
+   "w": "he's",
+   "t": 21.395,
+   "line": 11
+  },
+  {
+   "w": "devastatingly",
+   "t": 21.614,
+   "line": 11
+  },
+  {
+   "w": "handsome.",
+   "t": 22.704,
+   "line": 11
+  },
+  {
+   "w": "Oh.",
+   "t": 23.735,
+   "line": 12
+  },
+  {
+   "w": "Well.",
+   "t": 24.74,
+   "line": 13
+  },
+  {
+   "w": "That",
+   "t": 25.06,
+   "line": 13
+  },
+  {
+   "w": "explains",
+   "t": 25.27,
+   "line": 13
+  },
+  {
+   "w": "everything.",
+   "t": 25.82,
+   "line": 13
+  }
+ ],
+ "total": 28.012
+}

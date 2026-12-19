@@ -1,0 +1,137 @@
+[
+ {
+  "text": "The Staff put a mirror in my cage.",
+  "shots": [
+   [
+    "staff_mirror",
+    0
+   ],
+   [
+    "mirror_land",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "Inside it lived another guinea pig.",
+  "shots": [
+   [
+    "refl_reveal",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He was wearing my monocle.",
+  "shots": [
+   [
+    "refl_monocle",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And my bow tie.",
+  "shots": [
+   [
+    "refl_bowtie",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Bold.",
+  "shots": [
+   [
+    "nib_bold",
+    0
+   ]
+  ],
+  "gap": 0.45
+ },
+ {
+  "text": "I raised one eyebrow.",
+  "shots": [
+   [
+    "nib_brow",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So did he.",
+  "shots": [
+   [
+    "refl_brow",
+    0
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "So I challenged him to a staring contest.",
+  "shots": [
+   [
+    "stare_wide",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Four hours. Neither of us blinked.",
+  "shots": [
+   [
+    "stare_close",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The Staff said, \"That's just you, silly.\"",
+  "shots": [
+   [
+    "staff_say",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Me?",
+  "shots": [
+   [
+    "nib_me",
+    0
+   ]
+  ],
+  "gap": 0.45
+ },
+ {
+  "text": "But he's devastatingly handsome.",
+  "shots": [
+   [
+    "refl_handsome",
+    0
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "Oh.",
+  "shots": [
+   [
+    "nib_oh",
+    0
+   ]
+  ],
+  "gap": 0.5
+ },
+ {
+  "text": "Well. That explains everything.",
+  "shots": [
+   [
+    "nib_explains",
+    0
+   ]
+  ]
+ }
+]
