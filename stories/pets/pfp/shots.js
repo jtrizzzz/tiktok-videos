@@ -1,7 +1,7 @@
 // Profile picture for Lord Nibbleton: centred portrait on a regal backdrop (crop the middle square).
 import * as THREE from 'three';
 import * as K from '/web2/kit2.js';
-import { nibbleton } from '/pets/nib1/shots.js';
+import { nibbleton } from '/pets/lib.js';
 export const CAPTION_MODE = 'line';
 export const SHOTS = {
   pfp(c) {
