@@ -54,6 +54,13 @@ Create `episodes/epN/` (N = next number). Copy the structure of `episodes/ep2`:
 - Person motion: `reset, idle, walk, run, wave, raise, cheer, point, sit, shrug, talk(t, base), blinkAt,
   setFace`. Faces: smile, happy, talkA, talkB, shock, sad, angry, nervous, determined, smug, blink,
   sleep, chew. Call `p.reset()` at the start of each frame before applying poses.
+- HQ look (on by default for every shot): soft contact shadows, depth of field focused on the camera's look-at point,
+  relit key light, haze and a film grade. For any outdoor set you build, add dense grass with
+  `scene.add(K.grass({ cx, cz, r, n: 45000, exclude: (x, z) => ... }))` (exclude paths, courts, floors, sand, pools) and
+  some `K.flowers({ x, z, w, d, n })` beds along fences and houses; use `K.sidingTex(color)` as the `map` for house walls.
+  Per shot you may set `c.focusDist` (focus on something other than the look-at point), `c.aperture` (default .0022,
+  lower = less blur), `c.dof = false` (no blur, e.g. a sign the viewer must read) or `c.aoRadius`. Renders take about
+  2.8 s per frame now, so start the background render as early as possible.
 - Props in `web2/kit2.js`: palm, roundTree, bush, sign(text), stringLights, balloon, coin, sparkles,
   skyDome, mountains, shell (room), tileTex, plankTex; plus house, bed, car from `web/kit.js`.
 - Overlays through `c.ov`: `counter` (top money/score pill), `pops` (via `popAt`), `speed` (speed lines),

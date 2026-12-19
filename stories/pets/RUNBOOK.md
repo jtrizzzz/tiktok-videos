@@ -44,6 +44,10 @@ power cut, mirror, houseplant, game night, and so on). One idea per episode. App
   Reuse `P.nibbleton()`, `P.cageWorld(c, {night})`, `P.room(c)`, `P.hall(c)`, `P.STAFF()`, `P.speaker()`,
   `P.carrot()`, `P.pigCam()`, `P.cam()`, `P.popAt()`, `P.sparkle()`. Add new props or sets inside the episode
   file (bright, low-poly, warm lighting). `pets/nib1/shots.js` is the reference episode.
+- HQ look is on by default (soft contact shadows, background blur on the look-at point, relight, haze, film grade).
+  Outdoor sets get `K.grass({...})` and `K.flowers({...})` (import * as K from '/web2/kit2.js'); house walls use
+  `K.sidingTex(color)`. Use `c.dof = false` on a shot whose text must be read sharp, `c.aperture` to soften the blur.
+  Renders take about 2.8 s per frame, so start the background render as early as possible.
 - Expressions: `pig.expr({ brows: [l, r], lid, mouth, blink, frown })` every frame, `pig.idle(t)`,
   `pig.talkAt(t)` for his own quoted lines, `pig.blinkAt(t)`.
 
