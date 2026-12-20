@@ -1,0 +1,50 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "click",
+   "word": "carriage",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "modern",
+   "gain": 0.4
+  },
+  {
+   "type": "boing",
+   "word": "aboard",
+   "gain": 0.3
+  },
+  {
+   "type": "ding",
+   "word": "royal",
+   "gain": 0.4
+  },
+  {
+   "type": "boom",
+   "word": "wall",
+   "gain": 0.35
+  },
+  {
+   "type": "boing",
+   "word": "eleven",
+   "gain": 0.3
+  },
+  {
+   "type": "scratch",
+   "word": "vacuum",
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "word": "palace",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "now",
+   "gain": 0.45
+  }
+ ]
+}

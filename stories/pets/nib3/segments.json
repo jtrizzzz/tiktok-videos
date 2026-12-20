@@ -1,0 +1,114 @@
+[
+ {
+  "shot": "staff_floor",
+  "start": 0,
+  "end": 2.418,
+  "f0": 0,
+  "f1": 73,
+  "line": 0
+ },
+ {
+  "shot": "vac_arrive",
+  "start": 2.418,
+  "end": 4.368,
+  "f0": 73,
+  "f1": 131,
+  "line": 1
+ },
+ {
+  "shot": "vac_close",
+  "start": 4.368,
+  "end": 6.397,
+  "f0": 131,
+  "f1": 192,
+  "line": 2
+ },
+ {
+  "shot": "nib_modern",
+  "start": 6.397,
+  "end": 7.674,
+  "f0": 192,
+  "f1": 230,
+  "line": 3
+ },
+ {
+  "shot": "nib_sent",
+  "start": 7.674,
+  "end": 9.458,
+  "f0": 230,
+  "f1": 284,
+  "line": 4
+ },
+ {
+  "shot": "nib_climb",
+  "start": 9.458,
+  "end": 11.082,
+  "f0": 284,
+  "f1": 332,
+  "line": 5
+ },
+ {
+  "shot": "tour_wide",
+  "start": 11.082,
+  "end": 13.813,
+  "f0": 332,
+  "f1": 414,
+  "line": 6
+ },
+ {
+  "shot": "tour_sofa",
+  "start": 13.813,
+  "end": 15.275,
+  "f0": 414,
+  "f1": 458,
+  "line": 7
+ },
+ {
+  "shot": "tour_table",
+  "start": 15.275,
+  "end": 16.634,
+  "f0": 458,
+  "f1": 499,
+  "line": 8
+ },
+ {
+  "shot": "tour_wall",
+  "start": 16.634,
+  "end": 19.16,
+  "f0": 499,
+  "f1": 575,
+  "line": 9
+ },
+ {
+  "shot": "staff_say",
+  "start": 19.16,
+  "end": 21.681,
+  "f0": 575,
+  "f1": 650,
+  "line": 10
+ },
+ {
+  "shot": "nib_vac",
+  "start": 21.681,
+  "end": 22.94,
+  "f0": 650,
+  "f1": 688,
+  "line": 11
+ },
+ {
+  "shot": "dock",
+  "start": 22.94,
+  "end": 25.106,
+  "f0": 688,
+  "f1": 753,
+  "line": 12
+ },
+ {
+  "shot": "nib_end",
+  "start": 25.106,
+  "end": 27.844,
+  "f0": 753,
+  "f1": 835,
+  "line": 13
+ }
+]

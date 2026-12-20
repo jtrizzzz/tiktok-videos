@@ -1,0 +1,451 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.178,
+   "text": "The Staff let me out for floor time."
+  },
+  {
+   "scene": "",
+   "start": 2.518,
+   "end": 4.128,
+   "text": "Then a carriage rolled up."
+  },
+  {
+   "scene": "",
+   "start": 4.468,
+   "end": 6.157,
+   "text": "No horses. No driver."
+  },
+  {
+   "scene": "",
+   "start": 6.497,
+   "end": 7.374,
+   "text": "Very modern."
+  },
+  {
+   "scene": "",
+   "start": 7.774,
+   "end": 9.218,
+   "text": "Clearly, it was sent for me."
+  },
+  {
+   "scene": "",
+   "start": 9.558,
+   "end": 10.842,
+   "text": "So I climbed aboard."
+  },
+  {
+   "scene": "",
+   "start": 11.182,
+   "end": 13.573,
+   "text": "It took me on a royal tour of the living room."
+  },
+  {
+   "scene": "",
+   "start": 13.913,
+   "end": 15.035,
+   "text": "Past the sofa."
+  },
+  {
+   "scene": "",
+   "start": 15.375,
+   "end": 16.394,
+   "text": "Under the table."
+  },
+  {
+   "scene": "",
+   "start": 16.734,
+   "end": 18.92,
+   "text": "Into the same wall. Eleven times."
+  },
+  {
+   "scene": "",
+   "start": 19.26,
+   "end": 21.441,
+   "text": "The Staff said, \"That's a robot vacuum.\""
+  },
+  {
+   "scene": "",
+   "start": 21.781,
+   "end": 22.64,
+   "text": "A vacuum?"
+  },
+  {
+   "scene": "",
+   "start": 23.04,
+   "end": 24.866,
+   "text": "Then it parked in its little palace."
+  },
+  {
+   "scene": "",
+   "start": 25.206,
+   "end": 26.244,
+   "text": "I live here now."
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "Staff",
+   "t": 0.31,
+   "line": 0
+  },
+  {
+   "w": "let",
+   "t": 0.71,
+   "line": 0
+  },
+  {
+   "w": "me",
+   "t": 0.86,
+   "line": 0
+  },
+  {
+   "w": "out",
+   "t": 1.0,
+   "line": 0
+  },
+  {
+   "w": "for",
+   "t": 1.24,
+   "line": 0
+  },
+  {
+   "w": "floor",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "time.",
+   "t": 1.66,
+   "line": 0
+  },
+  {
+   "w": "Then",
+   "t": 2.518,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 2.708,
+   "line": 1
+  },
+  {
+   "w": "carriage",
+   "t": 2.758,
+   "line": 1
+  },
+  {
+   "w": "rolled",
+   "t": 3.458,
+   "line": 1
+  },
+  {
+   "w": "up.",
+   "t": 3.768,
+   "line": 1
+  },
+  {
+   "w": "No",
+   "t": 4.468,
+   "line": 2
+  },
+  {
+   "w": "horses.",
+   "t": 4.658,
+   "line": 2
+  },
+  {
+   "w": "No",
+   "t": 5.348,
+   "line": 2
+  },
+  {
+   "w": "driver.",
+   "t": 5.578,
+   "line": 2
+  },
+  {
+   "w": "Very",
+   "t": 6.497,
+   "line": 3
+  },
+  {
+   "w": "modern.",
+   "t": 6.767,
+   "line": 3
+  },
+  {
+   "w": "Clearly,",
+   "t": 7.774,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "t": 8.294,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "t": 8.374,
+   "line": 4
+  },
+  {
+   "w": "sent",
+   "t": 8.494,
+   "line": 4
+  },
+  {
+   "w": "for",
+   "t": 8.744,
+   "line": 4
+  },
+  {
+   "w": "me.",
+   "t": 8.914,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "t": 9.558,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 9.708,
+   "line": 5
+  },
+  {
+   "w": "climbed",
+   "t": 9.818,
+   "line": 5
+  },
+  {
+   "w": "aboard.",
+   "t": 10.268,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "t": 11.182,
+   "line": 6
+  },
+  {
+   "w": "took",
+   "t": 11.262,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 11.452,
+   "line": 6
+  },
+  {
+   "w": "on",
+   "t": 11.612,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 11.712,
+   "line": 6
+  },
+  {
+   "w": "royal",
+   "t": 11.792,
+   "line": 6
+  },
+  {
+   "w": "tour",
+   "t": 12.172,
+   "line": 6
+  },
+  {
+   "w": "of",
+   "t": 12.732,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 12.812,
+   "line": 6
+  },
+  {
+   "w": "living",
+   "t": 12.892,
+   "line": 6
+  },
+  {
+   "w": "room.",
+   "t": 13.232,
+   "line": 6
+  },
+  {
+   "w": "Past",
+   "t": 13.913,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 14.213,
+   "line": 7
+  },
+  {
+   "w": "sofa.",
+   "t": 14.333,
+   "line": 7
+  },
+  {
+   "w": "Under",
+   "t": 15.375,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 15.655,
+   "line": 8
+  },
+  {
+   "w": "table.",
+   "t": 15.755,
+   "line": 8
+  },
+  {
+   "w": "Into",
+   "t": 16.734,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 16.904,
+   "line": 9
+  },
+  {
+   "w": "same",
+   "t": 16.994,
+   "line": 9
+  },
+  {
+   "w": "wall.",
+   "t": 17.354,
+   "line": 9
+  },
+  {
+   "w": "Eleven",
+   "t": 17.934,
+   "line": 9
+  },
+  {
+   "w": "times.",
+   "t": 18.294,
+   "line": 9
+  },
+  {
+   "w": "The",
+   "t": 19.26,
+   "line": 10
+  },
+  {
+   "w": "Staff",
+   "t": 19.32,
+   "line": 10
+  },
+  {
+   "w": "said,",
+   "t": 19.62,
+   "line": 10
+  },
+  {
+   "w": "\"That's",
+   "t": 20.18,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 20.4,
+   "line": 10
+  },
+  {
+   "w": "robot",
+   "t": 20.46,
+   "line": 10
+  },
+  {
+   "w": "vacuum.\"",
+   "t": 20.87,
+   "line": 10
+  },
+  {
+   "w": "A",
+   "t": 21.781,
+   "line": 11
+  },
+  {
+   "w": "vacuum?",
+   "t": 21.871,
+   "line": 11
+  },
+  {
+   "w": "Then",
+   "t": 23.04,
+   "line": 12
+  },
+  {
+   "w": "it",
+   "t": 23.19,
+   "line": 12
+  },
+  {
+   "w": "parked",
+   "t": 23.3,
+   "line": 12
+  },
+  {
+   "w": "in",
+   "t": 23.77,
+   "line": 12
+  },
+  {
+   "w": "its",
+   "t": 23.93,
+   "line": 12
+  },
+  {
+   "w": "little",
+   "t": 24.07,
+   "line": 12
+  },
+  {
+   "w": "palace.",
+   "t": 24.35,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 25.206,
+   "line": 13
+  },
+  {
+   "w": "live",
+   "t": 25.326,
+   "line": 13
+  },
+  {
+   "w": "here",
+   "t": 25.616,
+   "line": 13
+  },
+  {
+   "w": "now.",
+   "t": 25.806,
+   "line": 13
+  }
+ ],
+ "total": 27.844
+}

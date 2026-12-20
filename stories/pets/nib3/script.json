@@ -1,0 +1,131 @@
+[
+ {
+  "text": "The Staff let me out for floor time.",
+  "shots": [
+   [
+    "staff_floor",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then a carriage rolled up.",
+  "shots": [
+   [
+    "vac_arrive",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "No horses. No driver.",
+  "shots": [
+   [
+    "vac_close",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Very modern.",
+  "shots": [
+   [
+    "nib_modern",
+    0
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "Clearly, it was sent for me.",
+  "shots": [
+   [
+    "nib_sent",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So I climbed aboard.",
+  "shots": [
+   [
+    "nib_climb",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It took me on a royal tour of the living room.",
+  "shots": [
+   [
+    "tour_wide",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Past the sofa.",
+  "shots": [
+   [
+    "tour_sofa",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Under the table.",
+  "shots": [
+   [
+    "tour_table",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Into the same wall. Eleven times.",
+  "shots": [
+   [
+    "tour_wall",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The Staff said, \"That's a robot vacuum.\"",
+  "shots": [
+   [
+    "staff_say",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "A vacuum?",
+  "shots": [
+   [
+    "nib_vac",
+    0
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "Then it parked in its little palace.",
+  "shots": [
+   [
+    "dock",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I live here now.",
+  "shots": [
+   [
+    "nib_end",
+    0
+   ]
+  ],
+  "gap": 0.45
+ }
+]
