@@ -1,0 +1,1191 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 1.978,
+   "text": "What if every time you sing, it starts to snow?"
+  },
+  {
+   "scene": "",
+   "start": 2.318,
+   "end": 4.764,
+   "text": "My name is Owen, and I live in a town where it never snows."
+  },
+  {
+   "scene": "",
+   "start": 5.104,
+   "end": 6.765,
+   "text": "One morning, I sang while making breakfast."
+  },
+  {
+   "scene": "",
+   "start": 7.105,
+   "end": 8.76,
+   "text": "Snowflakes started falling from the ceiling!"
+  },
+  {
+   "scene": "",
+   "start": 9.1,
+   "end": 10.673,
+   "text": "When I stopped singing, the snow stopped too."
+  },
+  {
+   "scene": "",
+   "start": 11.013,
+   "end": 12.367,
+   "text": "At school, I sang in music class."
+  },
+  {
+   "scene": "",
+   "start": 12.707,
+   "end": 14.812,
+   "text": "It snowed so hard, they gave everyone a snow day."
+  },
+  {
+   "scene": "",
+   "start": 15.152,
+   "end": 17.614,
+   "text": "That gave me an idea. Snow Songs, five dollars a song."
+  },
+  {
+   "scene": "",
+   "start": 17.954,
+   "end": 20.395,
+   "text": "I made snow for birthday parties and backyard snowball fights."
+  },
+  {
+   "scene": "",
+   "start": 20.735,
+   "end": 22.316,
+   "text": "In one month, I made four hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 22.656,
+   "end": 23.985,
+   "text": "Everyone called me the Snow Kid."
+  },
+  {
+   "scene": "",
+   "start": 24.325,
+   "end": 26.268,
+   "text": "But then, I sang way too loud in the middle of town."
+  },
+  {
+   "scene": "",
+   "start": 26.608,
+   "end": 28.198,
+   "text": "A blizzard buried the whole town in snow."
+  },
+  {
+   "scene": "",
+   "start": 28.538,
+   "end": 29.736,
+   "text": "Everyone was stuck and shivering."
+  },
+  {
+   "scene": "",
+   "start": 30.076,
+   "end": 31.425,
+   "text": "So I promised to never sing again."
+  },
+  {
+   "scene": "",
+   "start": 31.775,
+   "end": 33.719,
+   "text": "Then on Christmas Eve, my little sister Bea was sad."
+  },
+  {
+   "scene": "",
+   "start": 34.059,
+   "end": 35.74,
+   "text": "She said she wished she could see snow, just once."
+  },
+  {
+   "scene": "",
+   "start": 36.08,
+   "end": 38.121,
+   "text": "So I went outside and sang one tiny, quiet song."
+  },
+  {
+   "scene": "",
+   "start": 38.461,
+   "end": 40.405,
+   "text": "Soft snow fell on our yard, and only our yard."
+  },
+  {
+   "scene": "",
+   "start": 40.745,
+   "end": 42.448,
+   "text": "Bea ran out and caught snowflakes on her tongue."
+  },
+  {
+   "scene": "",
+   "start": 42.788,
+   "end": 44.218,
+   "text": "We built a tiny snowman together."
+  },
+  {
+   "scene": "",
+   "start": 44.558,
+   "end": 45.902,
+   "text": "She called it her best Christmas ever."
+  },
+  {
+   "scene": "",
+   "start": 46.252,
+   "end": 48.031,
+   "text": "Now I save my songs for the people I love."
+  },
+  {
+   "scene": "",
+   "start": 48.371,
+   "end": 49.57,
+   "text": "Where would you make it snow first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.62,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "sing,",
+   "t": 0.93,
+   "line": 0
+  },
+  {
+   "w": "it",
+   "t": 1.21,
+   "line": 0
+  },
+  {
+   "w": "starts",
+   "t": 1.3,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "t": 1.53,
+   "line": 0
+  },
+  {
+   "w": "snow?",
+   "t": 1.61,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.318,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.398,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.588,
+   "line": 1
+  },
+  {
+   "w": "Owen,",
+   "t": 2.708,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.178,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.288,
+   "line": 1
+  },
+  {
+   "w": "live",
+   "t": 3.368,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "t": 3.528,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 3.588,
+   "line": 1
+  },
+  {
+   "w": "town",
+   "t": 3.628,
+   "line": 1
+  },
+  {
+   "w": "where",
+   "t": 3.958,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "t": 4.048,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "t": 4.108,
+   "line": 1
+  },
+  {
+   "w": "snows.",
+   "t": 4.298,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.104,
+   "line": 2
+  },
+  {
+   "w": "morning,",
+   "t": 5.234,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.564,
+   "line": 2
+  },
+  {
+   "w": "sang",
+   "t": 5.644,
+   "line": 2
+  },
+  {
+   "w": "while",
+   "t": 5.934,
+   "line": 2
+  },
+  {
+   "w": "making",
+   "t": 6.034,
+   "line": 2
+  },
+  {
+   "w": "breakfast.",
+   "t": 6.294,
+   "line": 2
+  },
+  {
+   "w": "Snowflakes",
+   "t": 7.105,
+   "line": 3
+  },
+  {
+   "w": "started",
+   "t": 7.585,
+   "line": 3
+  },
+  {
+   "w": "falling",
+   "t": 7.835,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "t": 8.175,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.295,
+   "line": 3
+  },
+  {
+   "w": "ceiling!",
+   "t": 8.355,
+   "line": 3
+  },
+  {
+   "w": "When",
+   "t": 9.1,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 9.19,
+   "line": 4
+  },
+  {
+   "w": "stopped",
+   "t": 9.22,
+   "line": 4
+  },
+  {
+   "w": "singing,",
+   "t": 9.46,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 9.76,
+   "line": 4
+  },
+  {
+   "w": "snow",
+   "t": 9.83,
+   "line": 4
+  },
+  {
+   "w": "stopped",
+   "t": 10.06,
+   "line": 4
+  },
+  {
+   "w": "too.",
+   "t": 10.34,
+   "line": 4
+  },
+  {
+   "w": "At",
+   "t": 11.013,
+   "line": 5
+  },
+  {
+   "w": "school,",
+   "t": 11.103,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 11.403,
+   "line": 5
+  },
+  {
+   "w": "sang",
+   "t": 11.503,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "t": 11.733,
+   "line": 5
+  },
+  {
+   "w": "music",
+   "t": 11.793,
+   "line": 5
+  },
+  {
+   "w": "class.",
+   "t": 12.013,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "t": 12.707,
+   "line": 6
+  },
+  {
+   "w": "snowed",
+   "t": 12.787,
+   "line": 6
+  },
+  {
+   "w": "so",
+   "t": 13.037,
+   "line": 6
+  },
+  {
+   "w": "hard,",
+   "t": 13.217,
+   "line": 6
+  },
+  {
+   "w": "they",
+   "t": 13.627,
+   "line": 6
+  },
+  {
+   "w": "gave",
+   "t": 13.707,
+   "line": 6
+  },
+  {
+   "w": "everyone",
+   "t": 13.897,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 14.227,
+   "line": 6
+  },
+  {
+   "w": "snow",
+   "t": 14.257,
+   "line": 6
+  },
+  {
+   "w": "day.",
+   "t": 14.537,
+   "line": 6
+  },
+  {
+   "w": "That",
+   "t": 15.152,
+   "line": 7
+  },
+  {
+   "w": "gave",
+   "t": 15.272,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "t": 15.422,
+   "line": 7
+  },
+  {
+   "w": "an",
+   "t": 15.522,
+   "line": 7
+  },
+  {
+   "w": "idea.",
+   "t": 15.582,
+   "line": 7
+  },
+  {
+   "w": "Snow",
+   "t": 16.152,
+   "line": 7
+  },
+  {
+   "w": "Songs,",
+   "t": 16.372,
+   "line": 7
+  },
+  {
+   "w": "five",
+   "t": 16.772,
+   "line": 7
+  },
+  {
+   "w": "dollars",
+   "t": 16.992,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 17.232,
+   "line": 7
+  },
+  {
+   "w": "song.",
+   "t": 17.272,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 17.954,
+   "line": 8
+  },
+  {
+   "w": "made",
+   "t": 18.004,
+   "line": 8
+  },
+  {
+   "w": "snow",
+   "t": 18.154,
+   "line": 8
+  },
+  {
+   "w": "for",
+   "t": 18.414,
+   "line": 8
+  },
+  {
+   "w": "birthday",
+   "t": 18.524,
+   "line": 8
+  },
+  {
+   "w": "parties",
+   "t": 18.834,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "t": 19.234,
+   "line": 8
+  },
+  {
+   "w": "backyard",
+   "t": 19.344,
+   "line": 8
+  },
+  {
+   "w": "snowball",
+   "t": 19.674,
+   "line": 8
+  },
+  {
+   "w": "fights.",
+   "t": 20.024,
+   "line": 8
+  },
+  {
+   "w": "In",
+   "t": 20.735,
+   "line": 9
+  },
+  {
+   "w": "one",
+   "t": 20.825,
+   "line": 9
+  },
+  {
+   "w": "month,",
+   "t": 20.945,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 21.155,
+   "line": 9
+  },
+  {
+   "w": "made",
+   "t": 21.285,
+   "line": 9
+  },
+  {
+   "w": "four",
+   "t": 21.435,
+   "line": 9
+  },
+  {
+   "w": "hundred",
+   "t": 21.665,
+   "line": 9
+  },
+  {
+   "w": "dollars.",
+   "t": 21.885,
+   "line": 9
+  },
+  {
+   "w": "Everyone",
+   "t": 22.656,
+   "line": 10
+  },
+  {
+   "w": "called",
+   "t": 23.006,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 23.206,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 23.296,
+   "line": 10
+  },
+  {
+   "w": "Snow",
+   "t": 23.356,
+   "line": 10
+  },
+  {
+   "w": "Kid.",
+   "t": 23.656,
+   "line": 10
+  },
+  {
+   "w": "But",
+   "t": 24.325,
+   "line": 11
+  },
+  {
+   "w": "then,",
+   "t": 24.415,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 24.655,
+   "line": 11
+  },
+  {
+   "w": "sang",
+   "t": 24.745,
+   "line": 11
+  },
+  {
+   "w": "way",
+   "t": 25.005,
+   "line": 11
+  },
+  {
+   "w": "too",
+   "t": 25.155,
+   "line": 11
+  },
+  {
+   "w": "loud",
+   "t": 25.345,
+   "line": 11
+  },
+  {
+   "w": "in",
+   "t": 25.615,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 25.675,
+   "line": 11
+  },
+  {
+   "w": "middle",
+   "t": 25.735,
+   "line": 11
+  },
+  {
+   "w": "of",
+   "t": 25.895,
+   "line": 11
+  },
+  {
+   "w": "town.",
+   "t": 25.955,
+   "line": 11
+  },
+  {
+   "w": "A",
+   "t": 26.608,
+   "line": 12
+  },
+  {
+   "w": "blizzard",
+   "t": 26.648,
+   "line": 12
+  },
+  {
+   "w": "buried",
+   "t": 26.978,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 27.218,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 27.278,
+   "line": 12
+  },
+  {
+   "w": "town",
+   "t": 27.438,
+   "line": 12
+  },
+  {
+   "w": "in",
+   "t": 27.718,
+   "line": 12
+  },
+  {
+   "w": "snow.",
+   "t": 27.818,
+   "line": 12
+  },
+  {
+   "w": "Everyone",
+   "t": 28.538,
+   "line": 13
+  },
+  {
+   "w": "was",
+   "t": 28.798,
+   "line": 13
+  },
+  {
+   "w": "stuck",
+   "t": 28.888,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 29.198,
+   "line": 13
+  },
+  {
+   "w": "shivering.",
+   "t": 29.298,
+   "line": 13
+  },
+  {
+   "w": "So",
+   "t": 30.076,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 30.166,
+   "line": 14
+  },
+  {
+   "w": "promised",
+   "t": 30.236,
+   "line": 14
+  },
+  {
+   "w": "to",
+   "t": 30.586,
+   "line": 14
+  },
+  {
+   "w": "never",
+   "t": 30.646,
+   "line": 14
+  },
+  {
+   "w": "sing",
+   "t": 30.866,
+   "line": 14
+  },
+  {
+   "w": "again.",
+   "t": 31.096,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 31.775,
+   "line": 15
+  },
+  {
+   "w": "on",
+   "t": 31.865,
+   "line": 15
+  },
+  {
+   "w": "Christmas",
+   "t": 31.965,
+   "line": 15
+  },
+  {
+   "w": "Eve,",
+   "t": 32.285,
+   "line": 15
+  },
+  {
+   "w": "my",
+   "t": 32.665,
+   "line": 15
+  },
+  {
+   "w": "little",
+   "t": 32.785,
+   "line": 15
+  },
+  {
+   "w": "sister",
+   "t": 32.935,
+   "line": 15
+  },
+  {
+   "w": "Bea",
+   "t": 33.165,
+   "line": 15
+  },
+  {
+   "w": "was",
+   "t": 33.295,
+   "line": 15
+  },
+  {
+   "w": "sad.",
+   "t": 33.395,
+   "line": 15
+  },
+  {
+   "w": "She",
+   "t": 34.059,
+   "line": 16
+  },
+  {
+   "w": "said",
+   "t": 34.139,
+   "line": 16
+  },
+  {
+   "w": "she",
+   "t": 34.299,
+   "line": 16
+  },
+  {
+   "w": "wished",
+   "t": 34.379,
+   "line": 16
+  },
+  {
+   "w": "she",
+   "t": 34.589,
+   "line": 16
+  },
+  {
+   "w": "could",
+   "t": 34.659,
+   "line": 16
+  },
+  {
+   "w": "see",
+   "t": 34.769,
+   "line": 16
+  },
+  {
+   "w": "snow,",
+   "t": 34.939,
+   "line": 16
+  },
+  {
+   "w": "just",
+   "t": 35.249,
+   "line": 16
+  },
+  {
+   "w": "once.",
+   "t": 35.459,
+   "line": 16
+  },
+  {
+   "w": "So",
+   "t": 36.08,
+   "line": 17
+  },
+  {
+   "w": "I",
+   "t": 36.16,
+   "line": 17
+  },
+  {
+   "w": "went",
+   "t": 36.2,
+   "line": 17
+  },
+  {
+   "w": "outside",
+   "t": 36.34,
+   "line": 17
+  },
+  {
+   "w": "and",
+   "t": 36.7,
+   "line": 17
+  },
+  {
+   "w": "sang",
+   "t": 36.79,
+   "line": 17
+  },
+  {
+   "w": "one",
+   "t": 36.99,
+   "line": 17
+  },
+  {
+   "w": "tiny,",
+   "t": 37.15,
+   "line": 17
+  },
+  {
+   "w": "quiet",
+   "t": 37.49,
+   "line": 17
+  },
+  {
+   "w": "song.",
+   "t": 37.83,
+   "line": 17
+  },
+  {
+   "w": "Soft",
+   "t": 38.461,
+   "line": 18
+  },
+  {
+   "w": "snow",
+   "t": 38.681,
+   "line": 18
+  },
+  {
+   "w": "fell",
+   "t": 38.901,
+   "line": 18
+  },
+  {
+   "w": "on",
+   "t": 39.071,
+   "line": 18
+  },
+  {
+   "w": "our",
+   "t": 39.161,
+   "line": 18
+  },
+  {
+   "w": "yard,",
+   "t": 39.231,
+   "line": 18
+  },
+  {
+   "w": "and",
+   "t": 39.671,
+   "line": 18
+  },
+  {
+   "w": "only",
+   "t": 39.791,
+   "line": 18
+  },
+  {
+   "w": "our",
+   "t": 40.001,
+   "line": 18
+  },
+  {
+   "w": "yard.",
+   "t": 40.061,
+   "line": 18
+  },
+  {
+   "w": "Bea",
+   "t": 40.745,
+   "line": 19
+  },
+  {
+   "w": "ran",
+   "t": 40.845,
+   "line": 19
+  },
+  {
+   "w": "out",
+   "t": 41.025,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 41.185,
+   "line": 19
+  },
+  {
+   "w": "caught",
+   "t": 41.285,
+   "line": 19
+  },
+  {
+   "w": "snowflakes",
+   "t": 41.465,
+   "line": 19
+  },
+  {
+   "w": "on",
+   "t": 42.005,
+   "line": 19
+  },
+  {
+   "w": "her",
+   "t": 42.085,
+   "line": 19
+  },
+  {
+   "w": "tongue.",
+   "t": 42.145,
+   "line": 19
+  },
+  {
+   "w": "We",
+   "t": 42.788,
+   "line": 20
+  },
+  {
+   "w": "built",
+   "t": 42.848,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 43.038,
+   "line": 20
+  },
+  {
+   "w": "tiny",
+   "t": 43.078,
+   "line": 20
+  },
+  {
+   "w": "snowman",
+   "t": 43.448,
+   "line": 20
+  },
+  {
+   "w": "together.",
+   "t": 43.848,
+   "line": 20
+  },
+  {
+   "w": "She",
+   "t": 44.558,
+   "line": 21
+  },
+  {
+   "w": "called",
+   "t": 44.668,
+   "line": 21
+  },
+  {
+   "w": "it",
+   "t": 44.888,
+   "line": 21
+  },
+  {
+   "w": "her",
+   "t": 44.948,
+   "line": 21
+  },
+  {
+   "w": "best",
+   "t": 45.018,
+   "line": 21
+  },
+  {
+   "w": "Christmas",
+   "t": 45.278,
+   "line": 21
+  },
+  {
+   "w": "ever.",
+   "t": 45.618,
+   "line": 21
+  },
+  {
+   "w": "Now",
+   "t": 46.252,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 46.382,
+   "line": 22
+  },
+  {
+   "w": "save",
+   "t": 46.472,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 46.702,
+   "line": 22
+  },
+  {
+   "w": "songs",
+   "t": 46.822,
+   "line": 22
+  },
+  {
+   "w": "for",
+   "t": 47.182,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 47.252,
+   "line": 22
+  },
+  {
+   "w": "people",
+   "t": 47.322,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 47.612,
+   "line": 22
+  },
+  {
+   "w": "love.",
+   "t": 47.732,
+   "line": 22
+  },
+  {
+   "w": "Where",
+   "t": 48.371,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 48.501,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 48.591,
+   "line": 23
+  },
+  {
+   "w": "make",
+   "t": 48.671,
+   "line": 23
+  },
+  {
+   "w": "it",
+   "t": 48.821,
+   "line": 23
+  },
+  {
+   "w": "snow",
+   "t": 48.901,
+   "line": 23
+  },
+  {
+   "w": "first?",
+   "t": 49.161,
+   "line": 23
+  }
+ ],
+ "total": 51.17
+}

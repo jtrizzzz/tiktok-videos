@@ -1,0 +1,250 @@
+[
+ {
+  "shot": "hook_sing",
+  "start": 0,
+  "end": 1.15,
+  "f0": 0,
+  "f1": 35,
+  "line": 0
+ },
+ {
+  "shot": "hook_snow",
+  "start": 1.15,
+  "end": 2.218,
+  "f0": 35,
+  "f1": 67,
+  "line": 0
+ },
+ {
+  "shot": "owen_intro",
+  "start": 2.218,
+  "end": 3.468,
+  "f0": 67,
+  "f1": 104,
+  "line": 1
+ },
+ {
+  "shot": "sunny_town",
+  "start": 3.468,
+  "end": 5.004,
+  "f0": 104,
+  "f1": 150,
+  "line": 1
+ },
+ {
+  "shot": "sing_kitchen",
+  "start": 5.004,
+  "end": 7.005,
+  "f0": 150,
+  "f1": 210,
+  "line": 2
+ },
+ {
+  "shot": "snow_kitchen",
+  "start": 7.005,
+  "end": 9,
+  "f0": 210,
+  "f1": 270,
+  "line": 3
+ },
+ {
+  "shot": "stop_snow",
+  "start": 9,
+  "end": 10.913,
+  "f0": 270,
+  "f1": 327,
+  "line": 4
+ },
+ {
+  "shot": "sing_class",
+  "start": 10.913,
+  "end": 12.607,
+  "f0": 327,
+  "f1": 378,
+  "line": 5
+ },
+ {
+  "shot": "snow_class",
+  "start": 12.607,
+  "end": 13.567,
+  "f0": 378,
+  "f1": 407,
+  "line": 6
+ },
+ {
+  "shot": "snow_day",
+  "start": 13.567,
+  "end": 15.052,
+  "f0": 407,
+  "f1": 452,
+  "line": 6
+ },
+ {
+  "shot": "idea",
+  "start": 15.052,
+  "end": 16.092,
+  "f0": 452,
+  "f1": 483,
+  "line": 7
+ },
+ {
+  "shot": "song_sign",
+  "start": 16.092,
+  "end": 17.854,
+  "f0": 483,
+  "f1": 536,
+  "line": 7
+ },
+ {
+  "shot": "party_snow",
+  "start": 17.854,
+  "end": 19.174,
+  "f0": 536,
+  "f1": 575,
+  "line": 8
+ },
+ {
+  "shot": "snowball_yard",
+  "start": 19.174,
+  "end": 20.635,
+  "f0": 575,
+  "f1": 619,
+  "line": 8
+ },
+ {
+  "shot": "money_400",
+  "start": 20.635,
+  "end": 22.556,
+  "f0": 619,
+  "f1": 677,
+  "line": 9
+ },
+ {
+  "shot": "snow_kid",
+  "start": 22.556,
+  "end": 24.225,
+  "f0": 677,
+  "f1": 727,
+  "line": 10
+ },
+ {
+  "shot": "sing_loud",
+  "start": 24.225,
+  "end": 26.508,
+  "f0": 727,
+  "f1": 795,
+  "line": 11
+ },
+ {
+  "shot": "blizzard",
+  "start": 26.508,
+  "end": 28.438,
+  "f0": 795,
+  "f1": 853,
+  "line": 12
+ },
+ {
+  "shot": "town_shiver",
+  "start": 28.438,
+  "end": 29.976,
+  "f0": 853,
+  "f1": 899,
+  "line": 13
+ },
+ {
+  "shot": "owen_promise",
+  "start": 29.976,
+  "end": 31.675,
+  "f0": 899,
+  "f1": 950,
+  "line": 14
+ },
+ {
+  "shot": "bea_sad",
+  "start": 31.675,
+  "end": 33.959,
+  "f0": 950,
+  "f1": 1019,
+  "line": 15
+ },
+ {
+  "shot": "bea_wish",
+  "start": 33.959,
+  "end": 34.709,
+  "f0": 1019,
+  "f1": 1041,
+  "line": 16
+ },
+ {
+  "shot": "owen_listen",
+  "start": 34.709,
+  "end": 35.98,
+  "f0": 1041,
+  "f1": 1079,
+  "line": 16
+ },
+ {
+  "shot": "sing_quiet",
+  "start": 35.98,
+  "end": 38.361,
+  "f0": 1079,
+  "f1": 1151,
+  "line": 17
+ },
+ {
+  "shot": "soft_snow",
+  "start": 38.361,
+  "end": 39.611,
+  "f0": 1151,
+  "f1": 1188,
+  "line": 18
+ },
+ {
+  "shot": "yard_white",
+  "start": 39.611,
+  "end": 40.645,
+  "f0": 1188,
+  "f1": 1219,
+  "line": 18
+ },
+ {
+  "shot": "bea_catch",
+  "start": 40.645,
+  "end": 42.688,
+  "f0": 1219,
+  "f1": 1281,
+  "line": 19
+ },
+ {
+  "shot": "snowman",
+  "start": 42.688,
+  "end": 44.458,
+  "f0": 1281,
+  "f1": 1334,
+  "line": 20
+ },
+ {
+  "shot": "best_xmas",
+  "start": 44.458,
+  "end": 46.152,
+  "f0": 1334,
+  "f1": 1385,
+  "line": 21
+ },
+ {
+  "shot": "now_save",
+  "start": 46.152,
+  "end": 48.271,
+  "f0": 1385,
+  "f1": 1448,
+  "line": 22
+ },
+ {
+  "shot": "owen_ask",
+  "start": 48.271,
+  "end": 51.17,
+  "f0": 1448,
+  "f1": 1535,
+  "line": 23
+ }
+]

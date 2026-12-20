@@ -1,0 +1,17 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "poof", "word": "snow", "shot": "hook_snow", "gain": 0.15},
+  {"type": "poof", "word": "snowflakes", "gain": 0.15},
+  {"type": "ding", "word": "day", "shot": "snow_day", "gain": 0.4},
+  {"type": "ding", "word": "idea", "gain": 0.35},
+  {"type": "ding", "word": "parties", "gain": 0.35},
+  {"type": "ding", "word": "fights", "gain": 0.35},
+  {"type": "ticks", "shot": "money_400"},
+  {"type": "ding", "word": "dollars", "shot": "money_400", "gain": 0.45},
+  {"type": "ding", "word": "kid", "gain": 0.45},
+  {"type": "boom", "word": "blizzard", "gain": 0.35},
+  {"type": "buzzer", "word": "stuck", "gain": 0.25},
+  {"type": "poof", "word": "fell", "gain": 0.15},
+  {"type": "ding", "word": "snowman", "gain": 0.35},
+  {"type": "ding", "word": "christmas", "shot": "best_xmas", "gain": 0.45}
+ ]}
