@@ -1,0 +1,21 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "boing", "word": "hiccup", "gain": 0.3},
+  {"type": "boing", "word": "hiccups", "shot": "hic_kitchen", "gain": 0.3},
+  {"type": "boing", "word": "hic", "shot": "float_ceiling", "gain": 0.3},
+  {"type": "poof", "word": "floated", "shot": "float_ceiling", "gain": 0.15},
+  {"type": "boing", "word": "hic", "shot": "grab_kite", "gain": 0.3},
+  {"type": "ding", "word": "dollars", "shot": "kite_pay", "gain": 0.45},
+  {"type": "ding", "word": "idea", "gain": 0.35},
+  {"type": "ding", "word": "roofs", "gain": 0.35},
+  {"type": "ding", "word": "trees", "gain": 0.35},
+  {"type": "ticks", "shot": "money_300"},
+  {"type": "ding", "word": "dollars", "shot": "money_300", "gain": 0.45},
+  {"type": "ding", "word": "girl", "gain": 0.45},
+  {"type": "buzzer", "word": "stop", "gain": 0.25},
+  {"type": "poof", "word": "higher", "gain": 0.15},
+  {"type": "boing", "word": "hic", "shot": "hold_hand", "gain": 0.3},
+  {"type": "poof", "word": "floated", "shot": "float_together", "gain": 0.15},
+  {"type": "ding", "word": "laughed", "gain": 0.35},
+  {"type": "ding", "word": "birthday", "shot": "best_bday", "gain": 0.45}
+ ]}

@@ -1,0 +1,258 @@
+[
+ {
+  "shot": "hook_hic",
+  "start": 0,
+  "end": 1.29,
+  "f0": 0,
+  "f1": 39,
+  "line": 0
+ },
+ {
+  "shot": "hook_sky",
+  "start": 1.29,
+  "end": 2.529,
+  "f0": 39,
+  "f1": 76,
+  "line": 0
+ },
+ {
+  "shot": "lila_intro",
+  "start": 2.529,
+  "end": 4.069,
+  "f0": 76,
+  "f1": 122,
+  "line": 1
+ },
+ {
+  "shot": "hic_kitchen",
+  "start": 4.069,
+  "end": 5.086,
+  "f0": 122,
+  "f1": 153,
+  "line": 1
+ },
+ {
+  "shot": "float_ceiling",
+  "start": 5.086,
+  "end": 6.859,
+  "f0": 153,
+  "f1": 206,
+  "line": 2
+ },
+ {
+  "shot": "water_down",
+  "start": 6.859,
+  "end": 8.808,
+  "f0": 206,
+  "f1": 264,
+  "line": 3
+ },
+ {
+  "shot": "kite_tree",
+  "start": 8.808,
+  "end": 10.956,
+  "f0": 264,
+  "f1": 329,
+  "line": 4
+ },
+ {
+  "shot": "grab_kite",
+  "start": 10.956,
+  "end": 12.589,
+  "f0": 329,
+  "f1": 378,
+  "line": 5
+ },
+ {
+  "shot": "kite_pay",
+  "start": 12.589,
+  "end": 14.212,
+  "f0": 378,
+  "f1": 426,
+  "line": 6
+ },
+ {
+  "shot": "idea",
+  "start": 14.212,
+  "end": 15.272,
+  "f0": 426,
+  "f1": 458,
+  "line": 7
+ },
+ {
+  "shot": "fetch_sign",
+  "start": 15.272,
+  "end": 17.011,
+  "f0": 458,
+  "f1": 510,
+  "line": 7
+ },
+ {
+  "shot": "frisbee_roof",
+  "start": 17.011,
+  "end": 18.093,
+  "f0": 510,
+  "f1": 543,
+  "line": 8
+ },
+ {
+  "shot": "balloon_tree",
+  "start": 18.093,
+  "end": 19.34,
+  "f0": 543,
+  "f1": 580,
+  "line": 8
+ },
+ {
+  "shot": "money_300",
+  "start": 19.34,
+  "end": 21.261,
+  "f0": 580,
+  "f1": 638,
+  "line": 9
+ },
+ {
+  "shot": "sky_girl",
+  "start": 21.261,
+  "end": 22.815,
+  "f0": 638,
+  "f1": 684,
+  "line": 10
+ },
+ {
+  "shot": "hic_nonstop",
+  "start": 22.815,
+  "end": 24.571,
+  "f0": 684,
+  "f1": 737,
+  "line": 11
+ },
+ {
+  "shot": "over_town",
+  "start": 24.571,
+  "end": 26.69,
+  "f0": 737,
+  "f1": 801,
+  "line": 12
+ },
+ {
+  "shot": "mom_grab",
+  "start": 26.69,
+  "end": 28.759,
+  "f0": 801,
+  "f1": 863,
+  "line": 13
+ },
+ {
+  "shot": "water_all_day",
+  "start": 28.759,
+  "end": 30.647,
+  "f0": 863,
+  "f1": 919,
+  "line": 14
+ },
+ {
+  "shot": "grandpa_party",
+  "start": 30.647,
+  "end": 32.386,
+  "f0": 919,
+  "f1": 972,
+  "line": 15
+ },
+ {
+  "shot": "grandpa_wish",
+  "start": 32.386,
+  "end": 33.416,
+  "f0": 972,
+  "f1": 1002,
+  "line": 16
+ },
+ {
+  "shot": "lila_listen",
+  "start": 33.416,
+  "end": 34.929,
+  "f0": 1002,
+  "f1": 1048,
+  "line": 16
+ },
+ {
+  "shot": "soda_chug",
+  "start": 34.929,
+  "end": 37.475,
+  "f0": 1048,
+  "f1": 1124,
+  "line": 17
+ },
+ {
+  "shot": "hold_hand",
+  "start": 37.475,
+  "end": 38.426,
+  "f0": 1124,
+  "f1": 1153,
+  "line": 18
+ },
+ {
+  "shot": "float_together",
+  "start": 38.426,
+  "end": 39.636,
+  "f0": 1153,
+  "f1": 1189,
+  "line": 18
+ },
+ {
+  "shot": "over_party",
+  "start": 39.636,
+  "end": 41.595,
+  "f0": 1189,
+  "f1": 1248,
+  "line": 19
+ },
+ {
+  "shot": "grandpa_laugh",
+  "start": 41.595,
+  "end": 43.223,
+  "f0": 1248,
+  "f1": 1297,
+  "line": 20
+ },
+ {
+  "shot": "sip_down",
+  "start": 43.223,
+  "end": 44.403,
+  "f0": 1297,
+  "f1": 1332,
+  "line": 21
+ },
+ {
+  "shot": "land_soft",
+  "start": 44.403,
+  "end": 45.738,
+  "f0": 1332,
+  "f1": 1372,
+  "line": 21
+ },
+ {
+  "shot": "best_bday",
+  "start": 45.738,
+  "end": 47.478,
+  "f0": 1372,
+  "f1": 1424,
+  "line": 22
+ },
+ {
+  "shot": "now_fly",
+  "start": 47.478,
+  "end": 49.571,
+  "f0": 1424,
+  "f1": 1487,
+  "line": 23
+ },
+ {
+  "shot": "lila_ask",
+  "start": 49.571,
+  "end": 52.328,
+  "f0": 1487,
+  "f1": 1570,
+  "line": 24
+ }
+]

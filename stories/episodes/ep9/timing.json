@@ -1,0 +1,1222 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.289,
+   "text": "What if every time you hiccup, you float up into the sky?"
+  },
+  {
+   "scene": "",
+   "start": 2.629,
+   "end": 4.846,
+   "text": "My name is Lila, and at breakfast, I got the hiccups."
+  },
+  {
+   "scene": "",
+   "start": 5.186,
+   "end": 6.619,
+   "text": "Hic! I floated right up to the ceiling."
+  },
+  {
+   "scene": "",
+   "start": 6.959,
+   "end": 8.568,
+   "text": "A big sip of water brought me back down."
+  },
+  {
+   "scene": "",
+   "start": 8.908,
+   "end": 10.716,
+   "text": "At school, a kite got stuck in the tallest tree."
+  },
+  {
+   "scene": "",
+   "start": 11.056,
+   "end": 12.349,
+   "text": "Hic! I floated up and grabbed it."
+  },
+  {
+   "scene": "",
+   "start": 12.689,
+   "end": 13.972,
+   "text": "The kid gave me five dollars."
+  },
+  {
+   "scene": "",
+   "start": 14.312,
+   "end": 16.771,
+   "text": "That gave me an idea. Sky Fetch, five dollars a job."
+  },
+  {
+   "scene": "",
+   "start": 17.111,
+   "end": 19.1,
+   "text": "I got frisbees off roofs and balloons out of trees."
+  },
+  {
+   "scene": "",
+   "start": 19.44,
+   "end": 21.021,
+   "text": "In one month, I made three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 21.361,
+   "end": 22.575,
+   "text": "Everyone called me Sky Girl."
+  },
+  {
+   "scene": "",
+   "start": 22.915,
+   "end": 24.331,
+   "text": "But then, my hiccups would not stop."
+  },
+  {
+   "scene": "",
+   "start": 24.671,
+   "end": 26.45,
+   "text": "I floated over the whole town, higher and higher."
+  },
+  {
+   "scene": "",
+   "start": 26.79,
+   "end": 28.519,
+   "text": "Mom had to grab my shoe and pull me down."
+  },
+  {
+   "scene": "",
+   "start": 28.859,
+   "end": 30.397,
+   "text": "After that, I drank water all day."
+  },
+  {
+   "scene": "",
+   "start": 30.747,
+   "end": 32.146,
+   "text": "Then my grandpa Ray turned eighty."
+  },
+  {
+   "scene": "",
+   "start": 32.486,
+   "end": 34.689,
+   "text": "He said his one birthday wish was to fly, just once."
+  },
+  {
+   "scene": "",
+   "start": 35.029,
+   "end": 37.235,
+   "text": "So I drank a big glass of fizzy soda, super fast."
+  },
+  {
+   "scene": "",
+   "start": 37.575,
+   "end": 39.396,
+   "text": "Hic! I held his hand, and we floated up together."
+  },
+  {
+   "scene": "",
+   "start": 39.736,
+   "end": 41.355,
+   "text": "We drifted over his party under the stars."
+  },
+  {
+   "scene": "",
+   "start": 41.695,
+   "end": 42.983,
+   "text": "Grandpa laughed like a little kid."
+  },
+  {
+   "scene": "",
+   "start": 43.323,
+   "end": 45.498,
+   "text": "Then one sip of water, and we floated gently down."
+  },
+  {
+   "scene": "",
+   "start": 45.838,
+   "end": 47.228,
+   "text": "He called it his best birthday ever."
+  },
+  {
+   "scene": "",
+   "start": 47.578,
+   "end": 49.331,
+   "text": "Now I only fly on really special days."
+  },
+  {
+   "scene": "",
+   "start": 49.671,
+   "end": 50.728,
+   "text": "Where would you float to first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.63,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.87,
+   "line": 0
+  },
+  {
+   "w": "hiccup,",
+   "t": 0.96,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "float",
+   "t": 1.44,
+   "line": 0
+  },
+  {
+   "w": "up",
+   "t": 1.64,
+   "line": 0
+  },
+  {
+   "w": "into",
+   "t": 1.75,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "t": 1.87,
+   "line": 0
+  },
+  {
+   "w": "sky?",
+   "t": 1.93,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.629,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.719,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.929,
+   "line": 1
+  },
+  {
+   "w": "Lila,",
+   "t": 3.039,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.569,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "t": 3.679,
+   "line": 1
+  },
+  {
+   "w": "breakfast,",
+   "t": 3.749,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 4.129,
+   "line": 1
+  },
+  {
+   "w": "got",
+   "t": 4.199,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.349,
+   "line": 1
+  },
+  {
+   "w": "hiccups.",
+   "t": 4.409,
+   "line": 1
+  },
+  {
+   "w": "Hic!",
+   "t": 5.216,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.456,
+   "line": 2
+  },
+  {
+   "w": "floated",
+   "t": 5.565,
+   "line": 2
+  },
+  {
+   "w": "right",
+   "t": 5.783,
+   "line": 2
+  },
+  {
+   "w": "up",
+   "t": 5.892,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "t": 6.002,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.111,
+   "line": 2
+  },
+  {
+   "w": "ceiling.",
+   "t": 6.22,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "t": 6.959,
+   "line": 3
+  },
+  {
+   "w": "big",
+   "t": 7.019,
+   "line": 3
+  },
+  {
+   "w": "sip",
+   "t": 7.179,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "t": 7.379,
+   "line": 3
+  },
+  {
+   "w": "water",
+   "t": 7.469,
+   "line": 3
+  },
+  {
+   "w": "brought",
+   "t": 7.729,
+   "line": 3
+  },
+  {
+   "w": "me",
+   "t": 7.939,
+   "line": 3
+  },
+  {
+   "w": "back",
+   "t": 8.039,
+   "line": 3
+  },
+  {
+   "w": "down.",
+   "t": 8.229,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "t": 8.908,
+   "line": 4
+  },
+  {
+   "w": "school,",
+   "t": 8.998,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 9.278,
+   "line": 4
+  },
+  {
+   "w": "kite",
+   "t": 9.338,
+   "line": 4
+  },
+  {
+   "w": "got",
+   "t": 9.578,
+   "line": 4
+  },
+  {
+   "w": "stuck",
+   "t": 9.768,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "t": 9.988,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 10.048,
+   "line": 4
+  },
+  {
+   "w": "tallest",
+   "t": 10.108,
+   "line": 4
+  },
+  {
+   "w": "tree.",
+   "t": 10.428,
+   "line": 4
+  },
+  {
+   "w": "Hic!",
+   "t": 11.086,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 11.32,
+   "line": 5
+  },
+  {
+   "w": "floated",
+   "t": 11.426,
+   "line": 5
+  },
+  {
+   "w": "up",
+   "t": 11.639,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 11.745,
+   "line": 5
+  },
+  {
+   "w": "grabbed",
+   "t": 11.852,
+   "line": 5
+  },
+  {
+   "w": "it.",
+   "t": 12.065,
+   "line": 5
+  },
+  {
+   "w": "The",
+   "t": 12.689,
+   "line": 6
+  },
+  {
+   "w": "kid",
+   "t": 12.749,
+   "line": 6
+  },
+  {
+   "w": "gave",
+   "t": 12.949,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 13.139,
+   "line": 6
+  },
+  {
+   "w": "five",
+   "t": 13.249,
+   "line": 6
+  },
+  {
+   "w": "dollars.",
+   "t": 13.519,
+   "line": 6
+  },
+  {
+   "w": "That",
+   "t": 14.312,
+   "line": 7
+  },
+  {
+   "w": "gave",
+   "t": 14.412,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "t": 14.602,
+   "line": 7
+  },
+  {
+   "w": "an",
+   "t": 14.712,
+   "line": 7
+  },
+  {
+   "w": "idea.",
+   "t": 14.772,
+   "line": 7
+  },
+  {
+   "w": "Sky",
+   "t": 15.332,
+   "line": 7
+  },
+  {
+   "w": "Fetch,",
+   "t": 15.572,
+   "line": 7
+  },
+  {
+   "w": "five",
+   "t": 15.852,
+   "line": 7
+  },
+  {
+   "w": "dollars",
+   "t": 16.112,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 16.362,
+   "line": 7
+  },
+  {
+   "w": "job.",
+   "t": 16.392,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 17.141,
+   "line": 8
+  },
+  {
+   "w": "got",
+   "t": 17.285,
+   "line": 8
+  },
+  {
+   "w": "frisbees",
+   "t": 17.43,
+   "line": 8
+  },
+  {
+   "w": "off",
+   "t": 17.719,
+   "line": 8
+  },
+  {
+   "w": "roofs",
+   "t": 17.864,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "t": 18.008,
+   "line": 8
+  },
+  {
+   "w": "balloons",
+   "t": 18.153,
+   "line": 8
+  },
+  {
+   "w": "out",
+   "t": 18.442,
+   "line": 8
+  },
+  {
+   "w": "of",
+   "t": 18.587,
+   "line": 8
+  },
+  {
+   "w": "trees.",
+   "t": 18.732,
+   "line": 8
+  },
+  {
+   "w": "In",
+   "t": 19.44,
+   "line": 9
+  },
+  {
+   "w": "one",
+   "t": 19.52,
+   "line": 9
+  },
+  {
+   "w": "month,",
+   "t": 19.65,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 19.85,
+   "line": 9
+  },
+  {
+   "w": "made",
+   "t": 19.98,
+   "line": 9
+  },
+  {
+   "w": "three",
+   "t": 20.15,
+   "line": 9
+  },
+  {
+   "w": "hundred",
+   "t": 20.35,
+   "line": 9
+  },
+  {
+   "w": "dollars.",
+   "t": 20.6,
+   "line": 9
+  },
+  {
+   "w": "Everyone",
+   "t": 21.361,
+   "line": 10
+  },
+  {
+   "w": "called",
+   "t": 21.721,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 21.911,
+   "line": 10
+  },
+  {
+   "w": "Sky",
+   "t": 22.011,
+   "line": 10
+  },
+  {
+   "w": "Girl.",
+   "t": 22.281,
+   "line": 10
+  },
+  {
+   "w": "But",
+   "t": 22.915,
+   "line": 11
+  },
+  {
+   "w": "then,",
+   "t": 23.005,
+   "line": 11
+  },
+  {
+   "w": "my",
+   "t": 23.195,
+   "line": 11
+  },
+  {
+   "w": "hiccups",
+   "t": 23.345,
+   "line": 11
+  },
+  {
+   "w": "would",
+   "t": 23.685,
+   "line": 11
+  },
+  {
+   "w": "not",
+   "t": 23.775,
+   "line": 11
+  },
+  {
+   "w": "stop.",
+   "t": 23.955,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 24.671,
+   "line": 12
+  },
+  {
+   "w": "floated",
+   "t": 24.721,
+   "line": 12
+  },
+  {
+   "w": "over",
+   "t": 25.001,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 25.101,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 25.171,
+   "line": 12
+  },
+  {
+   "w": "town,",
+   "t": 25.321,
+   "line": 12
+  },
+  {
+   "w": "higher",
+   "t": 25.691,
+   "line": 12
+  },
+  {
+   "w": "and",
+   "t": 26.021,
+   "line": 12
+  },
+  {
+   "w": "higher.",
+   "t": 26.131,
+   "line": 12
+  },
+  {
+   "w": "Mom",
+   "t": 26.79,
+   "line": 13
+  },
+  {
+   "w": "had",
+   "t": 27.0,
+   "line": 13
+  },
+  {
+   "w": "to",
+   "t": 27.149,
+   "line": 13
+  },
+  {
+   "w": "grab",
+   "t": 27.22,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 27.489,
+   "line": 13
+  },
+  {
+   "w": "shoe",
+   "t": 27.619,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 27.86,
+   "line": 13
+  },
+  {
+   "w": "pull",
+   "t": 27.959,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 28.09,
+   "line": 13
+  },
+  {
+   "w": "down.",
+   "t": 28.189,
+   "line": 13
+  },
+  {
+   "w": "After",
+   "t": 28.859,
+   "line": 14
+  },
+  {
+   "w": "that,",
+   "t": 29.029,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 29.309,
+   "line": 14
+  },
+  {
+   "w": "drank",
+   "t": 29.389,
+   "line": 14
+  },
+  {
+   "w": "water",
+   "t": 29.699,
+   "line": 14
+  },
+  {
+   "w": "all",
+   "t": 29.949,
+   "line": 14
+  },
+  {
+   "w": "day.",
+   "t": 30.109,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 30.747,
+   "line": 15
+  },
+  {
+   "w": "my",
+   "t": 30.837,
+   "line": 15
+  },
+  {
+   "w": "grandpa",
+   "t": 30.927,
+   "line": 15
+  },
+  {
+   "w": "Ray",
+   "t": 31.347,
+   "line": 15
+  },
+  {
+   "w": "turned",
+   "t": 31.547,
+   "line": 15
+  },
+  {
+   "w": "eighty.",
+   "t": 31.817,
+   "line": 15
+  },
+  {
+   "w": "He",
+   "t": 32.486,
+   "line": 16
+  },
+  {
+   "w": "said",
+   "t": 32.546,
+   "line": 16
+  },
+  {
+   "w": "his",
+   "t": 32.686,
+   "line": 16
+  },
+  {
+   "w": "one",
+   "t": 32.796,
+   "line": 16
+  },
+  {
+   "w": "birthday",
+   "t": 32.996,
+   "line": 16
+  },
+  {
+   "w": "wish",
+   "t": 33.306,
+   "line": 16
+  },
+  {
+   "w": "was",
+   "t": 33.476,
+   "line": 16
+  },
+  {
+   "w": "to",
+   "t": 33.576,
+   "line": 16
+  },
+  {
+   "w": "fly,",
+   "t": 33.666,
+   "line": 16
+  },
+  {
+   "w": "just",
+   "t": 34.126,
+   "line": 16
+  },
+  {
+   "w": "once.",
+   "t": 34.356,
+   "line": 16
+  },
+  {
+   "w": "So",
+   "t": 35.059,
+   "line": 17
+  },
+  {
+   "w": "I",
+   "t": 35.189,
+   "line": 17
+  },
+  {
+   "w": "drank",
+   "t": 35.319,
+   "line": 17
+  },
+  {
+   "w": "a",
+   "t": 35.448,
+   "line": 17
+  },
+  {
+   "w": "big",
+   "t": 35.578,
+   "line": 17
+  },
+  {
+   "w": "glass",
+   "t": 35.708,
+   "line": 17
+  },
+  {
+   "w": "of",
+   "t": 35.837,
+   "line": 17
+  },
+  {
+   "w": "fizzy",
+   "t": 35.967,
+   "line": 17
+  },
+  {
+   "w": "soda,",
+   "t": 36.226,
+   "line": 17
+  },
+  {
+   "w": "super",
+   "t": 36.641,
+   "line": 17
+  },
+  {
+   "w": "fast.",
+   "t": 36.9,
+   "line": 17
+  },
+  {
+   "w": "Hic!",
+   "t": 37.605,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 37.836,
+   "line": 18
+  },
+  {
+   "w": "held",
+   "t": 37.941,
+   "line": 18
+  },
+  {
+   "w": "his",
+   "t": 38.046,
+   "line": 18
+  },
+  {
+   "w": "hand,",
+   "t": 38.151,
+   "line": 18
+  },
+  {
+   "w": "and",
+   "t": 38.381,
+   "line": 18
+  },
+  {
+   "w": "we",
+   "t": 38.486,
+   "line": 18
+  },
+  {
+   "w": "floated",
+   "t": 38.591,
+   "line": 18
+  },
+  {
+   "w": "up",
+   "t": 38.801,
+   "line": 18
+  },
+  {
+   "w": "together.",
+   "t": 38.905,
+   "line": 18
+  },
+  {
+   "w": "We",
+   "t": 39.736,
+   "line": 19
+  },
+  {
+   "w": "drifted",
+   "t": 39.806,
+   "line": 19
+  },
+  {
+   "w": "over",
+   "t": 40.116,
+   "line": 19
+  },
+  {
+   "w": "his",
+   "t": 40.246,
+   "line": 19
+  },
+  {
+   "w": "party",
+   "t": 40.346,
+   "line": 19
+  },
+  {
+   "w": "under",
+   "t": 40.706,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 40.826,
+   "line": 19
+  },
+  {
+   "w": "stars.",
+   "t": 40.886,
+   "line": 19
+  },
+  {
+   "w": "Grandpa",
+   "t": 41.695,
+   "line": 20
+  },
+  {
+   "w": "laughed",
+   "t": 42.015,
+   "line": 20
+  },
+  {
+   "w": "like",
+   "t": 42.335,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 42.465,
+   "line": 20
+  },
+  {
+   "w": "little",
+   "t": 42.495,
+   "line": 20
+  },
+  {
+   "w": "kid.",
+   "t": 42.645,
+   "line": 20
+  },
+  {
+   "w": "Then",
+   "t": 43.323,
+   "line": 21
+  },
+  {
+   "w": "one",
+   "t": 43.463,
+   "line": 21
+  },
+  {
+   "w": "sip",
+   "t": 43.613,
+   "line": 21
+  },
+  {
+   "w": "of",
+   "t": 43.793,
+   "line": 21
+  },
+  {
+   "w": "water,",
+   "t": 43.873,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 44.373,
+   "line": 21
+  },
+  {
+   "w": "we",
+   "t": 44.463,
+   "line": 21
+  },
+  {
+   "w": "floated",
+   "t": 44.533,
+   "line": 21
+  },
+  {
+   "w": "gently",
+   "t": 44.873,
+   "line": 21
+  },
+  {
+   "w": "down.",
+   "t": 45.173,
+   "line": 21
+  },
+  {
+   "w": "He",
+   "t": 45.838,
+   "line": 22
+  },
+  {
+   "w": "called",
+   "t": 45.908,
+   "line": 22
+  },
+  {
+   "w": "it",
+   "t": 46.148,
+   "line": 22
+  },
+  {
+   "w": "his",
+   "t": 46.208,
+   "line": 22
+  },
+  {
+   "w": "best",
+   "t": 46.368,
+   "line": 22
+  },
+  {
+   "w": "birthday",
+   "t": 46.578,
+   "line": 22
+  },
+  {
+   "w": "ever.",
+   "t": 46.948,
+   "line": 22
+  },
+  {
+   "w": "Now",
+   "t": 47.578,
+   "line": 23
+  },
+  {
+   "w": "I",
+   "t": 47.748,
+   "line": 23
+  },
+  {
+   "w": "only",
+   "t": 47.858,
+   "line": 23
+  },
+  {
+   "w": "fly",
+   "t": 48.018,
+   "line": 23
+  },
+  {
+   "w": "on",
+   "t": 48.308,
+   "line": 23
+  },
+  {
+   "w": "really",
+   "t": 48.428,
+   "line": 23
+  },
+  {
+   "w": "special",
+   "t": 48.658,
+   "line": 23
+  },
+  {
+   "w": "days.",
+   "t": 48.958,
+   "line": 23
+  },
+  {
+   "w": "Where",
+   "t": 49.671,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 49.821,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 49.921,
+   "line": 24
+  },
+  {
+   "w": "float",
+   "t": 50.001,
+   "line": 24
+  },
+  {
+   "w": "to",
+   "t": 50.251,
+   "line": 24
+  },
+  {
+   "w": "first?",
+   "t": 50.331,
+   "line": 24
+  }
+ ],
+ "total": 52.328
+}
