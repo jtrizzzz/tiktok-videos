@@ -1,0 +1,19 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "boing", "word": "shrank", "occ": 0, "gain": 0.3},
+  {"type": "boing", "word": "shrank", "shot": "broccoli_half", "gain": 0.3},
+  {"type": "boing", "word": "smaller", "gain": 0.3},
+  {"type": "ding", "word": "dollars", "shot": "suitcase_job", "gain": 0.4},
+  {"type": "boing", "word": "suitcases", "gain": 0.28},
+  {"type": "boing", "word": "couches", "gain": 0.25},
+  {"type": "boing", "word": "beds", "gain": 0.25},
+  {"type": "boing", "word": "boat", "gain": 0.28},
+  {"type": "ticks", "shot": "money_300"},
+  {"type": "ding", "word": "dollars", "shot": "money_300", "gain": 0.45},
+  {"type": "ding", "word": "kid", "gain": 0.45},
+  {"type": "boing", "word": "shoe", "gain": 0.3},
+  {"type": "buzzer", "word": "miles", "gain": 0.22},
+  {"type": "boing", "word": "shrank", "shot": "tree_shrink", "occ": "all", "gain": 0.28},
+  {"type": "ding", "word": "pot", "shot": "tree_pot", "gain": 0.4},
+  {"type": "ding", "word": "pot", "shot": "best_small", "gain": 0.4}
+ ]}

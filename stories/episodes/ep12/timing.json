@@ -1,0 +1,1165 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.324,
+   "text": "What if everything you whistled at shrank to half its size?"
+  },
+  {
+   "scene": "",
+   "start": 2.664,
+   "end": 4.994,
+   "text": "My name is Leo, and my grandpa taught me how to whistle."
+  },
+  {
+   "scene": "",
+   "start": 5.334,
+   "end": 7.809,
+   "text": "One day at lunch, I whistled at my giant pile of broccoli."
+  },
+  {
+   "scene": "",
+   "start": 8.149,
+   "end": 9.256,
+   "text": "It shrank to half its size!"
+  },
+  {
+   "scene": "",
+   "start": 9.596,
+   "end": 11.226,
+   "text": "I whistled again, and it got even smaller."
+  },
+  {
+   "scene": "",
+   "start": 11.566,
+   "end": 12.874,
+   "text": "Mom thought I ate the whole thing."
+  },
+  {
+   "scene": "",
+   "start": 13.214,
+   "end": 16.065,
+   "text": "Soon, neighbors paid me five dollars to shrink their giant suitcases."
+  },
+  {
+   "scene": "",
+   "start": 16.405,
+   "end": 18.216,
+   "text": "I shrank couches, beds, and even a whole boat."
+  },
+  {
+   "scene": "",
+   "start": 18.556,
+   "end": 20.121,
+   "text": "In two weeks, I made three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 20.461,
+   "end": 22.022,
+   "text": "Everyone at school called me the Shrink Kid."
+  },
+  {
+   "scene": "",
+   "start": 22.362,
+   "end": 24.114,
+   "text": "But then, I whistled a whole song at recess."
+  },
+  {
+   "scene": "",
+   "start": 24.454,
+   "end": 26.066,
+   "text": "The school bus shrank to the size of a shoe."
+  },
+  {
+   "scene": "",
+   "start": 26.405,
+   "end": 28.252,
+   "text": "Everybody had to walk home, two whole miles."
+  },
+  {
+   "scene": "",
+   "start": 28.592,
+   "end": 30.5,
+   "text": "So I stopped whistling and kept my lips shut tight."
+  },
+  {
+   "scene": "",
+   "start": 30.85,
+   "end": 33.283,
+   "text": "Then the town said Grandpa's giant old tree had to come down."
+  },
+  {
+   "scene": "",
+   "start": 33.623,
+   "end": 35.155,
+   "text": "He planted it the day he met Grandma."
+  },
+  {
+   "scene": "",
+   "start": 35.495,
+   "end": 37.465,
+   "text": "So I took a deep breath and whistled his favorite song."
+  },
+  {
+   "scene": "",
+   "start": 37.805,
+   "end": 39.171,
+   "text": "The tree shrank, and shrank, and shrank,"
+  },
+  {
+   "scene": "",
+   "start": 39.511,
+   "end": 41.106,
+   "text": "until it fit inside a tiny flower pot."
+  },
+  {
+   "scene": "",
+   "start": 41.446,
+   "end": 43.069,
+   "text": "Now it sits on Grandpa's kitchen table."
+  },
+  {
+   "scene": "",
+   "start": 43.409,
+   "end": 44.825,
+   "text": "He waters it every single morning."
+  },
+  {
+   "scene": "",
+   "start": 45.175,
+   "end": 47.346,
+   "text": "Turns out, the biggest love can fit in the smallest pot."
+  },
+  {
+   "scene": "",
+   "start": 47.686,
+   "end": 48.593,
+   "text": "What would you shrink first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "everything",
+   "t": 0.43,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.87,
+   "line": 0
+  },
+  {
+   "w": "whistled",
+   "t": 0.95,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "t": 1.2,
+   "line": 0
+  },
+  {
+   "w": "shrank",
+   "t": 1.28,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "t": 1.57,
+   "line": 0
+  },
+  {
+   "w": "half",
+   "t": 1.65,
+   "line": 0
+  },
+  {
+   "w": "its",
+   "t": 1.85,
+   "line": 0
+  },
+  {
+   "w": "size?",
+   "t": 1.95,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.664,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.774,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.984,
+   "line": 1
+  },
+  {
+   "w": "Leo,",
+   "t": 3.094,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.604,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 3.704,
+   "line": 1
+  },
+  {
+   "w": "grandpa",
+   "t": 3.804,
+   "line": 1
+  },
+  {
+   "w": "taught",
+   "t": 4.214,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "t": 4.404,
+   "line": 1
+  },
+  {
+   "w": "how",
+   "t": 4.484,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "t": 4.624,
+   "line": 1
+  },
+  {
+   "w": "whistle.",
+   "t": 4.684,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.334,
+   "line": 2
+  },
+  {
+   "w": "day",
+   "t": 5.504,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 5.654,
+   "line": 2
+  },
+  {
+   "w": "lunch,",
+   "t": 5.724,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.184,
+   "line": 2
+  },
+  {
+   "w": "whistled",
+   "t": 6.264,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 6.544,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.604,
+   "line": 2
+  },
+  {
+   "w": "giant",
+   "t": 6.724,
+   "line": 2
+  },
+  {
+   "w": "pile",
+   "t": 7.064,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "t": 7.314,
+   "line": 2
+  },
+  {
+   "w": "broccoli.",
+   "t": 7.384,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "t": 8.149,
+   "line": 3
+  },
+  {
+   "w": "shrank",
+   "t": 8.239,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "t": 8.479,
+   "line": 3
+  },
+  {
+   "w": "half",
+   "t": 8.539,
+   "line": 3
+  },
+  {
+   "w": "its",
+   "t": 8.749,
+   "line": 3
+  },
+  {
+   "w": "size!",
+   "t": 8.849,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 9.596,
+   "line": 4
+  },
+  {
+   "w": "whistled",
+   "t": 9.656,
+   "line": 4
+  },
+  {
+   "w": "again,",
+   "t": 9.946,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 10.256,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "t": 10.416,
+   "line": 4
+  },
+  {
+   "w": "got",
+   "t": 10.476,
+   "line": 4
+  },
+  {
+   "w": "even",
+   "t": 10.626,
+   "line": 4
+  },
+  {
+   "w": "smaller.",
+   "t": 10.796,
+   "line": 4
+  },
+  {
+   "w": "Mom",
+   "t": 11.566,
+   "line": 5
+  },
+  {
+   "w": "thought",
+   "t": 11.786,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 12.046,
+   "line": 5
+  },
+  {
+   "w": "ate",
+   "t": 12.146,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 12.326,
+   "line": 5
+  },
+  {
+   "w": "whole",
+   "t": 12.386,
+   "line": 5
+  },
+  {
+   "w": "thing.",
+   "t": 12.546,
+   "line": 5
+  },
+  {
+   "w": "Soon,",
+   "t": 13.214,
+   "line": 6
+  },
+  {
+   "w": "neighbors",
+   "t": 13.514,
+   "line": 6
+  },
+  {
+   "w": "paid",
+   "t": 13.844,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 14.004,
+   "line": 6
+  },
+  {
+   "w": "five",
+   "t": 14.094,
+   "line": 6
+  },
+  {
+   "w": "dollars",
+   "t": 14.364,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 14.724,
+   "line": 6
+  },
+  {
+   "w": "shrink",
+   "t": 14.814,
+   "line": 6
+  },
+  {
+   "w": "their",
+   "t": 15.074,
+   "line": 6
+  },
+  {
+   "w": "giant",
+   "t": 15.184,
+   "line": 6
+  },
+  {
+   "w": "suitcases.",
+   "t": 15.514,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 16.405,
+   "line": 7
+  },
+  {
+   "w": "shrank",
+   "t": 16.455,
+   "line": 7
+  },
+  {
+   "w": "couches,",
+   "t": 16.695,
+   "line": 7
+  },
+  {
+   "w": "beds,",
+   "t": 17.105,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 17.425,
+   "line": 7
+  },
+  {
+   "w": "even",
+   "t": 17.545,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 17.675,
+   "line": 7
+  },
+  {
+   "w": "whole",
+   "t": 17.705,
+   "line": 7
+  },
+  {
+   "w": "boat.",
+   "t": 17.915,
+   "line": 7
+  },
+  {
+   "w": "In",
+   "t": 18.556,
+   "line": 8
+  },
+  {
+   "w": "two",
+   "t": 18.626,
+   "line": 8
+  },
+  {
+   "w": "weeks,",
+   "t": 18.786,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 19.036,
+   "line": 8
+  },
+  {
+   "w": "made",
+   "t": 19.096,
+   "line": 8
+  },
+  {
+   "w": "three",
+   "t": 19.276,
+   "line": 8
+  },
+  {
+   "w": "hundred",
+   "t": 19.466,
+   "line": 8
+  },
+  {
+   "w": "dollars.",
+   "t": 19.696,
+   "line": 8
+  },
+  {
+   "w": "Everyone",
+   "t": 20.461,
+   "line": 9
+  },
+  {
+   "w": "at",
+   "t": 20.761,
+   "line": 9
+  },
+  {
+   "w": "school",
+   "t": 20.831,
+   "line": 9
+  },
+  {
+   "w": "called",
+   "t": 21.101,
+   "line": 9
+  },
+  {
+   "w": "me",
+   "t": 21.311,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 21.391,
+   "line": 9
+  },
+  {
+   "w": "Shrink",
+   "t": 21.451,
+   "line": 9
+  },
+  {
+   "w": "Kid.",
+   "t": 21.711,
+   "line": 9
+  },
+  {
+   "w": "But",
+   "t": 22.362,
+   "line": 10
+  },
+  {
+   "w": "then,",
+   "t": 22.452,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 22.732,
+   "line": 10
+  },
+  {
+   "w": "whistled",
+   "t": 22.822,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 23.092,
+   "line": 10
+  },
+  {
+   "w": "whole",
+   "t": 23.142,
+   "line": 10
+  },
+  {
+   "w": "song",
+   "t": 23.332,
+   "line": 10
+  },
+  {
+   "w": "at",
+   "t": 23.622,
+   "line": 10
+  },
+  {
+   "w": "recess.",
+   "t": 23.692,
+   "line": 10
+  },
+  {
+   "w": "The",
+   "t": 24.454,
+   "line": 11
+  },
+  {
+   "w": "school",
+   "t": 24.514,
+   "line": 11
+  },
+  {
+   "w": "bus",
+   "t": 24.744,
+   "line": 11
+  },
+  {
+   "w": "shrank",
+   "t": 24.994,
+   "line": 11
+  },
+  {
+   "w": "to",
+   "t": 25.214,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 25.274,
+   "line": 11
+  },
+  {
+   "w": "size",
+   "t": 25.344,
+   "line": 11
+  },
+  {
+   "w": "of",
+   "t": 25.644,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "t": 25.704,
+   "line": 11
+  },
+  {
+   "w": "shoe.",
+   "t": 25.734,
+   "line": 11
+  },
+  {
+   "w": "Everybody",
+   "t": 26.405,
+   "line": 12
+  },
+  {
+   "w": "had",
+   "t": 26.776,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 26.925,
+   "line": 12
+  },
+  {
+   "w": "walk",
+   "t": 26.995,
+   "line": 12
+  },
+  {
+   "w": "home,",
+   "t": 27.195,
+   "line": 12
+  },
+  {
+   "w": "two",
+   "t": 27.495,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 27.655,
+   "line": 12
+  },
+  {
+   "w": "miles.",
+   "t": 27.796,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 28.592,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 28.672,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 28.732,
+   "line": 13
+  },
+  {
+   "w": "whistling",
+   "t": 28.982,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 29.362,
+   "line": 13
+  },
+  {
+   "w": "kept",
+   "t": 29.462,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 29.642,
+   "line": 13
+  },
+  {
+   "w": "lips",
+   "t": 29.782,
+   "line": 13
+  },
+  {
+   "w": "shut",
+   "t": 30.002,
+   "line": 13
+  },
+  {
+   "w": "tight.",
+   "t": 30.202,
+   "line": 13
+  },
+  {
+   "w": "Then",
+   "t": 30.85,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 30.98,
+   "line": 14
+  },
+  {
+   "w": "town",
+   "t": 31.05,
+   "line": 14
+  },
+  {
+   "w": "said",
+   "t": 31.23,
+   "line": 14
+  },
+  {
+   "w": "Grandpa's",
+   "t": 31.38,
+   "line": 14
+  },
+  {
+   "w": "giant",
+   "t": 31.87,
+   "line": 14
+  },
+  {
+   "w": "old",
+   "t": 32.19,
+   "line": 14
+  },
+  {
+   "w": "tree",
+   "t": 32.33,
+   "line": 14
+  },
+  {
+   "w": "had",
+   "t": 32.56,
+   "line": 14
+  },
+  {
+   "w": "to",
+   "t": 32.72,
+   "line": 14
+  },
+  {
+   "w": "come",
+   "t": 32.78,
+   "line": 14
+  },
+  {
+   "w": "down.",
+   "t": 32.99,
+   "line": 14
+  },
+  {
+   "w": "He",
+   "t": 33.623,
+   "line": 15
+  },
+  {
+   "w": "planted",
+   "t": 33.693,
+   "line": 15
+  },
+  {
+   "w": "it",
+   "t": 34.023,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 34.103,
+   "line": 15
+  },
+  {
+   "w": "day",
+   "t": 34.173,
+   "line": 15
+  },
+  {
+   "w": "he",
+   "t": 34.393,
+   "line": 15
+  },
+  {
+   "w": "met",
+   "t": 34.503,
+   "line": 15
+  },
+  {
+   "w": "Grandma.",
+   "t": 34.643,
+   "line": 15
+  },
+  {
+   "w": "So",
+   "t": 35.495,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 35.585,
+   "line": 16
+  },
+  {
+   "w": "took",
+   "t": 35.645,
+   "line": 16
+  },
+  {
+   "w": "a",
+   "t": 35.785,
+   "line": 16
+  },
+  {
+   "w": "deep",
+   "t": 35.835,
+   "line": 16
+  },
+  {
+   "w": "breath",
+   "t": 36.075,
+   "line": 16
+  },
+  {
+   "w": "and",
+   "t": 36.325,
+   "line": 16
+  },
+  {
+   "w": "whistled",
+   "t": 36.495,
+   "line": 16
+  },
+  {
+   "w": "his",
+   "t": 36.725,
+   "line": 16
+  },
+  {
+   "w": "favorite",
+   "t": 36.855,
+   "line": 16
+  },
+  {
+   "w": "song.",
+   "t": 37.145,
+   "line": 16
+  },
+  {
+   "w": "The",
+   "t": 37.805,
+   "line": 17
+  },
+  {
+   "w": "tree",
+   "t": 37.865,
+   "line": 17
+  },
+  {
+   "w": "shrank,",
+   "t": 38.035,
+   "line": 17
+  },
+  {
+   "w": "and",
+   "t": 38.345,
+   "line": 17
+  },
+  {
+   "w": "shrank,",
+   "t": 38.465,
+   "line": 17
+  },
+  {
+   "w": "and",
+   "t": 38.745,
+   "line": 17
+  },
+  {
+   "w": "shrank,",
+   "t": 38.845,
+   "line": 17
+  },
+  {
+   "w": "until",
+   "t": 39.511,
+   "line": 18
+  },
+  {
+   "w": "it",
+   "t": 39.671,
+   "line": 18
+  },
+  {
+   "w": "fit",
+   "t": 39.741,
+   "line": 18
+  },
+  {
+   "w": "inside",
+   "t": 39.851,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 40.161,
+   "line": 18
+  },
+  {
+   "w": "tiny",
+   "t": 40.191,
+   "line": 18
+  },
+  {
+   "w": "flower",
+   "t": 40.521,
+   "line": 18
+  },
+  {
+   "w": "pot.",
+   "t": 40.811,
+   "line": 18
+  },
+  {
+   "w": "Now",
+   "t": 41.446,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 41.606,
+   "line": 19
+  },
+  {
+   "w": "sits",
+   "t": 41.686,
+   "line": 19
+  },
+  {
+   "w": "on",
+   "t": 41.906,
+   "line": 19
+  },
+  {
+   "w": "Grandpa's",
+   "t": 42.006,
+   "line": 19
+  },
+  {
+   "w": "kitchen",
+   "t": 42.446,
+   "line": 19
+  },
+  {
+   "w": "table.",
+   "t": 42.726,
+   "line": 19
+  },
+  {
+   "w": "He",
+   "t": 43.409,
+   "line": 20
+  },
+  {
+   "w": "waters",
+   "t": 43.489,
+   "line": 20
+  },
+  {
+   "w": "it",
+   "t": 43.789,
+   "line": 20
+  },
+  {
+   "w": "every",
+   "t": 43.929,
+   "line": 20
+  },
+  {
+   "w": "single",
+   "t": 44.149,
+   "line": 20
+  },
+  {
+   "w": "morning.",
+   "t": 44.459,
+   "line": 20
+  },
+  {
+   "w": "Turns",
+   "t": 45.175,
+   "line": 21
+  },
+  {
+   "w": "out,",
+   "t": 45.385,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 45.595,
+   "line": 21
+  },
+  {
+   "w": "biggest",
+   "t": 45.705,
+   "line": 21
+  },
+  {
+   "w": "love",
+   "t": 45.965,
+   "line": 21
+  },
+  {
+   "w": "can",
+   "t": 46.205,
+   "line": 21
+  },
+  {
+   "w": "fit",
+   "t": 46.355,
+   "line": 21
+  },
+  {
+   "w": "in",
+   "t": 46.525,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 46.585,
+   "line": 21
+  },
+  {
+   "w": "smallest",
+   "t": 46.645,
+   "line": 21
+  },
+  {
+   "w": "pot.",
+   "t": 47.035,
+   "line": 21
+  },
+  {
+   "w": "What",
+   "t": 47.686,
+   "line": 22
+  },
+  {
+   "w": "would",
+   "t": 47.786,
+   "line": 22
+  },
+  {
+   "w": "you",
+   "t": 47.876,
+   "line": 22
+  },
+  {
+   "w": "shrink",
+   "t": 47.956,
+   "line": 22
+  },
+  {
+   "w": "first?",
+   "t": 48.176,
+   "line": 22
+  }
+ ],
+ "total": 50.193
+}
