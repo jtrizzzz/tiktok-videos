@@ -1,0 +1,1296 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.168,
+   "text": "What if every time you laughed, a copy of you popped out?"
+  },
+  {
+   "scene": "",
+   "start": 2.508,
+   "end": 4.492,
+   "text": "My name is Jay, and I have way too many chores."
+  },
+  {
+   "scene": "",
+   "start": 4.832,
+   "end": 7.162,
+   "text": "At dinner, my dad told a joke so bad I laughed out loud."
+  },
+  {
+   "scene": "",
+   "start": 7.502,
+   "end": 9.199,
+   "text": "Pop! Another me was standing right next to me."
+  },
+  {
+   "scene": "",
+   "start": 9.539,
+   "end": 10.464,
+   "text": "Dad's jaw dropped."
+  },
+  {
+   "scene": "",
+   "start": 10.804,
+   "end": 12.754,
+   "text": "So I told myself jokes until there were five of me."
+  },
+  {
+   "scene": "",
+   "start": 13.094,
+   "end": 16.035,
+   "text": "One copy did the dishes, one did my homework, and one cleaned my room."
+  },
+  {
+   "scene": "",
+   "start": 16.375,
+   "end": 19.014,
+   "text": "Soon, neighbors paid me five dollars to borrow a copy for the day."
+  },
+  {
+   "scene": "",
+   "start": 19.354,
+   "end": 21.752,
+   "text": "My copies carried boxes and washed cars all over town."
+  },
+  {
+   "scene": "",
+   "start": 22.092,
+   "end": 23.692,
+   "text": "In one month, I made eight hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 24.032,
+   "end": 25.662,
+   "text": "Everyone at school called me the Copy Kid."
+  },
+  {
+   "scene": "",
+   "start": 26.002,
+   "end": 28.106,
+   "text": "But then, a kid in class told the funniest joke ever."
+  },
+  {
+   "scene": "",
+   "start": 28.446,
+   "end": 29.703,
+   "text": "I laughed so hard I couldn't stop."
+  },
+  {
+   "scene": "",
+   "start": 30.043,
+   "end": 31.585,
+   "text": "Copies of me filled the whole classroom."
+  },
+  {
+   "scene": "",
+   "start": 31.925,
+   "end": 33.736,
+   "text": "The teacher couldn't tell which one was the real me."
+  },
+  {
+   "scene": "",
+   "start": 34.076,
+   "end": 35.522,
+   "text": "The copies all vanished at bedtime."
+  },
+  {
+   "scene": "",
+   "start": 35.862,
+   "end": 37.818,
+   "text": "And I promised myself I would never laugh again."
+  },
+  {
+   "scene": "",
+   "start": 38.218,
+   "end": 40.172,
+   "text": "Then came my little sister Mia's birthday party."
+  },
+  {
+   "scene": "",
+   "start": 40.512,
+   "end": 42.208,
+   "text": "But nobody came. Not one single friend."
+  },
+  {
+   "scene": "",
+   "start": 42.548,
+   "end": 45.155,
+   "text": "So I thought of Dad's worst joke, and laughed as hard as I could."
+  },
+  {
+   "scene": "",
+   "start": 45.495,
+   "end": 47.976,
+   "text": "Pop, pop, pop! A whole crowd of me showed up for her party."
+  },
+  {
+   "scene": "",
+   "start": 48.316,
+   "end": 50.028,
+   "text": "We danced and sang, and Mia laughed all night."
+  },
+  {
+   "scene": "",
+   "start": 50.378,
+   "end": 52.401,
+   "text": "Turns out, laughter is the best present you can give."
+  },
+  {
+   "scene": "",
+   "start": 52.741,
+   "end": 53.868,
+   "text": "What would your copy do first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.61,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "laughed,",
+   "t": 0.94,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 1.24,
+   "line": 0
+  },
+  {
+   "w": "copy",
+   "t": 1.28,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "t": 1.57,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.63,
+   "line": 0
+  },
+  {
+   "w": "popped",
+   "t": 1.69,
+   "line": 0
+  },
+  {
+   "w": "out?",
+   "t": 1.94,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.508,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.588,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.788,
+   "line": 1
+  },
+  {
+   "w": "Jay,",
+   "t": 2.908,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.348,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.458,
+   "line": 1
+  },
+  {
+   "w": "have",
+   "t": 3.518,
+   "line": 1
+  },
+  {
+   "w": "way",
+   "t": 3.608,
+   "line": 1
+  },
+  {
+   "w": "too",
+   "t": 3.758,
+   "line": 1
+  },
+  {
+   "w": "many",
+   "t": 3.908,
+   "line": 1
+  },
+  {
+   "w": "chores.",
+   "t": 4.048,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 4.832,
+   "line": 2
+  },
+  {
+   "w": "dinner,",
+   "t": 4.902,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 5.202,
+   "line": 2
+  },
+  {
+   "w": "dad",
+   "t": 5.322,
+   "line": 2
+  },
+  {
+   "w": "told",
+   "t": 5.562,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 5.702,
+   "line": 2
+  },
+  {
+   "w": "joke",
+   "t": 5.742,
+   "line": 2
+  },
+  {
+   "w": "so",
+   "t": 6.002,
+   "line": 2
+  },
+  {
+   "w": "bad",
+   "t": 6.122,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.312,
+   "line": 2
+  },
+  {
+   "w": "laughed",
+   "t": 6.422,
+   "line": 2
+  },
+  {
+   "w": "out",
+   "t": 6.672,
+   "line": 2
+  },
+  {
+   "w": "loud.",
+   "t": 6.832,
+   "line": 2
+  },
+  {
+   "w": "Pop!",
+   "t": 7.502,
+   "line": 3
+  },
+  {
+   "w": "Another",
+   "t": 7.822,
+   "line": 3
+  },
+  {
+   "w": "me",
+   "t": 8.062,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "t": 8.162,
+   "line": 3
+  },
+  {
+   "w": "standing",
+   "t": 8.252,
+   "line": 3
+  },
+  {
+   "w": "right",
+   "t": 8.562,
+   "line": 3
+  },
+  {
+   "w": "next",
+   "t": 8.752,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "t": 8.942,
+   "line": 3
+  },
+  {
+   "w": "me.",
+   "t": 9.012,
+   "line": 3
+  },
+  {
+   "w": "Dad's",
+   "t": 9.539,
+   "line": 4
+  },
+  {
+   "w": "jaw",
+   "t": 9.819,
+   "line": 4
+  },
+  {
+   "w": "dropped.",
+   "t": 10.029,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "t": 10.804,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 10.884,
+   "line": 5
+  },
+  {
+   "w": "told",
+   "t": 10.944,
+   "line": 5
+  },
+  {
+   "w": "myself",
+   "t": 11.104,
+   "line": 5
+  },
+  {
+   "w": "jokes",
+   "t": 11.434,
+   "line": 5
+  },
+  {
+   "w": "until",
+   "t": 11.874,
+   "line": 5
+  },
+  {
+   "w": "there",
+   "t": 12.054,
+   "line": 5
+  },
+  {
+   "w": "were",
+   "t": 12.144,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 12.204,
+   "line": 5
+  },
+  {
+   "w": "of",
+   "t": 12.504,
+   "line": 5
+  },
+  {
+   "w": "me.",
+   "t": 12.564,
+   "line": 5
+  },
+  {
+   "w": "One",
+   "t": 13.094,
+   "line": 6
+  },
+  {
+   "w": "copy",
+   "t": 13.244,
+   "line": 6
+  },
+  {
+   "w": "did",
+   "t": 13.564,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 13.674,
+   "line": 6
+  },
+  {
+   "w": "dishes,",
+   "t": 13.734,
+   "line": 6
+  },
+  {
+   "w": "one",
+   "t": 14.324,
+   "line": 6
+  },
+  {
+   "w": "did",
+   "t": 14.484,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "t": 14.594,
+   "line": 6
+  },
+  {
+   "w": "homework,",
+   "t": 14.714,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "t": 15.124,
+   "line": 6
+  },
+  {
+   "w": "one",
+   "t": 15.234,
+   "line": 6
+  },
+  {
+   "w": "cleaned",
+   "t": 15.374,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "t": 15.614,
+   "line": 6
+  },
+  {
+   "w": "room.",
+   "t": 15.744,
+   "line": 6
+  },
+  {
+   "w": "Soon,",
+   "t": 16.375,
+   "line": 7
+  },
+  {
+   "w": "neighbors",
+   "t": 16.685,
+   "line": 7
+  },
+  {
+   "w": "paid",
+   "t": 17.015,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "t": 17.175,
+   "line": 7
+  },
+  {
+   "w": "five",
+   "t": 17.255,
+   "line": 7
+  },
+  {
+   "w": "dollars",
+   "t": 17.505,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "t": 17.885,
+   "line": 7
+  },
+  {
+   "w": "borrow",
+   "t": 17.965,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 18.225,
+   "line": 7
+  },
+  {
+   "w": "copy",
+   "t": 18.255,
+   "line": 7
+  },
+  {
+   "w": "for",
+   "t": 18.575,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 18.665,
+   "line": 7
+  },
+  {
+   "w": "day.",
+   "t": 18.745,
+   "line": 7
+  },
+  {
+   "w": "My",
+   "t": 19.354,
+   "line": 8
+  },
+  {
+   "w": "copies",
+   "t": 19.434,
+   "line": 8
+  },
+  {
+   "w": "carried",
+   "t": 19.754,
+   "line": 8
+  },
+  {
+   "w": "boxes",
+   "t": 20.024,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "t": 20.454,
+   "line": 8
+  },
+  {
+   "w": "washed",
+   "t": 20.584,
+   "line": 8
+  },
+  {
+   "w": "cars",
+   "t": 20.824,
+   "line": 8
+  },
+  {
+   "w": "all",
+   "t": 21.144,
+   "line": 8
+  },
+  {
+   "w": "over",
+   "t": 21.314,
+   "line": 8
+  },
+  {
+   "w": "town.",
+   "t": 21.424,
+   "line": 8
+  },
+  {
+   "w": "In",
+   "t": 22.092,
+   "line": 9
+  },
+  {
+   "w": "one",
+   "t": 22.172,
+   "line": 9
+  },
+  {
+   "w": "month,",
+   "t": 22.302,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 22.512,
+   "line": 9
+  },
+  {
+   "w": "made",
+   "t": 22.642,
+   "line": 9
+  },
+  {
+   "w": "eight",
+   "t": 22.872,
+   "line": 9
+  },
+  {
+   "w": "hundred",
+   "t": 23.032,
+   "line": 9
+  },
+  {
+   "w": "dollars.",
+   "t": 23.262,
+   "line": 9
+  },
+  {
+   "w": "Everyone",
+   "t": 24.032,
+   "line": 10
+  },
+  {
+   "w": "at",
+   "t": 24.332,
+   "line": 10
+  },
+  {
+   "w": "school",
+   "t": 24.392,
+   "line": 10
+  },
+  {
+   "w": "called",
+   "t": 24.662,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 24.902,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 24.992,
+   "line": 10
+  },
+  {
+   "w": "Copy",
+   "t": 25.052,
+   "line": 10
+  },
+  {
+   "w": "Kid.",
+   "t": 25.352,
+   "line": 10
+  },
+  {
+   "w": "But",
+   "t": 26.002,
+   "line": 11
+  },
+  {
+   "w": "then,",
+   "t": 26.092,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "t": 26.332,
+   "line": 11
+  },
+  {
+   "w": "kid",
+   "t": 26.382,
+   "line": 11
+  },
+  {
+   "w": "in",
+   "t": 26.562,
+   "line": 11
+  },
+  {
+   "w": "class",
+   "t": 26.652,
+   "line": 11
+  },
+  {
+   "w": "told",
+   "t": 26.972,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 27.152,
+   "line": 11
+  },
+  {
+   "w": "funniest",
+   "t": 27.212,
+   "line": 11
+  },
+  {
+   "w": "joke",
+   "t": 27.592,
+   "line": 11
+  },
+  {
+   "w": "ever.",
+   "t": 27.852,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 28.446,
+   "line": 12
+  },
+  {
+   "w": "laughed",
+   "t": 28.516,
+   "line": 12
+  },
+  {
+   "w": "so",
+   "t": 28.726,
+   "line": 12
+  },
+  {
+   "w": "hard",
+   "t": 28.896,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 29.136,
+   "line": 12
+  },
+  {
+   "w": "couldn't",
+   "t": 29.186,
+   "line": 12
+  },
+  {
+   "w": "stop.",
+   "t": 29.366,
+   "line": 12
+  },
+  {
+   "w": "Copies",
+   "t": 30.043,
+   "line": 13
+  },
+  {
+   "w": "of",
+   "t": 30.333,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 30.403,
+   "line": 13
+  },
+  {
+   "w": "filled",
+   "t": 30.573,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 30.803,
+   "line": 13
+  },
+  {
+   "w": "whole",
+   "t": 30.873,
+   "line": 13
+  },
+  {
+   "w": "classroom.",
+   "t": 31.073,
+   "line": 13
+  },
+  {
+   "w": "The",
+   "t": 31.925,
+   "line": 14
+  },
+  {
+   "w": "teacher",
+   "t": 31.985,
+   "line": 14
+  },
+  {
+   "w": "couldn't",
+   "t": 32.235,
+   "line": 14
+  },
+  {
+   "w": "tell",
+   "t": 32.445,
+   "line": 14
+  },
+  {
+   "w": "which",
+   "t": 32.695,
+   "line": 14
+  },
+  {
+   "w": "one",
+   "t": 32.865,
+   "line": 14
+  },
+  {
+   "w": "was",
+   "t": 33.055,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 33.175,
+   "line": 14
+  },
+  {
+   "w": "real",
+   "t": 33.285,
+   "line": 14
+  },
+  {
+   "w": "me.",
+   "t": 33.525,
+   "line": 14
+  },
+  {
+   "w": "The",
+   "t": 34.076,
+   "line": 15
+  },
+  {
+   "w": "copies",
+   "t": 34.136,
+   "line": 15
+  },
+  {
+   "w": "all",
+   "t": 34.486,
+   "line": 15
+  },
+  {
+   "w": "vanished",
+   "t": 34.656,
+   "line": 15
+  },
+  {
+   "w": "at",
+   "t": 34.986,
+   "line": 15
+  },
+  {
+   "w": "bedtime.",
+   "t": 35.046,
+   "line": 15
+  },
+  {
+   "w": "And",
+   "t": 35.862,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 35.952,
+   "line": 16
+  },
+  {
+   "w": "promised",
+   "t": 36.012,
+   "line": 16
+  },
+  {
+   "w": "myself",
+   "t": 36.332,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 36.852,
+   "line": 16
+  },
+  {
+   "w": "would",
+   "t": 36.922,
+   "line": 16
+  },
+  {
+   "w": "never",
+   "t": 37.072,
+   "line": 16
+  },
+  {
+   "w": "laugh",
+   "t": 37.252,
+   "line": 16
+  },
+  {
+   "w": "again.",
+   "t": 37.502,
+   "line": 16
+  },
+  {
+   "w": "Then",
+   "t": 38.248,
+   "line": 17
+  },
+  {
+   "w": "came",
+   "t": 38.402,
+   "line": 17
+  },
+  {
+   "w": "my",
+   "t": 38.556,
+   "line": 17
+  },
+  {
+   "w": "little",
+   "t": 38.709,
+   "line": 17
+  },
+  {
+   "w": "sister",
+   "t": 38.863,
+   "line": 17
+  },
+  {
+   "w": "Mia's",
+   "t": 39.17,
+   "line": 17
+  },
+  {
+   "w": "birthday",
+   "t": 39.324,
+   "line": 17
+  },
+  {
+   "w": "party.",
+   "t": 39.631,
+   "line": 17
+  },
+  {
+   "w": "But",
+   "t": 40.512,
+   "line": 18
+  },
+  {
+   "w": "nobody",
+   "t": 40.602,
+   "line": 18
+  },
+  {
+   "w": "came.",
+   "t": 40.882,
+   "line": 18
+  },
+  {
+   "w": "Not",
+   "t": 41.282,
+   "line": 18
+  },
+  {
+   "w": "one",
+   "t": 41.442,
+   "line": 18
+  },
+  {
+   "w": "single",
+   "t": 41.592,
+   "line": 18
+  },
+  {
+   "w": "friend.",
+   "t": 41.862,
+   "line": 18
+  },
+  {
+   "w": "So",
+   "t": 42.548,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 42.658,
+   "line": 19
+  },
+  {
+   "w": "thought",
+   "t": 42.748,
+   "line": 19
+  },
+  {
+   "w": "of",
+   "t": 42.938,
+   "line": 19
+  },
+  {
+   "w": "Dad's",
+   "t": 42.998,
+   "line": 19
+  },
+  {
+   "w": "worst",
+   "t": 43.328,
+   "line": 19
+  },
+  {
+   "w": "joke,",
+   "t": 43.568,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 44.048,
+   "line": 19
+  },
+  {
+   "w": "laughed",
+   "t": 44.168,
+   "line": 19
+  },
+  {
+   "w": "as",
+   "t": 44.418,
+   "line": 19
+  },
+  {
+   "w": "hard",
+   "t": 44.508,
+   "line": 19
+  },
+  {
+   "w": "as",
+   "t": 44.688,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 44.768,
+   "line": 19
+  },
+  {
+   "w": "could.",
+   "t": 44.838,
+   "line": 19
+  },
+  {
+   "w": "Pop,",
+   "t": 45.495,
+   "line": 20
+  },
+  {
+   "w": "pop,",
+   "t": 45.715,
+   "line": 20
+  },
+  {
+   "w": "pop!",
+   "t": 45.955,
+   "line": 20
+  },
+  {
+   "w": "A",
+   "t": 46.455,
+   "line": 20
+  },
+  {
+   "w": "whole",
+   "t": 46.525,
+   "line": 20
+  },
+  {
+   "w": "crowd",
+   "t": 46.695,
+   "line": 20
+  },
+  {
+   "w": "of",
+   "t": 46.925,
+   "line": 20
+  },
+  {
+   "w": "me",
+   "t": 46.985,
+   "line": 20
+  },
+  {
+   "w": "showed",
+   "t": 47.085,
+   "line": 20
+  },
+  {
+   "w": "up",
+   "t": 47.315,
+   "line": 20
+  },
+  {
+   "w": "for",
+   "t": 47.415,
+   "line": 20
+  },
+  {
+   "w": "her",
+   "t": 47.505,
+   "line": 20
+  },
+  {
+   "w": "party.",
+   "t": 47.575,
+   "line": 20
+  },
+  {
+   "w": "We",
+   "t": 48.316,
+   "line": 21
+  },
+  {
+   "w": "danced",
+   "t": 48.386,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 48.656,
+   "line": 21
+  },
+  {
+   "w": "sang,",
+   "t": 48.746,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 49.046,
+   "line": 21
+  },
+  {
+   "w": "Mia",
+   "t": 49.196,
+   "line": 21
+  },
+  {
+   "w": "laughed",
+   "t": 49.356,
+   "line": 21
+  },
+  {
+   "w": "all",
+   "t": 49.636,
+   "line": 21
+  },
+  {
+   "w": "night.",
+   "t": 49.736,
+   "line": 21
+  },
+  {
+   "w": "Turns",
+   "t": 50.378,
+   "line": 22
+  },
+  {
+   "w": "out,",
+   "t": 50.618,
+   "line": 22
+  },
+  {
+   "w": "laughter",
+   "t": 50.858,
+   "line": 22
+  },
+  {
+   "w": "is",
+   "t": 51.198,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 51.298,
+   "line": 22
+  },
+  {
+   "w": "best",
+   "t": 51.388,
+   "line": 22
+  },
+  {
+   "w": "present",
+   "t": 51.618,
+   "line": 22
+  },
+  {
+   "w": "you",
+   "t": 51.908,
+   "line": 22
+  },
+  {
+   "w": "can",
+   "t": 51.968,
+   "line": 22
+  },
+  {
+   "w": "give.",
+   "t": 52.098,
+   "line": 22
+  },
+  {
+   "w": "What",
+   "t": 52.741,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 52.831,
+   "line": 23
+  },
+  {
+   "w": "your",
+   "t": 52.921,
+   "line": 23
+  },
+  {
+   "w": "copy",
+   "t": 53.011,
+   "line": 23
+  },
+  {
+   "w": "do",
+   "t": 53.321,
+   "line": 23
+  },
+  {
+   "w": "first?",
+   "t": 53.461,
+   "line": 23
+  }
+ ],
+ "total": 55.468
+}

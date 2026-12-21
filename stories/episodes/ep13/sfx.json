@@ -1,0 +1,20 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "poof", "word": "copy", "shot": "hook_copy", "gain": 0.35},
+  {"type": "buzzer", "word": "chores", "gain": 0.2},
+  {"type": "boing", "word": "pop", "shot": "copy_pop", "gain": 0.35},
+  {"type": "boing", "word": "dropped", "gain": 0.3},
+  {"type": "poof", "word": "five", "shot": "five_jays", "gain": 0.35},
+  {"type": "ding", "word": "dishes", "gain": 0.3},
+  {"type": "ding", "word": "homework", "gain": 0.3},
+  {"type": "ding", "word": "room", "shot": "copy_room", "gain": 0.3},
+  {"type": "ding", "word": "dollars", "shot": "neighbor_pay", "gain": 0.4},
+  {"type": "ticks", "shot": "money_800"},
+  {"type": "ding", "word": "dollars", "shot": "money_800", "gain": 0.45},
+  {"type": "ding", "word": "kid", "shot": "copy_kid", "gain": 0.45},
+  {"type": "poof", "word": "copies", "shot": "class_chaos", "gain": 0.35},
+  {"type": "buzzer", "word": "real", "gain": 0.2},
+  {"type": "poof", "word": "vanished", "gain": 0.4},
+  {"type": "boing", "word": "pop", "shot": "party_copies", "occ": "all", "gain": 0.3},
+  {"type": "ding", "word": "present", "gain": 0.4}
+ ]}

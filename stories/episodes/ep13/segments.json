@@ -1,0 +1,266 @@
+[
+ {
+  "shot": "hook_laugh",
+  "start": 0,
+  "end": 1.18,
+  "f0": 0,
+  "f1": 35,
+  "line": 0
+ },
+ {
+  "shot": "hook_copy",
+  "start": 1.18,
+  "end": 2.408,
+  "f0": 35,
+  "f1": 72,
+  "line": 0
+ },
+ {
+  "shot": "jay_intro",
+  "start": 2.408,
+  "end": 3.458,
+  "f0": 72,
+  "f1": 104,
+  "line": 1
+ },
+ {
+  "shot": "chores_pile",
+  "start": 3.458,
+  "end": 4.732,
+  "f0": 104,
+  "f1": 142,
+  "line": 1
+ },
+ {
+  "shot": "dad_joke",
+  "start": 4.732,
+  "end": 6.252,
+  "f0": 142,
+  "f1": 188,
+  "line": 2
+ },
+ {
+  "shot": "jay_laugh",
+  "start": 6.252,
+  "end": 7.402,
+  "f0": 188,
+  "f1": 222,
+  "line": 2
+ },
+ {
+  "shot": "copy_pop",
+  "start": 7.402,
+  "end": 9.439,
+  "f0": 222,
+  "f1": 283,
+  "line": 3
+ },
+ {
+  "shot": "dad_shock",
+  "start": 9.439,
+  "end": 10.704,
+  "f0": 283,
+  "f1": 321,
+  "line": 4
+ },
+ {
+  "shot": "jokes_more",
+  "start": 10.704,
+  "end": 11.994,
+  "f0": 321,
+  "f1": 360,
+  "line": 5
+ },
+ {
+  "shot": "five_jays",
+  "start": 11.994,
+  "end": 12.994,
+  "f0": 360,
+  "f1": 390,
+  "line": 5
+ },
+ {
+  "shot": "copy_dishes",
+  "start": 12.994,
+  "end": 14.264,
+  "f0": 390,
+  "f1": 428,
+  "line": 6
+ },
+ {
+  "shot": "copy_homework",
+  "start": 14.264,
+  "end": 15.064,
+  "f0": 428,
+  "f1": 452,
+  "line": 6
+ },
+ {
+  "shot": "copy_room",
+  "start": 15.064,
+  "end": 16.275,
+  "f0": 452,
+  "f1": 488,
+  "line": 6
+ },
+ {
+  "shot": "neighbor_pay",
+  "start": 16.275,
+  "end": 17.905,
+  "f0": 488,
+  "f1": 537,
+  "line": 7
+ },
+ {
+  "shot": "copy_borrow",
+  "start": 17.905,
+  "end": 19.254,
+  "f0": 537,
+  "f1": 578,
+  "line": 7
+ },
+ {
+  "shot": "copies_boxes",
+  "start": 19.254,
+  "end": 20.394,
+  "f0": 578,
+  "f1": 612,
+  "line": 8
+ },
+ {
+  "shot": "copies_cars",
+  "start": 20.394,
+  "end": 21.992,
+  "f0": 612,
+  "f1": 660,
+  "line": 8
+ },
+ {
+  "shot": "money_800",
+  "start": 21.992,
+  "end": 23.932,
+  "f0": 660,
+  "f1": 718,
+  "line": 9
+ },
+ {
+  "shot": "copy_kid",
+  "start": 23.932,
+  "end": 25.902,
+  "f0": 718,
+  "f1": 777,
+  "line": 10
+ },
+ {
+  "shot": "class_joke",
+  "start": 25.902,
+  "end": 28.346,
+  "f0": 777,
+  "f1": 850,
+  "line": 11
+ },
+ {
+  "shot": "class_laugh",
+  "start": 28.346,
+  "end": 29.943,
+  "f0": 850,
+  "f1": 898,
+  "line": 12
+ },
+ {
+  "shot": "class_chaos",
+  "start": 29.943,
+  "end": 31.825,
+  "f0": 898,
+  "f1": 955,
+  "line": 13
+ },
+ {
+  "shot": "teacher_confused",
+  "start": 31.825,
+  "end": 33.976,
+  "f0": 955,
+  "f1": 1019,
+  "line": 14
+ },
+ {
+  "shot": "vanish_bedtime",
+  "start": 33.976,
+  "end": 35.762,
+  "f0": 1019,
+  "f1": 1073,
+  "line": 15
+ },
+ {
+  "shot": "no_laugh",
+  "start": 35.762,
+  "end": 38.118,
+  "f0": 1073,
+  "f1": 1144,
+  "line": 16
+ },
+ {
+  "shot": "party_mia",
+  "start": 38.118,
+  "end": 40.412,
+  "f0": 1144,
+  "f1": 1212,
+  "line": 17
+ },
+ {
+  "shot": "mia_sad",
+  "start": 40.412,
+  "end": 42.448,
+  "f0": 1212,
+  "f1": 1273,
+  "line": 18
+ },
+ {
+  "shot": "jay_decide",
+  "start": 42.448,
+  "end": 43.988,
+  "f0": 1273,
+  "f1": 1320,
+  "line": 19
+ },
+ {
+  "shot": "final_laugh",
+  "start": 43.988,
+  "end": 45.395,
+  "f0": 1320,
+  "f1": 1362,
+  "line": 19
+ },
+ {
+  "shot": "party_copies",
+  "start": 45.395,
+  "end": 48.216,
+  "f0": 1362,
+  "f1": 1446,
+  "line": 20
+ },
+ {
+  "shot": "party_dance",
+  "start": 48.216,
+  "end": 50.278,
+  "f0": 1446,
+  "f1": 1508,
+  "line": 21
+ },
+ {
+  "shot": "best_present",
+  "start": 50.278,
+  "end": 52.641,
+  "f0": 1508,
+  "f1": 1579,
+  "line": 22
+ },
+ {
+  "shot": "jay_ask",
+  "start": 52.641,
+  "end": 55.468,
+  "f0": 1579,
+  "f1": 1664,
+  "line": 23
+ }
+]
