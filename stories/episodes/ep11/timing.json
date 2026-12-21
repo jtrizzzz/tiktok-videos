@@ -1,0 +1,1196 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.303,
+   "text": "What if everything you tapped twice turned into solid gold?"
+  },
+  {
+   "scene": "",
+   "start": 2.643,
+   "end": 5.078,
+   "text": "My name is Zara, and my family never had much money."
+  },
+  {
+   "scene": "",
+   "start": 5.418,
+   "end": 7.304,
+   "text": "One morning, I tapped my spoon twice at breakfast."
+  },
+  {
+   "scene": "",
+   "start": 7.644,
+   "end": 9.131,
+   "text": "It turned into shiny, solid gold!"
+  },
+  {
+   "scene": "",
+   "start": 9.471,
+   "end": 10.689,
+   "text": "Mom almost dropped her coffee."
+  },
+  {
+   "scene": "",
+   "start": 11.029,
+   "end": 12.844,
+   "text": "We sold that one spoon for two hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 13.184,
+   "end": 15.242,
+   "text": "So I tapped forks, cups, and even old bottle caps."
+  },
+  {
+   "scene": "",
+   "start": 15.582,
+   "end": 17.189,
+   "text": "Soon, our whole kitchen was sparkling gold."
+  },
+  {
+   "scene": "",
+   "start": 17.529,
+   "end": 19.125,
+   "text": "In one month, we had ten thousand dollars."
+  },
+  {
+   "scene": "",
+   "start": 19.465,
+   "end": 20.959,
+   "text": "Mom finally got a brand new car."
+  },
+  {
+   "scene": "",
+   "start": 21.299,
+   "end": 22.925,
+   "text": "Everyone at school called me the Golden Girl."
+  },
+  {
+   "scene": "",
+   "start": 23.265,
+   "end": 25.345,
+   "text": "But then, I got excited and tapped everything at school."
+  },
+  {
+   "scene": "",
+   "start": 25.685,
+   "end": 27.429,
+   "text": "Desks, chairs, even the swings turned to gold."
+  },
+  {
+   "scene": "",
+   "start": 27.769,
+   "end": 29.418,
+   "text": "Gold is heavy. Nobody could move a thing."
+  },
+  {
+   "scene": "",
+   "start": 29.758,
+   "end": 31.224,
+   "text": "The school had to close for a whole week."
+  },
+  {
+   "scene": "",
+   "start": 31.564,
+   "end": 33.413,
+   "text": "So I wore big mittens and stopped tapping for good."
+  },
+  {
+   "scene": "",
+   "start": 33.763,
+   "end": 35.74,
+   "text": "Then my little brother Sam ran his very first race."
+  },
+  {
+   "scene": "",
+   "start": 36.08,
+   "end": 37.879,
+   "text": "He came in last, and cried all the way home."
+  },
+  {
+   "scene": "",
+   "start": 38.219,
+   "end": 40.137,
+   "text": "All he got was a paper medal that said Nice Try."
+  },
+  {
+   "scene": "",
+   "start": 40.477,
+   "end": 42.17,
+   "text": "So I pulled off one mitten and tapped it twice."
+  },
+  {
+   "scene": "",
+   "start": 42.51,
+   "end": 44.197,
+   "text": "It turned into a real, shining gold medal."
+  },
+  {
+   "scene": "",
+   "start": 44.537,
+   "end": 45.897,
+   "text": "Sam has not taken it off since."
+  },
+  {
+   "scene": "",
+   "start": 46.247,
+   "end": 48.232,
+   "text": "Turns out, the best gold is the kind you give away."
+  },
+  {
+   "scene": "",
+   "start": 48.572,
+   "end": 49.808,
+   "text": "What would you turn into gold first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "everything",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.73,
+   "line": 0
+  },
+  {
+   "w": "tapped",
+   "t": 0.8,
+   "line": 0
+  },
+  {
+   "w": "twice",
+   "t": 1.03,
+   "line": 0
+  },
+  {
+   "w": "turned",
+   "t": 1.3,
+   "line": 0
+  },
+  {
+   "w": "into",
+   "t": 1.51,
+   "line": 0
+  },
+  {
+   "w": "solid",
+   "t": 1.63,
+   "line": 0
+  },
+  {
+   "w": "gold?",
+   "t": 1.96,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.643,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.733,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.943,
+   "line": 1
+  },
+  {
+   "w": "Zara,",
+   "t": 3.083,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.653,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 3.753,
+   "line": 1
+  },
+  {
+   "w": "family",
+   "t": 3.863,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "t": 4.193,
+   "line": 1
+  },
+  {
+   "w": "had",
+   "t": 4.433,
+   "line": 1
+  },
+  {
+   "w": "much",
+   "t": 4.603,
+   "line": 1
+  },
+  {
+   "w": "money.",
+   "t": 4.823,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.418,
+   "line": 2
+  },
+  {
+   "w": "morning,",
+   "t": 5.548,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.828,
+   "line": 2
+  },
+  {
+   "w": "tapped",
+   "t": 5.898,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.128,
+   "line": 2
+  },
+  {
+   "w": "spoon",
+   "t": 6.258,
+   "line": 2
+  },
+  {
+   "w": "twice",
+   "t": 6.548,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 6.798,
+   "line": 2
+  },
+  {
+   "w": "breakfast.",
+   "t": 6.868,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "t": 7.644,
+   "line": 3
+  },
+  {
+   "w": "turned",
+   "t": 7.714,
+   "line": 3
+  },
+  {
+   "w": "into",
+   "t": 7.914,
+   "line": 3
+  },
+  {
+   "w": "shiny,",
+   "t": 8.034,
+   "line": 3
+  },
+  {
+   "w": "solid",
+   "t": 8.404,
+   "line": 3
+  },
+  {
+   "w": "gold!",
+   "t": 8.774,
+   "line": 3
+  },
+  {
+   "w": "Mom",
+   "t": 9.471,
+   "line": 4
+  },
+  {
+   "w": "almost",
+   "t": 9.691,
+   "line": 4
+  },
+  {
+   "w": "dropped",
+   "t": 10.001,
+   "line": 4
+  },
+  {
+   "w": "her",
+   "t": 10.221,
+   "line": 4
+  },
+  {
+   "w": "coffee.",
+   "t": 10.281,
+   "line": 4
+  },
+  {
+   "w": "We",
+   "t": 11.029,
+   "line": 5
+  },
+  {
+   "w": "sold",
+   "t": 11.109,
+   "line": 5
+  },
+  {
+   "w": "that",
+   "t": 11.369,
+   "line": 5
+  },
+  {
+   "w": "one",
+   "t": 11.509,
+   "line": 5
+  },
+  {
+   "w": "spoon",
+   "t": 11.629,
+   "line": 5
+  },
+  {
+   "w": "for",
+   "t": 11.949,
+   "line": 5
+  },
+  {
+   "w": "two",
+   "t": 12.049,
+   "line": 5
+  },
+  {
+   "w": "hundred",
+   "t": 12.229,
+   "line": 5
+  },
+  {
+   "w": "dollars.",
+   "t": 12.429,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "t": 13.184,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 13.254,
+   "line": 6
+  },
+  {
+   "w": "tapped",
+   "t": 13.314,
+   "line": 6
+  },
+  {
+   "w": "forks,",
+   "t": 13.564,
+   "line": 6
+  },
+  {
+   "w": "cups,",
+   "t": 13.934,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "t": 14.244,
+   "line": 6
+  },
+  {
+   "w": "even",
+   "t": 14.354,
+   "line": 6
+  },
+  {
+   "w": "old",
+   "t": 14.514,
+   "line": 6
+  },
+  {
+   "w": "bottle",
+   "t": 14.654,
+   "line": 6
+  },
+  {
+   "w": "caps.",
+   "t": 14.884,
+   "line": 6
+  },
+  {
+   "w": "Soon,",
+   "t": 15.582,
+   "line": 7
+  },
+  {
+   "w": "our",
+   "t": 15.792,
+   "line": 7
+  },
+  {
+   "w": "whole",
+   "t": 15.912,
+   "line": 7
+  },
+  {
+   "w": "kitchen",
+   "t": 16.062,
+   "line": 7
+  },
+  {
+   "w": "was",
+   "t": 16.372,
+   "line": 7
+  },
+  {
+   "w": "sparkling",
+   "t": 16.482,
+   "line": 7
+  },
+  {
+   "w": "gold.",
+   "t": 16.872,
+   "line": 7
+  },
+  {
+   "w": "In",
+   "t": 17.529,
+   "line": 8
+  },
+  {
+   "w": "one",
+   "t": 17.619,
+   "line": 8
+  },
+  {
+   "w": "month,",
+   "t": 17.739,
+   "line": 8
+  },
+  {
+   "w": "we",
+   "t": 17.939,
+   "line": 8
+  },
+  {
+   "w": "had",
+   "t": 18.039,
+   "line": 8
+  },
+  {
+   "w": "ten",
+   "t": 18.189,
+   "line": 8
+  },
+  {
+   "w": "thousand",
+   "t": 18.389,
+   "line": 8
+  },
+  {
+   "w": "dollars.",
+   "t": 18.699,
+   "line": 8
+  },
+  {
+   "w": "Mom",
+   "t": 19.465,
+   "line": 9
+  },
+  {
+   "w": "finally",
+   "t": 19.685,
+   "line": 9
+  },
+  {
+   "w": "got",
+   "t": 20.045,
+   "line": 9
+  },
+  {
+   "w": "a",
+   "t": 20.205,
+   "line": 9
+  },
+  {
+   "w": "brand",
+   "t": 20.235,
+   "line": 9
+  },
+  {
+   "w": "new",
+   "t": 20.515,
+   "line": 9
+  },
+  {
+   "w": "car.",
+   "t": 20.635,
+   "line": 9
+  },
+  {
+   "w": "Everyone",
+   "t": 21.299,
+   "line": 10
+  },
+  {
+   "w": "at",
+   "t": 21.599,
+   "line": 10
+  },
+  {
+   "w": "school",
+   "t": 21.659,
+   "line": 10
+  },
+  {
+   "w": "called",
+   "t": 21.929,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 22.169,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 22.269,
+   "line": 10
+  },
+  {
+   "w": "Golden",
+   "t": 22.329,
+   "line": 10
+  },
+  {
+   "w": "Girl.",
+   "t": 22.639,
+   "line": 10
+  },
+  {
+   "w": "But",
+   "t": 23.265,
+   "line": 11
+  },
+  {
+   "w": "then,",
+   "t": 23.355,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 23.555,
+   "line": 11
+  },
+  {
+   "w": "got",
+   "t": 23.645,
+   "line": 11
+  },
+  {
+   "w": "excited",
+   "t": 23.785,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 24.205,
+   "line": 11
+  },
+  {
+   "w": "tapped",
+   "t": 24.345,
+   "line": 11
+  },
+  {
+   "w": "everything",
+   "t": 24.595,
+   "line": 11
+  },
+  {
+   "w": "at",
+   "t": 24.945,
+   "line": 11
+  },
+  {
+   "w": "school.",
+   "t": 25.015,
+   "line": 11
+  },
+  {
+   "w": "Desks,",
+   "t": 25.685,
+   "line": 12
+  },
+  {
+   "w": "chairs,",
+   "t": 25.915,
+   "line": 12
+  },
+  {
+   "w": "even",
+   "t": 26.265,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 26.425,
+   "line": 12
+  },
+  {
+   "w": "swings",
+   "t": 26.485,
+   "line": 12
+  },
+  {
+   "w": "turned",
+   "t": 26.825,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 27.025,
+   "line": 12
+  },
+  {
+   "w": "gold.",
+   "t": 27.085,
+   "line": 12
+  },
+  {
+   "w": "Gold",
+   "t": 27.769,
+   "line": 13
+  },
+  {
+   "w": "is",
+   "t": 28.009,
+   "line": 13
+  },
+  {
+   "w": "heavy.",
+   "t": 28.109,
+   "line": 13
+  },
+  {
+   "w": "Nobody",
+   "t": 28.519,
+   "line": 13
+  },
+  {
+   "w": "could",
+   "t": 28.829,
+   "line": 13
+  },
+  {
+   "w": "move",
+   "t": 28.959,
+   "line": 13
+  },
+  {
+   "w": "a",
+   "t": 29.069,
+   "line": 13
+  },
+  {
+   "w": "thing.",
+   "t": 29.109,
+   "line": 13
+  },
+  {
+   "w": "The",
+   "t": 29.758,
+   "line": 14
+  },
+  {
+   "w": "school",
+   "t": 29.818,
+   "line": 14
+  },
+  {
+   "w": "had",
+   "t": 30.048,
+   "line": 14
+  },
+  {
+   "w": "to",
+   "t": 30.188,
+   "line": 14
+  },
+  {
+   "w": "close",
+   "t": 30.258,
+   "line": 14
+  },
+  {
+   "w": "for",
+   "t": 30.558,
+   "line": 14
+  },
+  {
+   "w": "a",
+   "t": 30.688,
+   "line": 14
+  },
+  {
+   "w": "whole",
+   "t": 30.728,
+   "line": 14
+  },
+  {
+   "w": "week.",
+   "t": 30.948,
+   "line": 14
+  },
+  {
+   "w": "So",
+   "t": 31.564,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 31.664,
+   "line": 15
+  },
+  {
+   "w": "wore",
+   "t": 31.734,
+   "line": 15
+  },
+  {
+   "w": "big",
+   "t": 31.904,
+   "line": 15
+  },
+  {
+   "w": "mittens",
+   "t": 32.064,
+   "line": 15
+  },
+  {
+   "w": "and",
+   "t": 32.394,
+   "line": 15
+  },
+  {
+   "w": "stopped",
+   "t": 32.494,
+   "line": 15
+  },
+  {
+   "w": "tapping",
+   "t": 32.734,
+   "line": 15
+  },
+  {
+   "w": "for",
+   "t": 33.004,
+   "line": 15
+  },
+  {
+   "w": "good.",
+   "t": 33.104,
+   "line": 15
+  },
+  {
+   "w": "Then",
+   "t": 33.763,
+   "line": 16
+  },
+  {
+   "w": "my",
+   "t": 33.853,
+   "line": 16
+  },
+  {
+   "w": "little",
+   "t": 33.933,
+   "line": 16
+  },
+  {
+   "w": "brother",
+   "t": 34.083,
+   "line": 16
+  },
+  {
+   "w": "Sam",
+   "t": 34.283,
+   "line": 16
+  },
+  {
+   "w": "ran",
+   "t": 34.603,
+   "line": 16
+  },
+  {
+   "w": "his",
+   "t": 34.833,
+   "line": 16
+  },
+  {
+   "w": "very",
+   "t": 34.953,
+   "line": 16
+  },
+  {
+   "w": "first",
+   "t": 35.143,
+   "line": 16
+  },
+  {
+   "w": "race.",
+   "t": 35.423,
+   "line": 16
+  },
+  {
+   "w": "He",
+   "t": 36.08,
+   "line": 17
+  },
+  {
+   "w": "came",
+   "t": 36.14,
+   "line": 17
+  },
+  {
+   "w": "in",
+   "t": 36.33,
+   "line": 17
+  },
+  {
+   "w": "last,",
+   "t": 36.4,
+   "line": 17
+  },
+  {
+   "w": "and",
+   "t": 36.8,
+   "line": 17
+  },
+  {
+   "w": "cried",
+   "t": 36.92,
+   "line": 17
+  },
+  {
+   "w": "all",
+   "t": 37.22,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 37.36,
+   "line": 17
+  },
+  {
+   "w": "way",
+   "t": 37.42,
+   "line": 17
+  },
+  {
+   "w": "home.",
+   "t": 37.59,
+   "line": 17
+  },
+  {
+   "w": "All",
+   "t": 38.219,
+   "line": 18
+  },
+  {
+   "w": "he",
+   "t": 38.309,
+   "line": 18
+  },
+  {
+   "w": "got",
+   "t": 38.399,
+   "line": 18
+  },
+  {
+   "w": "was",
+   "t": 38.589,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 38.689,
+   "line": 18
+  },
+  {
+   "w": "paper",
+   "t": 38.729,
+   "line": 18
+  },
+  {
+   "w": "medal",
+   "t": 38.999,
+   "line": 18
+  },
+  {
+   "w": "that",
+   "t": 39.269,
+   "line": 18
+  },
+  {
+   "w": "said",
+   "t": 39.399,
+   "line": 18
+  },
+  {
+   "w": "Nice",
+   "t": 39.589,
+   "line": 18
+  },
+  {
+   "w": "Try.",
+   "t": 39.809,
+   "line": 18
+  },
+  {
+   "w": "So",
+   "t": 40.477,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 40.557,
+   "line": 19
+  },
+  {
+   "w": "pulled",
+   "t": 40.627,
+   "line": 19
+  },
+  {
+   "w": "off",
+   "t": 40.837,
+   "line": 19
+  },
+  {
+   "w": "one",
+   "t": 40.997,
+   "line": 19
+  },
+  {
+   "w": "mitten",
+   "t": 41.157,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 41.407,
+   "line": 19
+  },
+  {
+   "w": "tapped",
+   "t": 41.507,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 41.717,
+   "line": 19
+  },
+  {
+   "w": "twice.",
+   "t": 41.787,
+   "line": 19
+  },
+  {
+   "w": "It",
+   "t": 42.51,
+   "line": 20
+  },
+  {
+   "w": "turned",
+   "t": 42.57,
+   "line": 20
+  },
+  {
+   "w": "into",
+   "t": 42.77,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 42.92,
+   "line": 20
+  },
+  {
+   "w": "real,",
+   "t": 42.98,
+   "line": 20
+  },
+  {
+   "w": "shining",
+   "t": 43.29,
+   "line": 20
+  },
+  {
+   "w": "gold",
+   "t": 43.7,
+   "line": 20
+  },
+  {
+   "w": "medal.",
+   "t": 43.93,
+   "line": 20
+  },
+  {
+   "w": "Sam",
+   "t": 44.537,
+   "line": 21
+  },
+  {
+   "w": "has",
+   "t": 44.767,
+   "line": 21
+  },
+  {
+   "w": "not",
+   "t": 44.917,
+   "line": 21
+  },
+  {
+   "w": "taken",
+   "t": 45.097,
+   "line": 21
+  },
+  {
+   "w": "it",
+   "t": 45.327,
+   "line": 21
+  },
+  {
+   "w": "off",
+   "t": 45.407,
+   "line": 21
+  },
+  {
+   "w": "since.",
+   "t": 45.557,
+   "line": 21
+  },
+  {
+   "w": "Turns",
+   "t": 46.247,
+   "line": 22
+  },
+  {
+   "w": "out,",
+   "t": 46.497,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 46.707,
+   "line": 22
+  },
+  {
+   "w": "best",
+   "t": 46.797,
+   "line": 22
+  },
+  {
+   "w": "gold",
+   "t": 47.007,
+   "line": 22
+  },
+  {
+   "w": "is",
+   "t": 47.257,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 47.347,
+   "line": 22
+  },
+  {
+   "w": "kind",
+   "t": 47.417,
+   "line": 22
+  },
+  {
+   "w": "you",
+   "t": 47.657,
+   "line": 22
+  },
+  {
+   "w": "give",
+   "t": 47.727,
+   "line": 22
+  },
+  {
+   "w": "away.",
+   "t": 47.877,
+   "line": 22
+  },
+  {
+   "w": "What",
+   "t": 48.572,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 48.662,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 48.752,
+   "line": 23
+  },
+  {
+   "w": "turn",
+   "t": 48.812,
+   "line": 23
+  },
+  {
+   "w": "into",
+   "t": 49.012,
+   "line": 23
+  },
+  {
+   "w": "gold",
+   "t": 49.132,
+   "line": 23
+  },
+  {
+   "w": "first?",
+   "t": 49.392,
+   "line": 23
+  }
+ ],
+ "total": 51.408
+}

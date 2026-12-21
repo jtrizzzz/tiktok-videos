@@ -1,0 +1,22 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "click", "word": "tapped", "occ": 0, "gain": 0.3},
+  {"type": "ding", "word": "gold", "occ": 0, "gain": 0.4},
+  {"type": "click", "word": "twice", "occ": 1, "gain": 0.3},
+  {"type": "ding", "word": "gold", "shot": "spoon_gold", "gain": 0.4},
+  {"type": "boing", "word": "dropped", "gain": 0.25},
+  {"type": "ding", "word": "dollars", "shot": "sell_spoon", "gain": 0.45},
+  {"type": "ding", "word": "cups", "gain": 0.3},
+  {"type": "ding", "word": "caps", "gain": 0.3},
+  {"type": "ding", "word": "gold", "shot": "gold_kitchen", "gain": 0.4},
+  {"type": "ticks", "shot": "money_10k"},
+  {"type": "ding", "word": "dollars", "shot": "money_10k", "gain": 0.45},
+  {"type": "ding", "word": "car", "gain": 0.4},
+  {"type": "ding", "word": "girl", "gain": 0.45},
+  {"type": "boom", "word": "heavy", "gain": 0.3},
+  {"type": "buzzer", "word": "close", "gain": 0.25},
+  {"type": "buzzer", "word": "last", "gain": 0.2},
+  {"type": "click", "word": "twice", "shot": "tap_medal", "gain": 0.3},
+  {"type": "ding", "word": "medal", "shot": "gold_medal", "gain": 0.45},
+  {"type": "ding", "word": "away", "gain": 0.4}
+ ]}
