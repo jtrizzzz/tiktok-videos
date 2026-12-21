@@ -1,0 +1,64 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "ding",
+   "word": "birthday",
+   "occ": 0,
+   "gain": 0.4
+  },
+  {
+   "type": "click",
+   "word": "candle",
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "word": "thoughtful",
+   "gain": 0.35
+  },
+  {
+   "type": "boing",
+   "word": "blew",
+   "occ": 0,
+   "gain": 0.3
+  },
+  {
+   "type": "buzzer",
+   "word": "care",
+   "occ": 0,
+   "gain": 0.3
+  },
+  {
+   "type": "boing",
+   "word": "harder",
+   "gain": 0.35
+  },
+  {
+   "type": "scratch",
+   "word": "off",
+   "gain": 0.35
+  },
+  {
+   "type": "buzzer",
+   "word": "care",
+   "occ": 1,
+   "gain": 0.3
+  },
+  {
+   "type": "poof",
+   "word": "puff",
+   "gain": 0.45
+  },
+  {
+   "type": "ding",
+   "word": "candles",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "me",
+   "gain": 0.45
+  }
+ ]
+}

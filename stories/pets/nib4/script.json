@@ -1,0 +1,155 @@
+[
+ {
+  "text": "Today is my birthday.",
+  "shots": [
+   [
+    "nib_bday",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The Staff made me a cake.",
+  "shots": [
+   [
+    "staff_cake",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It is made of hay.",
+  "shots": [
+   [
+    "cake_close",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "With one candle.",
+  "shots": [
+   [
+    "candle_close",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Very thoughtful.",
+  "shots": [
+   [
+    "nib_thought",
+    0
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "I took a deep breath.",
+  "shots": [
+   [
+    "nib_breath",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I blew.",
+  "shots": [
+   [
+    "nib_blow",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The flame did not care.",
+  "shots": [
+   [
+    "flame_care",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "I blew harder.",
+  "shots": [
+   [
+    "nib_harder",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "My hat flew off.",
+  "shots": [
+   [
+    "hat_off",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The flame still did not care.",
+  "shots": [
+   [
+    "flame_still",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "Then the Staff blew it out. In one puff.",
+  "shots": [
+   [
+    "staff_blow",
+    0
+   ],
+   [
+    "smoke",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "She said, \"Make a wish.\"",
+  "shots": [
+   [
+    "staff_wish",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I wished for weaker candles.",
+  "shots": [
+   [
+    "nib_wish",
+    0
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "Then I ate the cake.",
+  "shots": [
+   [
+    "nib_eat",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "All of it. Happy birthday to me.",
+  "shots": [
+   [
+    "nib_end",
+    0
+   ]
+  ],
+  "gap": 0.3
+ }
+]

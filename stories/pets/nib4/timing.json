@@ -1,0 +1,483 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 1.678,
+   "text": "Today is my birthday."
+  },
+  {
+   "scene": "",
+   "start": 2.018,
+   "end": 3.385,
+   "text": "The Staff made me a cake."
+  },
+  {
+   "scene": "",
+   "start": 3.725,
+   "end": 4.889,
+   "text": "It is made of hay."
+  },
+  {
+   "scene": "",
+   "start": 5.229,
+   "end": 6.333,
+   "text": "With one candle."
+  },
+  {
+   "scene": "",
+   "start": 6.673,
+   "end": 7.711,
+   "text": "Very thoughtful."
+  },
+  {
+   "scene": "",
+   "start": 8.061,
+   "end": 9.286,
+   "text": "I took a deep breath."
+  },
+  {
+   "scene": "",
+   "start": 9.626,
+   "end": 10.376,
+   "text": "I blew."
+  },
+  {
+   "scene": "",
+   "start": 10.716,
+   "end": 12.211,
+   "text": "The flame did not care."
+  },
+  {
+   "scene": "",
+   "start": 12.511,
+   "end": 13.471,
+   "text": "I blew harder."
+  },
+  {
+   "scene": "",
+   "start": 13.811,
+   "end": 14.977,
+   "text": "My hat flew off."
+  },
+  {
+   "scene": "",
+   "start": 15.317,
+   "end": 17.157,
+   "text": "The flame still did not care."
+  },
+  {
+   "scene": "",
+   "start": 17.457,
+   "end": 19.68,
+   "text": "Then the Staff blew it out. In one puff."
+  },
+  {
+   "scene": "",
+   "start": 20.02,
+   "end": 21.346,
+   "text": "She said, \"Make a wish.\""
+  },
+  {
+   "scene": "",
+   "start": 21.686,
+   "end": 23.181,
+   "text": "I wished for weaker candles."
+  },
+  {
+   "scene": "",
+   "start": 23.531,
+   "end": 24.831,
+   "text": "Then I ate the cake."
+  },
+  {
+   "scene": "",
+   "start": 25.171,
+   "end": 26.947,
+   "text": "All of it. Happy birthday to me."
+  }
+ ],
+ "words": [
+  {
+   "w": "Today",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "is",
+   "t": 0.77,
+   "line": 0
+  },
+  {
+   "w": "my",
+   "t": 0.91,
+   "line": 0
+  },
+  {
+   "w": "birthday.",
+   "t": 1.06,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "t": 2.018,
+   "line": 1
+  },
+  {
+   "w": "Staff",
+   "t": 2.088,
+   "line": 1
+  },
+  {
+   "w": "made",
+   "t": 2.478,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "t": 2.728,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 2.838,
+   "line": 1
+  },
+  {
+   "w": "cake.",
+   "t": 2.888,
+   "line": 1
+  },
+  {
+   "w": "It",
+   "t": 3.725,
+   "line": 2
+  },
+  {
+   "w": "is",
+   "t": 3.835,
+   "line": 2
+  },
+  {
+   "w": "made",
+   "t": 3.995,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "t": 4.275,
+   "line": 2
+  },
+  {
+   "w": "hay.",
+   "t": 4.415,
+   "line": 2
+  },
+  {
+   "w": "With",
+   "t": 5.229,
+   "line": 3
+  },
+  {
+   "w": "one",
+   "t": 5.369,
+   "line": 3
+  },
+  {
+   "w": "candle.",
+   "t": 5.709,
+   "line": 3
+  },
+  {
+   "w": "Very",
+   "t": 6.673,
+   "line": 4
+  },
+  {
+   "w": "thoughtful.",
+   "t": 6.993,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 8.061,
+   "line": 5
+  },
+  {
+   "w": "took",
+   "t": 8.171,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "t": 8.371,
+   "line": 5
+  },
+  {
+   "w": "deep",
+   "t": 8.451,
+   "line": 5
+  },
+  {
+   "w": "breath.",
+   "t": 8.761,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 9.626,
+   "line": 6
+  },
+  {
+   "w": "blew.",
+   "t": 9.796,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "t": 10.716,
+   "line": 7
+  },
+  {
+   "w": "flame",
+   "t": 10.776,
+   "line": 7
+  },
+  {
+   "w": "did",
+   "t": 11.296,
+   "line": 7
+  },
+  {
+   "w": "not",
+   "t": 11.516,
+   "line": 7
+  },
+  {
+   "w": "care.",
+   "t": 11.726,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 12.511,
+   "line": 8
+  },
+  {
+   "w": "blew",
+   "t": 12.641,
+   "line": 8
+  },
+  {
+   "w": "harder.",
+   "t": 12.931,
+   "line": 8
+  },
+  {
+   "w": "My",
+   "t": 13.811,
+   "line": 9
+  },
+  {
+   "w": "hat",
+   "t": 14.001,
+   "line": 9
+  },
+  {
+   "w": "flew",
+   "t": 14.301,
+   "line": 9
+  },
+  {
+   "w": "off.",
+   "t": 14.591,
+   "line": 9
+  },
+  {
+   "w": "The",
+   "t": 15.317,
+   "line": 10
+  },
+  {
+   "w": "flame",
+   "t": 15.377,
+   "line": 10
+  },
+  {
+   "w": "still",
+   "t": 15.737,
+   "line": 10
+  },
+  {
+   "w": "did",
+   "t": 16.307,
+   "line": 10
+  },
+  {
+   "w": "not",
+   "t": 16.457,
+   "line": 10
+  },
+  {
+   "w": "care.",
+   "t": 16.677,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 17.457,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 17.597,
+   "line": 11
+  },
+  {
+   "w": "Staff",
+   "t": 17.657,
+   "line": 11
+  },
+  {
+   "w": "blew",
+   "t": 18.027,
+   "line": 11
+  },
+  {
+   "w": "it",
+   "t": 18.267,
+   "line": 11
+  },
+  {
+   "w": "out.",
+   "t": 18.367,
+   "line": 11
+  },
+  {
+   "w": "In",
+   "t": 18.887,
+   "line": 11
+  },
+  {
+   "w": "one",
+   "t": 19.027,
+   "line": 11
+  },
+  {
+   "w": "puff.",
+   "t": 19.247,
+   "line": 11
+  },
+  {
+   "w": "She",
+   "t": 20.02,
+   "line": 12
+  },
+  {
+   "w": "said,",
+   "t": 20.17,
+   "line": 12
+  },
+  {
+   "w": "\"Make",
+   "t": 20.57,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 20.79,
+   "line": 12
+  },
+  {
+   "w": "wish.\"",
+   "t": 20.84,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 21.686,
+   "line": 13
+  },
+  {
+   "w": "wished",
+   "t": 21.796,
+   "line": 13
+  },
+  {
+   "w": "for",
+   "t": 22.156,
+   "line": 13
+  },
+  {
+   "w": "weaker",
+   "t": 22.246,
+   "line": 13
+  },
+  {
+   "w": "candles.",
+   "t": 22.596,
+   "line": 13
+  },
+  {
+   "w": "Then",
+   "t": 23.531,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 23.721,
+   "line": 14
+  },
+  {
+   "w": "ate",
+   "t": 23.901,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 24.201,
+   "line": 14
+  },
+  {
+   "w": "cake.",
+   "t": 24.301,
+   "line": 14
+  },
+  {
+   "w": "All",
+   "t": 25.171,
+   "line": 15
+  },
+  {
+   "w": "of",
+   "t": 25.381,
+   "line": 15
+  },
+  {
+   "w": "it.",
+   "t": 25.471,
+   "line": 15
+  },
+  {
+   "w": "Happy",
+   "t": 25.691,
+   "line": 15
+  },
+  {
+   "w": "birthday",
+   "t": 26.031,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 26.501,
+   "line": 15
+  },
+  {
+   "w": "me.",
+   "t": 26.621,
+   "line": 15
+  }
+ ],
+ "total": 28.547
+}

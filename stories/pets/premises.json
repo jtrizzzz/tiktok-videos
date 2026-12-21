@@ -1,5 +1,22 @@
 [
- {"ep": "nib1", "premise": "The Staff buys a talking speaker. At 3 am Lord Nibbleton orders one carrot and gets one thousand; twelve boxes arrive and the speaker names him.", "posted": true},
- {"ep": "nib2", "premise": "The Staff puts a mirror in the cage. Lord Nibbleton thinks a rival lord lives inside wearing his monocle and bow tie, holds a four hour staring contest, then learns it is just him and decides that explains how handsome the rival is.", "posted": true},
- {"ep": "nib3", "premise": "Floor time: a robot vacuum rolls up and Lord Nibbleton decides it is a royal carriage sent for him. He rides it past the sofa, under the table and into the same wall eleven times, then it parks at its charging dock and he moves in.", "posted": true}
+ {
+  "ep": "nib1",
+  "premise": "The Staff buys a talking speaker. At 3 am Lord Nibbleton orders one carrot and gets one thousand; twelve boxes arrive and the speaker names him.",
+  "posted": true
+ },
+ {
+  "ep": "nib2",
+  "premise": "The Staff puts a mirror in the cage. Lord Nibbleton thinks a rival lord lives inside wearing his monocle and bow tie, holds a four hour staring contest, then learns it is just him and decides that explains how handsome the rival is.",
+  "posted": true
+ },
+ {
+  "ep": "nib3",
+  "premise": "Floor time: a robot vacuum rolls up and Lord Nibbleton decides it is a royal carriage sent for him. He rides it past the sofa, under the table and into the same wall eleven times, then it parks at its charging dock and he moves in.",
+  "posted": true
+ },
+ {
+  "ep": "nib4",
+  "premise": "Lord Nibbleton's birthday: the Staff makes him a hay cake with one candle. He puffs up and blows twice, his party hat flies off and the flame does not care. The Staff blows it out in one puff, he wishes for weaker candles and eats the whole cake.",
+  "posted": true
+ }
 ]
