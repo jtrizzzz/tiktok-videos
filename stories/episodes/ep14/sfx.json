@@ -1,0 +1,16 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "boing", "word": "candy", "shot": "hook_candy", "gain": 0.3},
+  {"type": "boing", "word": "raining", "gain": 0.3},
+  {"type": "ding", "word": "dollars", "shot": "party_pay", "gain": 0.4},
+  {"type": "boing", "word": "rain", "shot": "party_rain", "gain": 0.28},
+  {"type": "ticks", "shot": "money_600"},
+  {"type": "ding", "word": "dollars", "shot": "money_600", "gain": 0.45},
+  {"type": "ding", "word": "queen", "gain": 0.45},
+  {"type": "boom", "word": "knees", "gain": 0.4},
+  {"type": "buzzer", "word": "close", "gain": 0.22},
+  {"type": "buzzer", "word": "rude", "gain": 0.2},
+  {"type": "boing", "word": "rained", "gain": 0.3},
+  {"type": "ding", "word": "open", "gain": 0.45},
+  {"type": "ding", "word": "magic", "gain": 0.4}
+ ]}

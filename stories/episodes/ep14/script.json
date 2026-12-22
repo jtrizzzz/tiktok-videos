@@ -1,26 +1,232 @@
 [
- {"text": "What if every time you said please, candy fell from the sky?", "shots": [["hook_please", 0], ["hook_candy", 7]]},
- {"text": "My name is Nina, and I always say please.", "shots": [["nina_intro", 0]]},
- {"text": "At dinner, I said, please pass the salt.", "shots": [["dinner_please", 0]]},
- {"text": "Candy started raining from the ceiling!", "shots": [["kitchen_rain", 0]]},
- {"text": "Gumdrops, mints, and lollipops, everywhere.", "shots": [["kitchen_pile", 0]]},
- {"text": "Dad said we would never need dessert again.", "shots": [["dad_laugh", 0]]},
- {"text": "Soon, kids paid me five dollars to make it rain at their parties.", "shots": [["party_pay", 0], ["party_rain", 7]]},
- {"text": "I made candy rain at birthdays and soccer games.", "shots": [["rain_bday", 0], ["rain_game", 6]]},
- {"text": "In one month, I made six hundred dollars.", "shots": [["money_600", 0]]},
- {"text": "Everyone called me the Candy Queen.", "shots": [["candy_queen", 0]]},
- {"text": "But then, I said please one hundred times to skip a math test.", "shots": [["class_please", 0]]},
- {"text": "Candy filled the classroom up to our knees.", "shots": [["class_flood", 0]]},
- {"text": "The school had to close for a whole week.", "shots": [["school_closed", 0]]},
- {"text": "So I stopped saying please.", "shots": [["no_please", 0]]},
- {"text": "Everyone thought I was rude.", "shots": [["rude", 0]], "gap": 0.4},
- {"text": "Then Mrs. Rosa's tiny candy shop was closing forever.", "shots": [["shop_closing", 0]]},
- {"text": "Nobody came anymore, and she was so sad.", "shots": [["rosa_sad", 0]]},
- {"text": "So I said the biggest please of my life.", "shots": [["big_please", 0]]},
- {"text": "Candy rained over the whole street.", "shots": [["street_rain", 0]]},
- {"text": "People came from all over town to see it.", "shots": [["crowd", 0]]},
- {"text": "And everyone bought candy from Mrs. Rosa.", "shots": [["rosa_sells", 0]]},
- {"text": "Her shop stayed open.", "shots": [["shop_open", 0]], "gap": 0.35},
- {"text": "Turns out, please really is the magic word.", "shots": [["best_magic", 0]]},
- {"text": "What would you say please for?", "shots": [["nina_ask", 0]]}
+ {
+  "text": "What if every time you said please, candy fell from the sky?",
+  "shots": [
+   [
+    "hook_please",
+    0
+   ],
+   [
+    "hook_candy",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "My name is Nina, and I always say please.",
+  "shots": [
+   [
+    "nina_intro",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At dinner, I said, please pass the salt.",
+  "shots": [
+   [
+    "dinner_please",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Candy started raining from the ceiling!",
+  "shots": [
+   [
+    "kitchen_rain",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Gumdrops, mints, and lollipops, everywhere.",
+  "shots": [
+   [
+    "kitchen_pile",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Dad said we would never need dessert again.",
+  "shots": [
+   [
+    "dad_laugh",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Soon, kids paid me five dollars to make it rain at their parties.",
+  "shots": [
+   [
+    "party_pay",
+    0
+   ],
+   [
+    "party_rain",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "I made candy rain at birthdays and school picnics.",
+  "shots": [
+   [
+    "rain_bday",
+    0
+   ],
+   [
+    "rain_picnic",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "In one month, I made six hundred dollars.",
+  "shots": [
+   [
+    "money_600",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Everyone called me the Candy Queen.",
+  "shots": [
+   [
+    "candy_queen",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "But then, I said please one hundred times to skip a math test.",
+  "shots": [
+   [
+    "class_please",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Candy filled the classroom up to our knees.",
+  "shots": [
+   [
+    "class_flood",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The school had to close for a whole week.",
+  "shots": [
+   [
+    "school_closed",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So I stopped saying please.",
+  "shots": [
+   [
+    "no_please",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Everyone thought I was rude.",
+  "shots": [
+   [
+    "rude",
+    0
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "Then Mrs. Rosa's tiny candy shop was closing forever.",
+  "shots": [
+   [
+    "shop_closing",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Nobody came anymore, and she was so sad.",
+  "shots": [
+   [
+    "rosa_sad",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So I said the biggest please of my life.",
+  "shots": [
+   [
+    "big_please",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Candy rained over the whole street.",
+  "shots": [
+   [
+    "street_rain",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "People came from all over town to see it.",
+  "shots": [
+   [
+    "crowd",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And everyone bought candy from Mrs. Rosa.",
+  "shots": [
+   [
+    "rosa_sells",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Her shop stayed open.",
+  "shots": [
+   [
+    "shop_open",
+    0
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "Turns out, please really is the magic word.",
+  "shots": [
+   [
+    "best_magic",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "What would you say please for?",
+  "shots": [
+   [
+    "nina_ask",
+    0
+   ]
+  ]
+ }
 ]

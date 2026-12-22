@@ -1,0 +1,1101 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.551,
+   "text": "What if every time you said please, candy fell from the sky?"
+  },
+  {
+   "scene": "",
+   "start": 2.891,
+   "end": 4.818,
+   "text": "My name is Nina, and I always say please."
+  },
+  {
+   "scene": "",
+   "start": 5.158,
+   "end": 6.662,
+   "text": "At dinner, I said, please pass the salt."
+  },
+  {
+   "scene": "",
+   "start": 7.002,
+   "end": 8.477,
+   "text": "Candy started raining from the ceiling!"
+  },
+  {
+   "scene": "",
+   "start": 8.817,
+   "end": 10.535,
+   "text": "Gumdrops, mints, and lollipops, everywhere."
+  },
+  {
+   "scene": "",
+   "start": 10.875,
+   "end": 12.512,
+   "text": "Dad said we would never need dessert again."
+  },
+  {
+   "scene": "",
+   "start": 12.852,
+   "end": 15.377,
+   "text": "Soon, kids paid me five dollars to make it rain at their parties."
+  },
+  {
+   "scene": "",
+   "start": 15.717,
+   "end": 17.653,
+   "text": "I made candy rain at birthdays and school picnics."
+  },
+  {
+   "scene": "",
+   "start": 17.993,
+   "end": 19.603,
+   "text": "In one month, I made six hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 19.943,
+   "end": 21.315,
+   "text": "Everyone called me the Candy Queen."
+  },
+  {
+   "scene": "",
+   "start": 21.655,
+   "end": 24.062,
+   "text": "But then, I said please one hundred times to skip a math test."
+  },
+  {
+   "scene": "",
+   "start": 24.402,
+   "end": 25.933,
+   "text": "Candy filled the classroom up to our knees."
+  },
+  {
+   "scene": "",
+   "start": 26.273,
+   "end": 27.738,
+   "text": "The school had to close for a whole week."
+  },
+  {
+   "scene": "",
+   "start": 28.078,
+   "end": 29.211,
+   "text": "So I stopped saying please."
+  },
+  {
+   "scene": "",
+   "start": 29.551,
+   "end": 30.736,
+   "text": "Everyone thought I was rude."
+  },
+  {
+   "scene": "",
+   "start": 31.136,
+   "end": 33.652,
+   "text": "Then Mrs. Rosa's tiny candy shop was closing forever."
+  },
+  {
+   "scene": "",
+   "start": 33.992,
+   "end": 35.682,
+   "text": "Nobody came anymore, and she was so sad."
+  },
+  {
+   "scene": "",
+   "start": 36.022,
+   "end": 37.632,
+   "text": "So I said the biggest please of my life."
+  },
+  {
+   "scene": "",
+   "start": 37.972,
+   "end": 39.256,
+   "text": "Candy rained over the whole street."
+  },
+  {
+   "scene": "",
+   "start": 39.596,
+   "end": 41.263,
+   "text": "People came from all over town to see it."
+  },
+  {
+   "scene": "",
+   "start": 41.603,
+   "end": 43.531,
+   "text": "And everyone bought candy from Mrs. Rosa."
+  },
+  {
+   "scene": "",
+   "start": 43.871,
+   "end": 44.853,
+   "text": "Her shop stayed open."
+  },
+  {
+   "scene": "",
+   "start": 45.203,
+   "end": 46.923,
+   "text": "Turns out, please really is the magic word."
+  },
+  {
+   "scene": "",
+   "start": 47.263,
+   "end": 48.272,
+   "text": "What would you say please for?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.61,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "said",
+   "t": 0.92,
+   "line": 0
+  },
+  {
+   "w": "please,",
+   "t": 1.11,
+   "line": 0
+  },
+  {
+   "w": "candy",
+   "t": 1.48,
+   "line": 0
+  },
+  {
+   "w": "fell",
+   "t": 1.81,
+   "line": 0
+  },
+  {
+   "w": "from",
+   "t": 1.99,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "t": 2.12,
+   "line": 0
+  },
+  {
+   "w": "sky?",
+   "t": 2.18,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.891,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.971,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 3.171,
+   "line": 1
+  },
+  {
+   "w": "Nina,",
+   "t": 3.281,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.731,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.841,
+   "line": 1
+  },
+  {
+   "w": "always",
+   "t": 3.941,
+   "line": 1
+  },
+  {
+   "w": "say",
+   "t": 4.201,
+   "line": 1
+  },
+  {
+   "w": "please.",
+   "t": 4.391,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 5.158,
+   "line": 2
+  },
+  {
+   "w": "dinner,",
+   "t": 5.238,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.418,
+   "line": 2
+  },
+  {
+   "w": "said,",
+   "t": 5.528,
+   "line": 2
+  },
+  {
+   "w": "please",
+   "t": 5.788,
+   "line": 2
+  },
+  {
+   "w": "pass",
+   "t": 6.048,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.258,
+   "line": 2
+  },
+  {
+   "w": "salt.",
+   "t": 6.338,
+   "line": 2
+  },
+  {
+   "w": "Candy",
+   "t": 7.002,
+   "line": 3
+  },
+  {
+   "w": "started",
+   "t": 7.252,
+   "line": 3
+  },
+  {
+   "w": "raining",
+   "t": 7.552,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "t": 7.892,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.022,
+   "line": 3
+  },
+  {
+   "w": "ceiling!",
+   "t": 8.082,
+   "line": 3
+  },
+  {
+   "w": "Gumdrops,",
+   "t": 8.847,
+   "line": 4
+  },
+  {
+   "w": "mints,",
+   "t": 9.179,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 9.407,
+   "line": 4
+  },
+  {
+   "w": "lollipops,",
+   "t": 9.511,
+   "line": 4
+  },
+  {
+   "w": "everywhere.",
+   "t": 9.946,
+   "line": 4
+  },
+  {
+   "w": "Dad",
+   "t": 10.875,
+   "line": 5
+  },
+  {
+   "w": "said",
+   "t": 11.045,
+   "line": 5
+  },
+  {
+   "w": "we",
+   "t": 11.285,
+   "line": 5
+  },
+  {
+   "w": "would",
+   "t": 11.365,
+   "line": 5
+  },
+  {
+   "w": "never",
+   "t": 11.475,
+   "line": 5
+  },
+  {
+   "w": "need",
+   "t": 11.705,
+   "line": 5
+  },
+  {
+   "w": "dessert",
+   "t": 11.915,
+   "line": 5
+  },
+  {
+   "w": "again.",
+   "t": 12.215,
+   "line": 5
+  },
+  {
+   "w": "Soon,",
+   "t": 12.852,
+   "line": 6
+  },
+  {
+   "w": "kids",
+   "t": 13.152,
+   "line": 6
+  },
+  {
+   "w": "paid",
+   "t": 13.392,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 13.572,
+   "line": 6
+  },
+  {
+   "w": "five",
+   "t": 13.662,
+   "line": 6
+  },
+  {
+   "w": "dollars",
+   "t": 13.902,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 14.282,
+   "line": 6
+  },
+  {
+   "w": "make",
+   "t": 14.362,
+   "line": 6
+  },
+  {
+   "w": "it",
+   "t": 14.492,
+   "line": 6
+  },
+  {
+   "w": "rain",
+   "t": 14.562,
+   "line": 6
+  },
+  {
+   "w": "at",
+   "t": 14.762,
+   "line": 6
+  },
+  {
+   "w": "their",
+   "t": 14.822,
+   "line": 6
+  },
+  {
+   "w": "parties.",
+   "t": 14.912,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 15.717,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 15.767,
+   "line": 7
+  },
+  {
+   "w": "candy",
+   "t": 15.957,
+   "line": 7
+  },
+  {
+   "w": "rain",
+   "t": 16.197,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "t": 16.397,
+   "line": 7
+  },
+  {
+   "w": "birthdays",
+   "t": 16.467,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 16.907,
+   "line": 7
+  },
+  {
+   "w": "school",
+   "t": 17.007,
+   "line": 7
+  },
+  {
+   "w": "picnics.",
+   "t": 17.237,
+   "line": 7
+  },
+  {
+   "w": "In",
+   "t": 17.993,
+   "line": 8
+  },
+  {
+   "w": "one",
+   "t": 18.073,
+   "line": 8
+  },
+  {
+   "w": "month,",
+   "t": 18.203,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 18.413,
+   "line": 8
+  },
+  {
+   "w": "made",
+   "t": 18.553,
+   "line": 8
+  },
+  {
+   "w": "six",
+   "t": 18.723,
+   "line": 8
+  },
+  {
+   "w": "hundred",
+   "t": 18.963,
+   "line": 8
+  },
+  {
+   "w": "dollars.",
+   "t": 19.183,
+   "line": 8
+  },
+  {
+   "w": "Everyone",
+   "t": 19.943,
+   "line": 9
+  },
+  {
+   "w": "called",
+   "t": 20.293,
+   "line": 9
+  },
+  {
+   "w": "me",
+   "t": 20.513,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 20.593,
+   "line": 9
+  },
+  {
+   "w": "Candy",
+   "t": 20.653,
+   "line": 9
+  },
+  {
+   "w": "Queen.",
+   "t": 20.933,
+   "line": 9
+  },
+  {
+   "w": "But",
+   "t": 21.655,
+   "line": 10
+  },
+  {
+   "w": "then,",
+   "t": 21.745,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 22.045,
+   "line": 10
+  },
+  {
+   "w": "said",
+   "t": 22.135,
+   "line": 10
+  },
+  {
+   "w": "please",
+   "t": 22.355,
+   "line": 10
+  },
+  {
+   "w": "one",
+   "t": 22.595,
+   "line": 10
+  },
+  {
+   "w": "hundred",
+   "t": 22.725,
+   "line": 10
+  },
+  {
+   "w": "times",
+   "t": 22.915,
+   "line": 10
+  },
+  {
+   "w": "to",
+   "t": 23.225,
+   "line": 10
+  },
+  {
+   "w": "skip",
+   "t": 23.305,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 23.525,
+   "line": 10
+  },
+  {
+   "w": "math",
+   "t": 23.575,
+   "line": 10
+  },
+  {
+   "w": "test.",
+   "t": 23.795,
+   "line": 10
+  },
+  {
+   "w": "Candy",
+   "t": 24.402,
+   "line": 11
+  },
+  {
+   "w": "filled",
+   "t": 24.652,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 24.862,
+   "line": 11
+  },
+  {
+   "w": "classroom",
+   "t": 24.922,
+   "line": 11
+  },
+  {
+   "w": "up",
+   "t": 25.302,
+   "line": 11
+  },
+  {
+   "w": "to",
+   "t": 25.382,
+   "line": 11
+  },
+  {
+   "w": "our",
+   "t": 25.482,
+   "line": 11
+  },
+  {
+   "w": "knees.",
+   "t": 25.572,
+   "line": 11
+  },
+  {
+   "w": "The",
+   "t": 26.273,
+   "line": 12
+  },
+  {
+   "w": "school",
+   "t": 26.333,
+   "line": 12
+  },
+  {
+   "w": "had",
+   "t": 26.563,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 26.703,
+   "line": 12
+  },
+  {
+   "w": "close",
+   "t": 26.773,
+   "line": 12
+  },
+  {
+   "w": "for",
+   "t": 27.073,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 27.203,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 27.243,
+   "line": 12
+  },
+  {
+   "w": "week.",
+   "t": 27.463,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 28.078,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 28.178,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 28.268,
+   "line": 13
+  },
+  {
+   "w": "saying",
+   "t": 28.528,
+   "line": 13
+  },
+  {
+   "w": "please.",
+   "t": 28.808,
+   "line": 13
+  },
+  {
+   "w": "Everyone",
+   "t": 29.551,
+   "line": 14
+  },
+  {
+   "w": "thought",
+   "t": 29.911,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 30.161,
+   "line": 14
+  },
+  {
+   "w": "was",
+   "t": 30.261,
+   "line": 14
+  },
+  {
+   "w": "rude.",
+   "t": 30.421,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 31.136,
+   "line": 15
+  },
+  {
+   "w": "Mrs.",
+   "t": 31.246,
+   "line": 15
+  },
+  {
+   "w": "Rosa's",
+   "t": 31.726,
+   "line": 15
+  },
+  {
+   "w": "tiny",
+   "t": 32.066,
+   "line": 15
+  },
+  {
+   "w": "candy",
+   "t": 32.336,
+   "line": 15
+  },
+  {
+   "w": "shop",
+   "t": 32.596,
+   "line": 15
+  },
+  {
+   "w": "was",
+   "t": 32.846,
+   "line": 15
+  },
+  {
+   "w": "closing",
+   "t": 32.946,
+   "line": 15
+  },
+  {
+   "w": "forever.",
+   "t": 33.296,
+   "line": 15
+  },
+  {
+   "w": "Nobody",
+   "t": 33.992,
+   "line": 16
+  },
+  {
+   "w": "came",
+   "t": 34.292,
+   "line": 16
+  },
+  {
+   "w": "anymore,",
+   "t": 34.512,
+   "line": 16
+  },
+  {
+   "w": "and",
+   "t": 34.882,
+   "line": 16
+  },
+  {
+   "w": "she",
+   "t": 35.012,
+   "line": 16
+  },
+  {
+   "w": "was",
+   "t": 35.092,
+   "line": 16
+  },
+  {
+   "w": "so",
+   "t": 35.182,
+   "line": 16
+  },
+  {
+   "w": "sad.",
+   "t": 35.322,
+   "line": 16
+  },
+  {
+   "w": "So",
+   "t": 36.022,
+   "line": 17
+  },
+  {
+   "w": "I",
+   "t": 36.112,
+   "line": 17
+  },
+  {
+   "w": "said",
+   "t": 36.212,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 36.402,
+   "line": 17
+  },
+  {
+   "w": "biggest",
+   "t": 36.502,
+   "line": 17
+  },
+  {
+   "w": "please",
+   "t": 36.802,
+   "line": 17
+  },
+  {
+   "w": "of",
+   "t": 37.112,
+   "line": 17
+  },
+  {
+   "w": "my",
+   "t": 37.172,
+   "line": 17
+  },
+  {
+   "w": "life.",
+   "t": 37.302,
+   "line": 17
+  },
+  {
+   "w": "Candy",
+   "t": 37.972,
+   "line": 18
+  },
+  {
+   "w": "rained",
+   "t": 38.242,
+   "line": 18
+  },
+  {
+   "w": "over",
+   "t": 38.542,
+   "line": 18
+  },
+  {
+   "w": "the",
+   "t": 38.642,
+   "line": 18
+  },
+  {
+   "w": "whole",
+   "t": 38.712,
+   "line": 18
+  },
+  {
+   "w": "street.",
+   "t": 38.902,
+   "line": 18
+  },
+  {
+   "w": "People",
+   "t": 39.596,
+   "line": 19
+  },
+  {
+   "w": "came",
+   "t": 39.816,
+   "line": 19
+  },
+  {
+   "w": "from",
+   "t": 40.056,
+   "line": 19
+  },
+  {
+   "w": "all",
+   "t": 40.176,
+   "line": 19
+  },
+  {
+   "w": "over",
+   "t": 40.356,
+   "line": 19
+  },
+  {
+   "w": "town",
+   "t": 40.496,
+   "line": 19
+  },
+  {
+   "w": "to",
+   "t": 40.836,
+   "line": 19
+  },
+  {
+   "w": "see",
+   "t": 40.906,
+   "line": 19
+  },
+  {
+   "w": "it.",
+   "t": 41.156,
+   "line": 19
+  },
+  {
+   "w": "And",
+   "t": 41.603,
+   "line": 20
+  },
+  {
+   "w": "everyone",
+   "t": 41.693,
+   "line": 20
+  },
+  {
+   "w": "bought",
+   "t": 42.013,
+   "line": 20
+  },
+  {
+   "w": "candy",
+   "t": 42.163,
+   "line": 20
+  },
+  {
+   "w": "from",
+   "t": 42.463,
+   "line": 20
+  },
+  {
+   "w": "Mrs.",
+   "t": 42.583,
+   "line": 20
+  },
+  {
+   "w": "Rosa.",
+   "t": 43.113,
+   "line": 20
+  },
+  {
+   "w": "Her",
+   "t": 43.871,
+   "line": 21
+  },
+  {
+   "w": "shop",
+   "t": 43.961,
+   "line": 21
+  },
+  {
+   "w": "stayed",
+   "t": 44.221,
+   "line": 21
+  },
+  {
+   "w": "open.",
+   "t": 44.501,
+   "line": 21
+  },
+  {
+   "w": "Turns",
+   "t": 45.203,
+   "line": 22
+  },
+  {
+   "w": "out,",
+   "t": 45.423,
+   "line": 22
+  },
+  {
+   "w": "please",
+   "t": 45.623,
+   "line": 22
+  },
+  {
+   "w": "really",
+   "t": 45.903,
+   "line": 22
+  },
+  {
+   "w": "is",
+   "t": 46.143,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 46.223,
+   "line": 22
+  },
+  {
+   "w": "magic",
+   "t": 46.293,
+   "line": 22
+  },
+  {
+   "w": "word.",
+   "t": 46.623,
+   "line": 22
+  },
+  {
+   "w": "What",
+   "t": 47.263,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 47.363,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 47.463,
+   "line": 23
+  },
+  {
+   "w": "say",
+   "t": 47.533,
+   "line": 23
+  },
+  {
+   "w": "please",
+   "t": 47.733,
+   "line": 23
+  },
+  {
+   "w": "for?",
+   "t": 48.023,
+   "line": 23
+  }
+ ],
+ "total": 49.872
+}

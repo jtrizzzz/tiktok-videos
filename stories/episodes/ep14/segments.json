@@ -1,0 +1,218 @@
+[
+ {
+  "shot": "hook_please",
+  "start": 0,
+  "end": 1.42,
+  "f0": 0,
+  "f1": 43,
+  "line": 0
+ },
+ {
+  "shot": "hook_candy",
+  "start": 1.42,
+  "end": 2.791,
+  "f0": 43,
+  "f1": 84,
+  "line": 0
+ },
+ {
+  "shot": "nina_intro",
+  "start": 2.791,
+  "end": 5.058,
+  "f0": 84,
+  "f1": 152,
+  "line": 1
+ },
+ {
+  "shot": "dinner_please",
+  "start": 5.058,
+  "end": 6.902,
+  "f0": 152,
+  "f1": 207,
+  "line": 2
+ },
+ {
+  "shot": "kitchen_rain",
+  "start": 6.902,
+  "end": 8.717,
+  "f0": 207,
+  "f1": 262,
+  "line": 3
+ },
+ {
+  "shot": "kitchen_pile",
+  "start": 8.717,
+  "end": 10.775,
+  "f0": 262,
+  "f1": 323,
+  "line": 4
+ },
+ {
+  "shot": "dad_laugh",
+  "start": 10.775,
+  "end": 12.752,
+  "f0": 323,
+  "f1": 383,
+  "line": 5
+ },
+ {
+  "shot": "party_pay",
+  "start": 12.752,
+  "end": 14.302,
+  "f0": 383,
+  "f1": 429,
+  "line": 6
+ },
+ {
+  "shot": "party_rain",
+  "start": 14.302,
+  "end": 15.617,
+  "f0": 429,
+  "f1": 469,
+  "line": 6
+ },
+ {
+  "shot": "rain_bday",
+  "start": 15.617,
+  "end": 16.847,
+  "f0": 469,
+  "f1": 505,
+  "line": 7
+ },
+ {
+  "shot": "rain_picnic",
+  "start": 16.847,
+  "end": 17.893,
+  "f0": 505,
+  "f1": 537,
+  "line": 7
+ },
+ {
+  "shot": "money_600",
+  "start": 17.893,
+  "end": 19.843,
+  "f0": 537,
+  "f1": 595,
+  "line": 8
+ },
+ {
+  "shot": "candy_queen",
+  "start": 19.843,
+  "end": 21.555,
+  "f0": 595,
+  "f1": 647,
+  "line": 9
+ },
+ {
+  "shot": "class_please",
+  "start": 21.555,
+  "end": 24.302,
+  "f0": 647,
+  "f1": 729,
+  "line": 10
+ },
+ {
+  "shot": "class_flood",
+  "start": 24.302,
+  "end": 26.173,
+  "f0": 729,
+  "f1": 785,
+  "line": 11
+ },
+ {
+  "shot": "school_closed",
+  "start": 26.173,
+  "end": 27.978,
+  "f0": 785,
+  "f1": 839,
+  "line": 12
+ },
+ {
+  "shot": "no_please",
+  "start": 27.978,
+  "end": 29.451,
+  "f0": 839,
+  "f1": 884,
+  "line": 13
+ },
+ {
+  "shot": "rude",
+  "start": 29.451,
+  "end": 31.036,
+  "f0": 884,
+  "f1": 931,
+  "line": 14
+ },
+ {
+  "shot": "shop_closing",
+  "start": 31.036,
+  "end": 33.892,
+  "f0": 931,
+  "f1": 1017,
+  "line": 15
+ },
+ {
+  "shot": "rosa_sad",
+  "start": 33.892,
+  "end": 35.922,
+  "f0": 1017,
+  "f1": 1078,
+  "line": 16
+ },
+ {
+  "shot": "big_please",
+  "start": 35.922,
+  "end": 37.872,
+  "f0": 1078,
+  "f1": 1136,
+  "line": 17
+ },
+ {
+  "shot": "street_rain",
+  "start": 37.872,
+  "end": 39.496,
+  "f0": 1136,
+  "f1": 1185,
+  "line": 18
+ },
+ {
+  "shot": "crowd",
+  "start": 39.496,
+  "end": 41.503,
+  "f0": 1185,
+  "f1": 1245,
+  "line": 19
+ },
+ {
+  "shot": "rosa_sells",
+  "start": 41.503,
+  "end": 43.771,
+  "f0": 1245,
+  "f1": 1313,
+  "line": 20
+ },
+ {
+  "shot": "shop_open",
+  "start": 43.771,
+  "end": 45.103,
+  "f0": 1313,
+  "f1": 1353,
+  "line": 21
+ },
+ {
+  "shot": "best_magic",
+  "start": 45.103,
+  "end": 47.163,
+  "f0": 1353,
+  "f1": 1415,
+  "line": 22
+ },
+ {
+  "shot": "nina_ask",
+  "start": 47.163,
+  "end": 49.872,
+  "f0": 1415,
+  "f1": 1496,
+  "line": 23
+ }
+]
