@@ -1,0 +1,234 @@
+[
+ {
+  "shot": "hook_snap",
+  "start": 0,
+  "end": 1.24,
+  "f0": 0,
+  "f1": 37,
+  "line": 0
+ },
+ {
+  "shot": "hook_poof",
+  "start": 1.24,
+  "end": 2.337,
+  "f0": 37,
+  "f1": 70,
+  "line": 0
+ },
+ {
+  "shot": "rafi_intro",
+  "start": 2.337,
+  "end": 4.783,
+  "f0": 70,
+  "f1": 143,
+  "line": 1
+ },
+ {
+  "shot": "sock_snap",
+  "start": 4.783,
+  "end": 7.51,
+  "f0": 143,
+  "f1": 225,
+  "line": 2
+ },
+ {
+  "shot": "sock_poof",
+  "start": 7.51,
+  "end": 8.606,
+  "f0": 225,
+  "f1": 258,
+  "line": 3
+ },
+ {
+  "shot": "mom_clean",
+  "start": 8.606,
+  "end": 10.635,
+  "f0": 258,
+  "f1": 319,
+  "line": 4
+ },
+ {
+  "shot": "pay_five",
+  "start": 10.635,
+  "end": 12.295,
+  "f0": 319,
+  "f1": 369,
+  "line": 5
+ },
+ {
+  "shot": "junk_snap",
+  "start": 12.295,
+  "end": 13.599,
+  "f0": 369,
+  "f1": 408,
+  "line": 5
+ },
+ {
+  "shot": "poof_couch",
+  "start": 13.599,
+  "end": 14.959,
+  "f0": 408,
+  "f1": 449,
+  "line": 6
+ },
+ {
+  "shot": "poof_car",
+  "start": 14.959,
+  "end": 15.963,
+  "f0": 449,
+  "f1": 479,
+  "line": 6
+ },
+ {
+  "shot": "money_400",
+  "start": 15.963,
+  "end": 17.884,
+  "f0": 479,
+  "f1": 537,
+  "line": 7
+ },
+ {
+  "shot": "vanish_kid",
+  "start": 17.884,
+  "end": 19.53,
+  "f0": 537,
+  "f1": 586,
+  "line": 8
+ },
+ {
+  "shot": "recess_snap",
+  "start": 19.53,
+  "end": 22.522,
+  "f0": 586,
+  "f1": 676,
+  "line": 9
+ },
+ {
+  "shot": "swings_gone",
+  "start": 22.522,
+  "end": 23.422,
+  "f0": 676,
+  "f1": 703,
+  "line": 10
+ },
+ {
+  "shot": "slide_gone",
+  "start": 23.422,
+  "end": 24.471,
+  "f0": 703,
+  "f1": 734,
+  "line": 10
+ },
+ {
+  "shot": "playground_gone",
+  "start": 24.471,
+  "end": 26.093,
+  "f0": 734,
+  "f1": 783,
+  "line": 11
+ },
+ {
+  "shot": "kids_sad",
+  "start": 26.093,
+  "end": 27.646,
+  "f0": 783,
+  "f1": 829,
+  "line": 12
+ },
+ {
+  "shot": "pockets",
+  "start": 27.646,
+  "end": 29.914,
+  "f0": 829,
+  "f1": 897,
+  "line": 13
+ },
+ {
+  "shot": "empty_grass",
+  "start": 29.914,
+  "end": 31.814,
+  "f0": 897,
+  "f1": 954,
+  "line": 14
+ },
+ {
+  "shot": "town_plan",
+  "start": 31.814,
+  "end": 33.772,
+  "f0": 954,
+  "f1": 1013,
+  "line": 15
+ },
+ {
+  "shot": "junk_mountain",
+  "start": 33.772,
+  "end": 36.056,
+  "f0": 1013,
+  "f1": 1082,
+  "line": 16
+ },
+ {
+  "shot": "year_clean",
+  "start": 36.056,
+  "end": 37.741,
+  "f0": 1082,
+  "f1": 1132,
+  "line": 17
+ },
+ {
+  "shot": "hands_out",
+  "start": 37.741,
+  "end": 39.571,
+  "f0": 1132,
+  "f1": 1187,
+  "line": 18
+ },
+ {
+  "shot": "big_snap",
+  "start": 39.571,
+  "end": 41.462,
+  "f0": 1187,
+  "f1": 1244,
+  "line": 19
+ },
+ {
+  "shot": "mountain_poof",
+  "start": 41.462,
+  "end": 43.262,
+  "f0": 1244,
+  "f1": 1298,
+  "line": 20
+ },
+ {
+  "shot": "new_playground",
+  "start": 43.262,
+  "end": 45.501,
+  "f0": 1298,
+  "f1": 1365,
+  "line": 21
+ },
+ {
+  "shot": "kids_play",
+  "start": 45.501,
+  "end": 47.868,
+  "f0": 1365,
+  "f1": 1436,
+  "line": 22
+ },
+ {
+  "shot": "best_magic",
+  "start": 47.868,
+  "end": 50.337,
+  "f0": 1436,
+  "f1": 1510,
+  "line": 23
+ },
+ {
+  "shot": "rafi_ask",
+  "start": 50.337,
+  "end": 53.084,
+  "f0": 1510,
+  "f1": 1593,
+  "line": 24
+ }
+]

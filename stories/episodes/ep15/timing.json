@@ -1,0 +1,1202 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.097,
+   "text": "What if everything you snapped at disappeared forever?"
+  },
+  {
+   "scene": "",
+   "start": 2.437,
+   "end": 4.543,
+   "text": "My name is Rafi, and my room was always a mess."
+  },
+  {
+   "scene": "",
+   "start": 4.883,
+   "end": 7.27,
+   "text": "One morning, I snapped my fingers at a pile of dirty socks."
+  },
+  {
+   "scene": "",
+   "start": 7.61,
+   "end": 8.366,
+   "text": "Poof! They were gone."
+  },
+  {
+   "scene": "",
+   "start": 8.706,
+   "end": 10.395,
+   "text": "Mom said my room had never looked so clean."
+  },
+  {
+   "scene": "",
+   "start": 10.735,
+   "end": 13.359,
+   "text": "Soon, neighbors paid me five dollars to make their junk disappear."
+  },
+  {
+   "scene": "",
+   "start": 13.699,
+   "end": 15.723,
+   "text": "Old couches, broken TVs, and a rusty car."
+  },
+  {
+   "scene": "",
+   "start": 16.063,
+   "end": 17.644,
+   "text": "In one month, I made four hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 17.984,
+   "end": 19.29,
+   "text": "Everyone called me the Vanish Kid."
+  },
+  {
+   "scene": "",
+   "start": 19.63,
+   "end": 22.282,
+   "text": "But then, I got bored at recess and started snapping at everything."
+  },
+  {
+   "scene": "",
+   "start": 22.622,
+   "end": 24.231,
+   "text": "The swings disappeared. Then the slide."
+  },
+  {
+   "scene": "",
+   "start": 24.571,
+   "end": 25.853,
+   "text": "Then the whole playground was gone."
+  },
+  {
+   "scene": "",
+   "start": 26.193,
+   "end": 27.406,
+   "text": "Nobody had anywhere to play."
+  },
+  {
+   "scene": "",
+   "start": 27.746,
+   "end": 29.674,
+   "text": "So I put my hands in my pockets and stopped snapping."
+  },
+  {
+   "scene": "",
+   "start": 30.014,
+   "end": 31.514,
+   "text": "Everyone just sat on the empty grass."
+  },
+  {
+   "scene": "",
+   "start": 31.914,
+   "end": 33.532,
+   "text": "Then the town wanted to build a new playground."
+  },
+  {
+   "scene": "",
+   "start": 33.872,
+   "end": 35.816,
+   "text": "But a giant mountain of old junk was in the way."
+  },
+  {
+   "scene": "",
+   "start": 36.156,
+   "end": 37.501,
+   "text": "Cleaning it up would take a whole year."
+  },
+  {
+   "scene": "",
+   "start": 37.841,
+   "end": 39.331,
+   "text": "So I took my hands out of my pockets."
+  },
+  {
+   "scene": "",
+   "start": 39.671,
+   "end": 41.222,
+   "text": "And I gave the biggest snap of my life."
+  },
+  {
+   "scene": "",
+   "start": 41.562,
+   "end": 43.022,
+   "text": "The whole junk mountain disappeared!"
+  },
+  {
+   "scene": "",
+   "start": 43.362,
+   "end": 45.261,
+   "text": "The town built the best playground ever, right there."
+  },
+  {
+   "scene": "",
+   "start": 45.601,
+   "end": 47.618,
+   "text": "And every kid in town finally had somewhere to play."
+  },
+  {
+   "scene": "",
+   "start": 47.968,
+   "end": 50.097,
+   "text": "Turns out, the best magic makes room for something new."
+  },
+  {
+   "scene": "",
+   "start": 50.437,
+   "end": 51.484,
+   "text": "What would you make disappear?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "everything",
+   "t": 0.44,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "snapped",
+   "t": 0.92,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "t": 1.24,
+   "line": 0
+  },
+  {
+   "w": "disappeared",
+   "t": 1.3,
+   "line": 0
+  },
+  {
+   "w": "forever?",
+   "t": 1.71,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.437,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.517,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.717,
+   "line": 1
+  },
+  {
+   "w": "Rafi,",
+   "t": 2.837,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.347,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 3.457,
+   "line": 1
+  },
+  {
+   "w": "room",
+   "t": 3.567,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.777,
+   "line": 1
+  },
+  {
+   "w": "always",
+   "t": 3.897,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 4.167,
+   "line": 1
+  },
+  {
+   "w": "mess.",
+   "t": 4.197,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 4.883,
+   "line": 2
+  },
+  {
+   "w": "morning,",
+   "t": 5.003,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.303,
+   "line": 2
+  },
+  {
+   "w": "snapped",
+   "t": 5.423,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 5.723,
+   "line": 2
+  },
+  {
+   "w": "fingers",
+   "t": 5.853,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "t": 6.173,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 6.233,
+   "line": 2
+  },
+  {
+   "w": "pile",
+   "t": 6.273,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "t": 6.603,
+   "line": 2
+  },
+  {
+   "w": "dirty",
+   "t": 6.663,
+   "line": 2
+  },
+  {
+   "w": "socks.",
+   "t": 6.913,
+   "line": 2
+  },
+  {
+   "w": "Poof!",
+   "t": 7.61,
+   "line": 3
+  },
+  {
+   "w": "They",
+   "t": 7.83,
+   "line": 3
+  },
+  {
+   "w": "were",
+   "t": 7.91,
+   "line": 3
+  },
+  {
+   "w": "gone.",
+   "t": 7.99,
+   "line": 3
+  },
+  {
+   "w": "Mom",
+   "t": 8.706,
+   "line": 4
+  },
+  {
+   "w": "said",
+   "t": 8.906,
+   "line": 4
+  },
+  {
+   "w": "my",
+   "t": 9.086,
+   "line": 4
+  },
+  {
+   "w": "room",
+   "t": 9.226,
+   "line": 4
+  },
+  {
+   "w": "had",
+   "t": 9.396,
+   "line": 4
+  },
+  {
+   "w": "never",
+   "t": 9.496,
+   "line": 4
+  },
+  {
+   "w": "looked",
+   "t": 9.696,
+   "line": 4
+  },
+  {
+   "w": "so",
+   "t": 9.866,
+   "line": 4
+  },
+  {
+   "w": "clean.",
+   "t": 10.006,
+   "line": 4
+  },
+  {
+   "w": "Soon,",
+   "t": 10.735,
+   "line": 5
+  },
+  {
+   "w": "neighbors",
+   "t": 11.065,
+   "line": 5
+  },
+  {
+   "w": "paid",
+   "t": 11.395,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "t": 11.575,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 11.655,
+   "line": 5
+  },
+  {
+   "w": "dollars",
+   "t": 11.905,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "t": 12.275,
+   "line": 5
+  },
+  {
+   "w": "make",
+   "t": 12.355,
+   "line": 5
+  },
+  {
+   "w": "their",
+   "t": 12.495,
+   "line": 5
+  },
+  {
+   "w": "junk",
+   "t": 12.605,
+   "line": 5
+  },
+  {
+   "w": "disappear.",
+   "t": 12.885,
+   "line": 5
+  },
+  {
+   "w": "Old",
+   "t": 13.699,
+   "line": 6
+  },
+  {
+   "w": "couches,",
+   "t": 13.859,
+   "line": 6
+  },
+  {
+   "w": "broken",
+   "t": 14.289,
+   "line": 6
+  },
+  {
+   "w": "TVs,",
+   "t": 14.569,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "t": 15.019,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 15.109,
+   "line": 6
+  },
+  {
+   "w": "rusty",
+   "t": 15.149,
+   "line": 6
+  },
+  {
+   "w": "car.",
+   "t": 15.399,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 16.063,
+   "line": 7
+  },
+  {
+   "w": "one",
+   "t": 16.153,
+   "line": 7
+  },
+  {
+   "w": "month,",
+   "t": 16.273,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.483,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 16.613,
+   "line": 7
+  },
+  {
+   "w": "four",
+   "t": 16.763,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 16.993,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 17.213,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 17.984,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 18.334,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 18.544,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 18.624,
+   "line": 8
+  },
+  {
+   "w": "Vanish",
+   "t": 18.694,
+   "line": 8
+  },
+  {
+   "w": "Kid.",
+   "t": 18.974,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "t": 19.63,
+   "line": 9
+  },
+  {
+   "w": "then,",
+   "t": 19.72,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 19.96,
+   "line": 9
+  },
+  {
+   "w": "got",
+   "t": 20.04,
+   "line": 9
+  },
+  {
+   "w": "bored",
+   "t": 20.23,
+   "line": 9
+  },
+  {
+   "w": "at",
+   "t": 20.51,
+   "line": 9
+  },
+  {
+   "w": "recess",
+   "t": 20.58,
+   "line": 9
+  },
+  {
+   "w": "and",
+   "t": 21.1,
+   "line": 9
+  },
+  {
+   "w": "started",
+   "t": 21.19,
+   "line": 9
+  },
+  {
+   "w": "snapping",
+   "t": 21.41,
+   "line": 9
+  },
+  {
+   "w": "at",
+   "t": 21.81,
+   "line": 9
+  },
+  {
+   "w": "everything.",
+   "t": 21.87,
+   "line": 9
+  },
+  {
+   "w": "The",
+   "t": 22.622,
+   "line": 10
+  },
+  {
+   "w": "swings",
+   "t": 22.681,
+   "line": 10
+  },
+  {
+   "w": "disappeared.",
+   "t": 22.972,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 23.482,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 23.712,
+   "line": 10
+  },
+  {
+   "w": "slide.",
+   "t": 23.791,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 24.571,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 24.661,
+   "line": 11
+  },
+  {
+   "w": "whole",
+   "t": 24.721,
+   "line": 11
+  },
+  {
+   "w": "playground",
+   "t": 24.911,
+   "line": 11
+  },
+  {
+   "w": "was",
+   "t": 25.351,
+   "line": 11
+  },
+  {
+   "w": "gone.",
+   "t": 25.481,
+   "line": 11
+  },
+  {
+   "w": "Nobody",
+   "t": 26.193,
+   "line": 12
+  },
+  {
+   "w": "had",
+   "t": 26.543,
+   "line": 12
+  },
+  {
+   "w": "anywhere",
+   "t": 26.743,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 27.013,
+   "line": 12
+  },
+  {
+   "w": "play.",
+   "t": 27.073,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 27.746,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 27.826,
+   "line": 13
+  },
+  {
+   "w": "put",
+   "t": 27.886,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 28.006,
+   "line": 13
+  },
+  {
+   "w": "hands",
+   "t": 28.126,
+   "line": 13
+  },
+  {
+   "w": "in",
+   "t": 28.386,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 28.446,
+   "line": 13
+  },
+  {
+   "w": "pockets",
+   "t": 28.566,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 28.966,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 29.056,
+   "line": 13
+  },
+  {
+   "w": "snapping.",
+   "t": 29.286,
+   "line": 13
+  },
+  {
+   "w": "Everyone",
+   "t": 30.014,
+   "line": 14
+  },
+  {
+   "w": "just",
+   "t": 30.334,
+   "line": 14
+  },
+  {
+   "w": "sat",
+   "t": 30.514,
+   "line": 14
+  },
+  {
+   "w": "on",
+   "t": 30.714,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 30.794,
+   "line": 14
+  },
+  {
+   "w": "empty",
+   "t": 30.884,
+   "line": 14
+  },
+  {
+   "w": "grass.",
+   "t": 31.124,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 31.914,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 32.024,
+   "line": 15
+  },
+  {
+   "w": "town",
+   "t": 32.094,
+   "line": 15
+  },
+  {
+   "w": "wanted",
+   "t": 32.414,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 32.604,
+   "line": 15
+  },
+  {
+   "w": "build",
+   "t": 32.664,
+   "line": 15
+  },
+  {
+   "w": "a",
+   "t": 32.844,
+   "line": 15
+  },
+  {
+   "w": "new",
+   "t": 32.874,
+   "line": 15
+  },
+  {
+   "w": "playground.",
+   "t": 33.004,
+   "line": 15
+  },
+  {
+   "w": "But",
+   "t": 33.872,
+   "line": 16
+  },
+  {
+   "w": "a",
+   "t": 33.962,
+   "line": 16
+  },
+  {
+   "w": "giant",
+   "t": 33.992,
+   "line": 16
+  },
+  {
+   "w": "mountain",
+   "t": 34.282,
+   "line": 16
+  },
+  {
+   "w": "of",
+   "t": 34.612,
+   "line": 16
+  },
+  {
+   "w": "old",
+   "t": 34.702,
+   "line": 16
+  },
+  {
+   "w": "junk",
+   "t": 34.912,
+   "line": 16
+  },
+  {
+   "w": "was",
+   "t": 35.232,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 35.382,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 35.472,
+   "line": 16
+  },
+  {
+   "w": "way.",
+   "t": 35.542,
+   "line": 16
+  },
+  {
+   "w": "Cleaning",
+   "t": 36.156,
+   "line": 17
+  },
+  {
+   "w": "it",
+   "t": 36.416,
+   "line": 17
+  },
+  {
+   "w": "up",
+   "t": 36.486,
+   "line": 17
+  },
+  {
+   "w": "would",
+   "t": 36.626,
+   "line": 17
+  },
+  {
+   "w": "take",
+   "t": 36.736,
+   "line": 17
+  },
+  {
+   "w": "a",
+   "t": 36.926,
+   "line": 17
+  },
+  {
+   "w": "whole",
+   "t": 36.966,
+   "line": 17
+  },
+  {
+   "w": "year.",
+   "t": 37.186,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 37.841,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 37.931,
+   "line": 18
+  },
+  {
+   "w": "took",
+   "t": 37.981,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 38.141,
+   "line": 18
+  },
+  {
+   "w": "hands",
+   "t": 38.281,
+   "line": 18
+  },
+  {
+   "w": "out",
+   "t": 38.611,
+   "line": 18
+  },
+  {
+   "w": "of",
+   "t": 38.691,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 38.751,
+   "line": 18
+  },
+  {
+   "w": "pockets.",
+   "t": 38.861,
+   "line": 18
+  },
+  {
+   "w": "And",
+   "t": 39.671,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 39.761,
+   "line": 19
+  },
+  {
+   "w": "gave",
+   "t": 39.821,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 40.021,
+   "line": 19
+  },
+  {
+   "w": "biggest",
+   "t": 40.121,
+   "line": 19
+  },
+  {
+   "w": "snap",
+   "t": 40.441,
+   "line": 19
+  },
+  {
+   "w": "of",
+   "t": 40.701,
+   "line": 19
+  },
+  {
+   "w": "my",
+   "t": 40.761,
+   "line": 19
+  },
+  {
+   "w": "life.",
+   "t": 40.881,
+   "line": 19
+  },
+  {
+   "w": "The",
+   "t": 41.562,
+   "line": 20
+  },
+  {
+   "w": "whole",
+   "t": 41.622,
+   "line": 20
+  },
+  {
+   "w": "junk",
+   "t": 41.852,
+   "line": 20
+  },
+  {
+   "w": "mountain",
+   "t": 42.132,
+   "line": 20
+  },
+  {
+   "w": "disappeared!",
+   "t": 42.512,
+   "line": 20
+  },
+  {
+   "w": "The",
+   "t": 43.362,
+   "line": 21
+  },
+  {
+   "w": "town",
+   "t": 43.422,
+   "line": 21
+  },
+  {
+   "w": "built",
+   "t": 43.682,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 43.842,
+   "line": 21
+  },
+  {
+   "w": "best",
+   "t": 43.912,
+   "line": 21
+  },
+  {
+   "w": "playground",
+   "t": 44.112,
+   "line": 21
+  },
+  {
+   "w": "ever,",
+   "t": 44.522,
+   "line": 21
+  },
+  {
+   "w": "right",
+   "t": 44.812,
+   "line": 21
+  },
+  {
+   "w": "there.",
+   "t": 45.002,
+   "line": 21
+  },
+  {
+   "w": "And",
+   "t": 45.601,
+   "line": 22
+  },
+  {
+   "w": "every",
+   "t": 45.691,
+   "line": 22
+  },
+  {
+   "w": "kid",
+   "t": 45.841,
+   "line": 22
+  },
+  {
+   "w": "in",
+   "t": 46.031,
+   "line": 22
+  },
+  {
+   "w": "town",
+   "t": 46.131,
+   "line": 22
+  },
+  {
+   "w": "finally",
+   "t": 46.411,
+   "line": 22
+  },
+  {
+   "w": "had",
+   "t": 46.841,
+   "line": 22
+  },
+  {
+   "w": "somewhere",
+   "t": 47.001,
+   "line": 22
+  },
+  {
+   "w": "to",
+   "t": 47.281,
+   "line": 22
+  },
+  {
+   "w": "play.",
+   "t": 47.341,
+   "line": 22
+  },
+  {
+   "w": "Turns",
+   "t": 47.968,
+   "line": 23
+  },
+  {
+   "w": "out,",
+   "t": 48.198,
+   "line": 23
+  },
+  {
+   "w": "the",
+   "t": 48.408,
+   "line": 23
+  },
+  {
+   "w": "best",
+   "t": 48.488,
+   "line": 23
+  },
+  {
+   "w": "magic",
+   "t": 48.708,
+   "line": 23
+  },
+  {
+   "w": "makes",
+   "t": 49.038,
+   "line": 23
+  },
+  {
+   "w": "room",
+   "t": 49.248,
+   "line": 23
+  },
+  {
+   "w": "for",
+   "t": 49.478,
+   "line": 23
+  },
+  {
+   "w": "something",
+   "t": 49.568,
+   "line": 23
+  },
+  {
+   "w": "new.",
+   "t": 49.858,
+   "line": 23
+  },
+  {
+   "w": "What",
+   "t": 50.437,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 50.547,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 50.647,
+   "line": 24
+  },
+  {
+   "w": "make",
+   "t": 50.727,
+   "line": 24
+  },
+  {
+   "w": "disappear?",
+   "t": 50.927,
+   "line": 24
+  }
+ ],
+ "total": 53.084
+}

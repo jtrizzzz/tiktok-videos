@@ -145,7 +145,7 @@ export function schoolyard(c) {
   const roofb = box(72, 1.2, 15, mat('#e53935')); roofb.position.y = 16.5; school.add(roofb);
   for (let i = 0; i < 10; i++) for (let j = 0; j < 2; j++) { if (i === 5 || i === 4) continue; const wdw = box(3.6, 3, .2, mat('#a9dcff', { rough: .1, metal: .1 }), .1); wdw.position.set(-31 + i * 6.8, 5 + j * 6, 7.05); school.add(wdw); }
   const door = box(7, 7, .3, mat('#1e88e5', { rough: .4 })); door.position.set(0, 3.5, 7.1); school.add(door);
-  const sg = K.sign('SUNNY HILLS SCHOOL', 22, 3, { bg: '#ffffff', color: '#e53935', size: 130, border: '#e53935' }); sg.position.set(0, 12.6, 7.2); school.add(sg);
+  const sg = K.sign('SUNNY HILLS SCHOOL', 22, 3, { bg: '#ffffff', color: '#e53935', size: 92, border: '#e53935' }); sg.position.set(0, 12.6, 7.2); school.add(sg);
   school.position.set(4, 0, -32); scene.add(school);
   for (let i = 0; i < 6; i++) { const p = i % 2 ? K.palm(12 + r() * 3, r) : K.roundTree(1, '#5cb85c', r); p.position.set((i < 3 ? -1 : 1) * (14 + r() * 4) + 4, 0, -16 + (i % 3) * 14); scene.add(p); }
   scene.add(K.grass({ cx: 2, cz: 4, r: 44, n: 48000, exclude: (x, z) => (x > -37.5 && x < -6.5 && z > -7.5 && z < 15.5) || (x > -2.2 && x < 10.2) || z < -24.5 }));
