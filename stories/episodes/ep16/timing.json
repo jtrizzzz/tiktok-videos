@@ -1,0 +1,1302 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.498,
+   "text": "What if every time you jumped, you bounced higher than a house?"
+  },
+  {
+   "scene": "",
+   "start": 2.838,
+   "end": 5.59,
+   "text": "My name is Benny, and I was the shortest kid on my basketball team."
+  },
+  {
+   "scene": "",
+   "start": 5.93,
+   "end": 8.076,
+   "text": "One day, I jumped for the ball and flew right over the hoop."
+  },
+  {
+   "scene": "",
+   "start": 8.416,
+   "end": 9.665,
+   "text": "Boing! I dunked it from the sky."
+  },
+  {
+   "scene": "",
+   "start": 10.005,
+   "end": 11.056,
+   "text": "We won our first game ever."
+  },
+  {
+   "scene": "",
+   "start": 11.396,
+   "end": 13.96,
+   "text": "Soon, neighbors paid me five dollars to hang their Christmas lights."
+  },
+  {
+   "scene": "",
+   "start": 14.3,
+   "end": 15.855,
+   "text": "I bounced from roof to roof in seconds."
+  },
+  {
+   "scene": "",
+   "start": 16.195,
+   "end": 17.776,
+   "text": "In one month, I made three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 18.116,
+   "end": 19.349,
+   "text": "Everyone called me Bounce Boy."
+  },
+  {
+   "scene": "",
+   "start": 19.689,
+   "end": 21.035,
+   "text": "But then, I couldn't stop bouncing."
+  },
+  {
+   "scene": "",
+   "start": 21.375,
+   "end": 23.428,
+   "text": "At recess, I bounced onto the school roof and got stuck."
+  },
+  {
+   "scene": "",
+   "start": 23.768,
+   "end": 25.956,
+   "text": "The principal had to climb a giant ladder to get me down."
+  },
+  {
+   "scene": "",
+   "start": 26.296,
+   "end": 27.241,
+   "text": "Everyone laughed at me."
+  },
+  {
+   "scene": "",
+   "start": 27.581,
+   "end": 29.488,
+   "text": "So I wore my heavy snow boots and stopped jumping."
+  },
+  {
+   "scene": "",
+   "start": 29.828,
+   "end": 30.779,
+   "text": "No more Bounce Boy."
+  },
+  {
+   "scene": "",
+   "start": 31.179,
+   "end": 33.872,
+   "text": "Then on Christmas Eve, the town got ready to light its giant tree."
+  },
+  {
+   "scene": "",
+   "start": 34.212,
+   "end": 36.023,
+   "text": "But nobody could reach the top to put on the star."
+  },
+  {
+   "scene": "",
+   "start": 36.363,
+   "end": 38.012,
+   "text": "Even the tallest ladder was way too short."
+  },
+  {
+   "scene": "",
+   "start": 38.352,
+   "end": 40.204,
+   "text": "So I took the star and pulled off my heavy boots."
+  },
+  {
+   "scene": "",
+   "start": 40.544,
+   "end": 42.143,
+   "text": "And I gave the biggest jump of my life."
+  },
+  {
+   "scene": "",
+   "start": 42.483,
+   "end": 44.325,
+   "text": "I bounced all the way up and put the star on top!"
+  },
+  {
+   "scene": "",
+   "start": 44.665,
+   "end": 46.146,
+   "text": "The whole tree lit up, and the town cheered."
+  },
+  {
+   "scene": "",
+   "start": 46.486,
+   "end": 48.149,
+   "text": "Even the kids who laughed came to say thank you."
+  },
+  {
+   "scene": "",
+   "start": 48.499,
+   "end": 50.448,
+   "text": "Turns out, what makes you different can lift everyone up."
+  },
+  {
+   "scene": "",
+   "start": 50.788,
+   "end": 51.78,
+   "text": "Where would you bounce first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.61,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.85,
+   "line": 0
+  },
+  {
+   "w": "jumped,",
+   "t": 0.93,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "bounced",
+   "t": 1.45,
+   "line": 0
+  },
+  {
+   "w": "higher",
+   "t": 1.73,
+   "line": 0
+  },
+  {
+   "w": "than",
+   "t": 1.98,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 2.09,
+   "line": 0
+  },
+  {
+   "w": "house?",
+   "t": 2.12,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.838,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.918,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 3.108,
+   "line": 1
+  },
+  {
+   "w": "Benny,",
+   "t": 3.248,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.738,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.848,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.918,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.018,
+   "line": 1
+  },
+  {
+   "w": "shortest",
+   "t": 4.078,
+   "line": 1
+  },
+  {
+   "w": "kid",
+   "t": 4.418,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "t": 4.608,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 4.688,
+   "line": 1
+  },
+  {
+   "w": "basketball",
+   "t": 4.818,
+   "line": 1
+  },
+  {
+   "w": "team.",
+   "t": 5.298,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.93,
+   "line": 2
+  },
+  {
+   "w": "day,",
+   "t": 6.07,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.26,
+   "line": 2
+  },
+  {
+   "w": "jumped",
+   "t": 6.38,
+   "line": 2
+  },
+  {
+   "w": "for",
+   "t": 6.67,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.74,
+   "line": 2
+  },
+  {
+   "w": "ball",
+   "t": 6.81,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 7.1,
+   "line": 2
+  },
+  {
+   "w": "flew",
+   "t": 7.22,
+   "line": 2
+  },
+  {
+   "w": "right",
+   "t": 7.43,
+   "line": 2
+  },
+  {
+   "w": "over",
+   "t": 7.66,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 7.77,
+   "line": 2
+  },
+  {
+   "w": "hoop.",
+   "t": 7.85,
+   "line": 2
+  },
+  {
+   "w": "Boing!",
+   "t": 8.446,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 8.693,
+   "line": 3
+  },
+  {
+   "w": "dunked",
+   "t": 8.805,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "t": 9.03,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "t": 9.143,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.255,
+   "line": 3
+  },
+  {
+   "w": "sky.",
+   "t": 9.368,
+   "line": 3
+  },
+  {
+   "w": "We",
+   "t": 10.005,
+   "line": 4
+  },
+  {
+   "w": "won",
+   "t": 10.065,
+   "line": 4
+  },
+  {
+   "w": "our",
+   "t": 10.185,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "t": 10.265,
+   "line": 4
+  },
+  {
+   "w": "game",
+   "t": 10.565,
+   "line": 4
+  },
+  {
+   "w": "ever.",
+   "t": 10.745,
+   "line": 4
+  },
+  {
+   "w": "Soon,",
+   "t": 11.396,
+   "line": 5
+  },
+  {
+   "w": "neighbors",
+   "t": 11.696,
+   "line": 5
+  },
+  {
+   "w": "paid",
+   "t": 12.026,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "t": 12.186,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 12.276,
+   "line": 5
+  },
+  {
+   "w": "dollars",
+   "t": 12.526,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "t": 12.896,
+   "line": 5
+  },
+  {
+   "w": "hang",
+   "t": 12.976,
+   "line": 5
+  },
+  {
+   "w": "their",
+   "t": 13.186,
+   "line": 5
+  },
+  {
+   "w": "Christmas",
+   "t": 13.286,
+   "line": 5
+  },
+  {
+   "w": "lights.",
+   "t": 13.656,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 14.3,
+   "line": 6
+  },
+  {
+   "w": "bounced",
+   "t": 14.36,
+   "line": 6
+  },
+  {
+   "w": "from",
+   "t": 14.63,
+   "line": 6
+  },
+  {
+   "w": "roof",
+   "t": 14.76,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 15.0,
+   "line": 6
+  },
+  {
+   "w": "roof",
+   "t": 15.11,
+   "line": 6
+  },
+  {
+   "w": "in",
+   "t": 15.31,
+   "line": 6
+  },
+  {
+   "w": "seconds.",
+   "t": 15.42,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 16.195,
+   "line": 7
+  },
+  {
+   "w": "one",
+   "t": 16.275,
+   "line": 7
+  },
+  {
+   "w": "month,",
+   "t": 16.405,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.605,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 16.735,
+   "line": 7
+  },
+  {
+   "w": "three",
+   "t": 16.905,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 17.105,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 17.355,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 18.116,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 18.476,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 18.666,
+   "line": 8
+  },
+  {
+   "w": "Bounce",
+   "t": 18.766,
+   "line": 8
+  },
+  {
+   "w": "Boy.",
+   "t": 19.036,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "t": 19.689,
+   "line": 9
+  },
+  {
+   "w": "then,",
+   "t": 19.779,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 20.049,
+   "line": 9
+  },
+  {
+   "w": "couldn't",
+   "t": 20.129,
+   "line": 9
+  },
+  {
+   "w": "stop",
+   "t": 20.329,
+   "line": 9
+  },
+  {
+   "w": "bouncing.",
+   "t": 20.579,
+   "line": 9
+  },
+  {
+   "w": "At",
+   "t": 21.375,
+   "line": 10
+  },
+  {
+   "w": "recess,",
+   "t": 21.455,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 21.835,
+   "line": 10
+  },
+  {
+   "w": "bounced",
+   "t": 21.955,
+   "line": 10
+  },
+  {
+   "w": "onto",
+   "t": 22.245,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 22.365,
+   "line": 10
+  },
+  {
+   "w": "school",
+   "t": 22.425,
+   "line": 10
+  },
+  {
+   "w": "roof",
+   "t": 22.675,
+   "line": 10
+  },
+  {
+   "w": "and",
+   "t": 22.875,
+   "line": 10
+  },
+  {
+   "w": "got",
+   "t": 22.975,
+   "line": 10
+  },
+  {
+   "w": "stuck.",
+   "t": 23.155,
+   "line": 10
+  },
+  {
+   "w": "The",
+   "t": 23.768,
+   "line": 11
+  },
+  {
+   "w": "principal",
+   "t": 23.828,
+   "line": 11
+  },
+  {
+   "w": "had",
+   "t": 24.188,
+   "line": 11
+  },
+  {
+   "w": "to",
+   "t": 24.348,
+   "line": 11
+  },
+  {
+   "w": "climb",
+   "t": 24.418,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "t": 24.678,
+   "line": 11
+  },
+  {
+   "w": "giant",
+   "t": 24.728,
+   "line": 11
+  },
+  {
+   "w": "ladder",
+   "t": 25.068,
+   "line": 11
+  },
+  {
+   "w": "to",
+   "t": 25.328,
+   "line": 11
+  },
+  {
+   "w": "get",
+   "t": 25.418,
+   "line": 11
+  },
+  {
+   "w": "me",
+   "t": 25.548,
+   "line": 11
+  },
+  {
+   "w": "down.",
+   "t": 25.638,
+   "line": 11
+  },
+  {
+   "w": "Everyone",
+   "t": 26.296,
+   "line": 12
+  },
+  {
+   "w": "laughed",
+   "t": 26.636,
+   "line": 12
+  },
+  {
+   "w": "at",
+   "t": 26.946,
+   "line": 12
+  },
+  {
+   "w": "me.",
+   "t": 27.026,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 27.581,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 27.671,
+   "line": 13
+  },
+  {
+   "w": "wore",
+   "t": 27.751,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 27.901,
+   "line": 13
+  },
+  {
+   "w": "heavy",
+   "t": 28.021,
+   "line": 13
+  },
+  {
+   "w": "snow",
+   "t": 28.271,
+   "line": 13
+  },
+  {
+   "w": "boots",
+   "t": 28.521,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 28.791,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 28.891,
+   "line": 13
+  },
+  {
+   "w": "jumping.",
+   "t": 29.121,
+   "line": 13
+  },
+  {
+   "w": "No",
+   "t": 29.828,
+   "line": 14
+  },
+  {
+   "w": "more",
+   "t": 29.968,
+   "line": 14
+  },
+  {
+   "w": "Bounce",
+   "t": 30.138,
+   "line": 14
+  },
+  {
+   "w": "Boy.",
+   "t": 30.418,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 31.179,
+   "line": 15
+  },
+  {
+   "w": "on",
+   "t": 31.269,
+   "line": 15
+  },
+  {
+   "w": "Christmas",
+   "t": 31.389,
+   "line": 15
+  },
+  {
+   "w": "Eve,",
+   "t": 31.749,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 32.209,
+   "line": 15
+  },
+  {
+   "w": "town",
+   "t": 32.299,
+   "line": 15
+  },
+  {
+   "w": "got",
+   "t": 32.549,
+   "line": 15
+  },
+  {
+   "w": "ready",
+   "t": 32.689,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 32.859,
+   "line": 15
+  },
+  {
+   "w": "light",
+   "t": 32.939,
+   "line": 15
+  },
+  {
+   "w": "its",
+   "t": 33.159,
+   "line": 15
+  },
+  {
+   "w": "giant",
+   "t": 33.289,
+   "line": 15
+  },
+  {
+   "w": "tree.",
+   "t": 33.599,
+   "line": 15
+  },
+  {
+   "w": "But",
+   "t": 34.212,
+   "line": 16
+  },
+  {
+   "w": "nobody",
+   "t": 34.302,
+   "line": 16
+  },
+  {
+   "w": "could",
+   "t": 34.592,
+   "line": 16
+  },
+  {
+   "w": "reach",
+   "t": 34.732,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 34.942,
+   "line": 16
+  },
+  {
+   "w": "top",
+   "t": 35.012,
+   "line": 16
+  },
+  {
+   "w": "to",
+   "t": 35.252,
+   "line": 16
+  },
+  {
+   "w": "put",
+   "t": 35.352,
+   "line": 16
+  },
+  {
+   "w": "on",
+   "t": 35.502,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 35.582,
+   "line": 16
+  },
+  {
+   "w": "star.",
+   "t": 35.642,
+   "line": 16
+  },
+  {
+   "w": "Even",
+   "t": 36.363,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 36.503,
+   "line": 17
+  },
+  {
+   "w": "tallest",
+   "t": 36.563,
+   "line": 17
+  },
+  {
+   "w": "ladder",
+   "t": 36.903,
+   "line": 17
+  },
+  {
+   "w": "was",
+   "t": 37.193,
+   "line": 17
+  },
+  {
+   "w": "way",
+   "t": 37.333,
+   "line": 17
+  },
+  {
+   "w": "too",
+   "t": 37.503,
+   "line": 17
+  },
+  {
+   "w": "short.",
+   "t": 37.663,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 38.352,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 38.432,
+   "line": 18
+  },
+  {
+   "w": "took",
+   "t": 38.492,
+   "line": 18
+  },
+  {
+   "w": "the",
+   "t": 38.642,
+   "line": 18
+  },
+  {
+   "w": "star",
+   "t": 38.702,
+   "line": 18
+  },
+  {
+   "w": "and",
+   "t": 39.052,
+   "line": 18
+  },
+  {
+   "w": "pulled",
+   "t": 39.162,
+   "line": 18
+  },
+  {
+   "w": "off",
+   "t": 39.372,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 39.502,
+   "line": 18
+  },
+  {
+   "w": "heavy",
+   "t": 39.642,
+   "line": 18
+  },
+  {
+   "w": "boots.",
+   "t": 39.862,
+   "line": 18
+  },
+  {
+   "w": "And",
+   "t": 40.544,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 40.634,
+   "line": 19
+  },
+  {
+   "w": "gave",
+   "t": 40.694,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 40.914,
+   "line": 19
+  },
+  {
+   "w": "biggest",
+   "t": 41.024,
+   "line": 19
+  },
+  {
+   "w": "jump",
+   "t": 41.364,
+   "line": 19
+  },
+  {
+   "w": "of",
+   "t": 41.594,
+   "line": 19
+  },
+  {
+   "w": "my",
+   "t": 41.654,
+   "line": 19
+  },
+  {
+   "w": "life.",
+   "t": 41.794,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 42.483,
+   "line": 20
+  },
+  {
+   "w": "bounced",
+   "t": 42.533,
+   "line": 20
+  },
+  {
+   "w": "all",
+   "t": 42.843,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 42.973,
+   "line": 20
+  },
+  {
+   "w": "way",
+   "t": 43.033,
+   "line": 20
+  },
+  {
+   "w": "up",
+   "t": 43.233,
+   "line": 20
+  },
+  {
+   "w": "and",
+   "t": 43.353,
+   "line": 20
+  },
+  {
+   "w": "put",
+   "t": 43.453,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 43.553,
+   "line": 20
+  },
+  {
+   "w": "star",
+   "t": 43.613,
+   "line": 20
+  },
+  {
+   "w": "on",
+   "t": 43.873,
+   "line": 20
+  },
+  {
+   "w": "top!",
+   "t": 44.003,
+   "line": 20
+  },
+  {
+   "w": "The",
+   "t": 44.665,
+   "line": 21
+  },
+  {
+   "w": "whole",
+   "t": 44.725,
+   "line": 21
+  },
+  {
+   "w": "tree",
+   "t": 44.855,
+   "line": 21
+  },
+  {
+   "w": "lit",
+   "t": 45.065,
+   "line": 21
+  },
+  {
+   "w": "up,",
+   "t": 45.185,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 45.355,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 45.465,
+   "line": 21
+  },
+  {
+   "w": "town",
+   "t": 45.525,
+   "line": 21
+  },
+  {
+   "w": "cheered.",
+   "t": 45.785,
+   "line": 21
+  },
+  {
+   "w": "Even",
+   "t": 46.486,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 46.626,
+   "line": 22
+  },
+  {
+   "w": "kids",
+   "t": 46.686,
+   "line": 22
+  },
+  {
+   "w": "who",
+   "t": 46.956,
+   "line": 22
+  },
+  {
+   "w": "laughed",
+   "t": 47.036,
+   "line": 22
+  },
+  {
+   "w": "came",
+   "t": 47.336,
+   "line": 22
+  },
+  {
+   "w": "to",
+   "t": 47.466,
+   "line": 22
+  },
+  {
+   "w": "say",
+   "t": 47.526,
+   "line": 22
+  },
+  {
+   "w": "thank",
+   "t": 47.716,
+   "line": 22
+  },
+  {
+   "w": "you.",
+   "t": 47.966,
+   "line": 22
+  },
+  {
+   "w": "Turns",
+   "t": 48.499,
+   "line": 23
+  },
+  {
+   "w": "out,",
+   "t": 48.739,
+   "line": 23
+  },
+  {
+   "w": "what",
+   "t": 48.979,
+   "line": 23
+  },
+  {
+   "w": "makes",
+   "t": 49.099,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 49.259,
+   "line": 23
+  },
+  {
+   "w": "different",
+   "t": 49.339,
+   "line": 23
+  },
+  {
+   "w": "can",
+   "t": 49.609,
+   "line": 23
+  },
+  {
+   "w": "lift",
+   "t": 49.699,
+   "line": 23
+  },
+  {
+   "w": "everyone",
+   "t": 49.939,
+   "line": 23
+  },
+  {
+   "w": "up.",
+   "t": 50.259,
+   "line": 23
+  },
+  {
+   "w": "Where",
+   "t": 50.788,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 50.918,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 51.018,
+   "line": 24
+  },
+  {
+   "w": "bounce",
+   "t": 51.108,
+   "line": 24
+  },
+  {
+   "w": "first?",
+   "t": 51.408,
+   "line": 24
+  }
+ ],
+ "total": 53.38
+}
