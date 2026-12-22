@@ -8,7 +8,7 @@ HAVE=$(ls $EP/scenes/s*.mp4 2>/dev/null | grep -v tmp_ | wc -l)
 [ "$N" = "$HAVE" ] || { echo "QUALITY_GATE: only $HAVE of $N shots rendered"; exit 2; }
 python3 audio2.py $EP
 bash assemble.sh $EP > /dev/null
-NAME="story_$(date -u +%Y%m%d_%H%M).mp4"
+NAME="${NAME_PREFIX:-story}_$(date -u +%Y%m%d_%H%M).mp4"   # NAME_PREFIX=comp for compilation-only episodes (never pruned below)
 ffmpeg -v error -y -i $EP/final.mp4 -c:v libx264 -preset veryfast -crf 21 -maxrate 14M -bufsize 28M -pix_fmt yuv420p -c:a copy -movflags +faststart $EP/$NAME
 read W H FR <<<$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0 $EP/$NAME | tr ',' ' ')
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $EP/$NAME)

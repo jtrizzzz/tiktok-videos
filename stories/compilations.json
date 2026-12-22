@@ -1,0 +1,50 @@
+{
+ "_note": "Compilation parts for the YouTube long video 'What If... (Part N)'. From part 2 on, every episode is a brand-new story made only for the compilation (never posted as a Short); compilation episodes are pushed to the media branch as comp_*.mp4.",
+ "part1": {
+  "status": "posted",
+  "title": "What If... (Part 1) | 12 Animated What If Stories",
+  "video": "whatif_part1_20261222.mp4",
+  "episodes": [
+   {
+    "ep": "ep11"
+   },
+   {
+    "ep": "ep13"
+   },
+   {
+    "ep": "ep7"
+   },
+   {
+    "ep": "ep10"
+   },
+   {
+    "ep": "ep5"
+   },
+   {
+    "ep": "ep12"
+   },
+   {
+    "ep": "ep14"
+   },
+   {
+    "ep": "ep9"
+   },
+   {
+    "ep": "ep6"
+   },
+   {
+    "ep": "ep4"
+   },
+   {
+    "ep": "ep8"
+   },
+   {
+    "ep": "ep15"
+   }
+  ]
+ },
+ "part2": {
+  "status": "collecting",
+  "episodes": []
+ }
+}
