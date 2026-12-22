@@ -1,0 +1,132 @@
+[
+ {
+  "text": "Today was weigh-in day.",
+  "shots": [
+   [
+    "nib_open",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The Staff brought out a scale.",
+  "shots": [
+   [
+    "staff_scale",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I stepped on with great dignity.",
+  "shots": [
+   [
+    "nib_step",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It said one point two kilos.",
+  "shots": [
+   [
+    "disp_a",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Clearly a mistake.",
+  "shots": [
+   [
+    "nib_mistake",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "I removed my monocle.",
+  "shots": [
+   [
+    "nib_mono",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "One point two.",
+  "shots": [
+   [
+    "disp_b",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "I breathed out completely.",
+  "shots": [
+   [
+    "nib_exhale",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "One point two.",
+  "shots": [
+   [
+    "disp_c",
+    0
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "The Staff said, \"Very brave.\"",
+  "shots": [
+   [
+    "staff_brave",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then she gave me a treat.",
+  "shots": [
+   [
+    "treat_drop",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I ate it on the scale.",
+  "shots": [
+   [
+    "nib_eat",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "One point three.",
+  "shots": [
+   [
+    "disp_d",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "Absolutely worth it.",
+  "shots": [
+   [
+    "nib_end",
+    0
+   ]
+  ]
+ }
+]

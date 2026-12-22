@@ -1,0 +1,401 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 1.747,
+   "text": "Today was weigh-in day."
+  },
+  {
+   "scene": "",
+   "start": 2.087,
+   "end": 3.586,
+   "text": "The Staff brought out a scale."
+  },
+  {
+   "scene": "",
+   "start": 3.926,
+   "end": 5.79,
+   "text": "I stepped on with great dignity."
+  },
+  {
+   "scene": "",
+   "start": 6.13,
+   "end": 7.924,
+   "text": "It said one point two kilos."
+  },
+  {
+   "scene": "",
+   "start": 8.264,
+   "end": 9.527,
+   "text": "Clearly a mistake."
+  },
+  {
+   "scene": "",
+   "start": 9.827,
+   "end": 11.418,
+   "text": "I removed my monocle."
+  },
+  {
+   "scene": "",
+   "start": 11.758,
+   "end": 12.884,
+   "text": "One point two."
+  },
+  {
+   "scene": "",
+   "start": 13.184,
+   "end": 14.639,
+   "text": "I breathed out completely."
+  },
+  {
+   "scene": "",
+   "start": 14.979,
+   "end": 16.105,
+   "text": "One point two."
+  },
+  {
+   "scene": "",
+   "start": 16.455,
+   "end": 18.144,
+   "text": "The Staff said, \"Very brave.\""
+  },
+  {
+   "scene": "",
+   "start": 18.484,
+   "end": 19.868,
+   "text": "Then she gave me a treat."
+  },
+  {
+   "scene": "",
+   "start": 20.208,
+   "end": 21.688,
+   "text": "I ate it on the scale."
+  },
+  {
+   "scene": "",
+   "start": 22.028,
+   "end": 23.143,
+   "text": "One point three."
+  },
+  {
+   "scene": "",
+   "start": 23.443,
+   "end": 24.676,
+   "text": "Absolutely worth it."
+  }
+ ],
+ "words": [
+  {
+   "w": "Today",
+   "t": 0.28,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "t": 0.674,
+   "line": 0
+  },
+  {
+   "w": "weigh-in",
+   "t": 0.87,
+   "line": 0
+  },
+  {
+   "w": "day.",
+   "t": 1.264,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "t": 2.087,
+   "line": 1
+  },
+  {
+   "w": "Staff",
+   "t": 2.167,
+   "line": 1
+  },
+  {
+   "w": "brought",
+   "t": 2.577,
+   "line": 1
+  },
+  {
+   "w": "out",
+   "t": 2.847,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 2.967,
+   "line": 1
+  },
+  {
+   "w": "scale.",
+   "t": 3.007,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.926,
+   "line": 2
+  },
+  {
+   "w": "stepped",
+   "t": 4.006,
+   "line": 2
+  },
+  {
+   "w": "on",
+   "t": 4.366,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "t": 4.656,
+   "line": 2
+  },
+  {
+   "w": "great",
+   "t": 4.856,
+   "line": 2
+  },
+  {
+   "w": "dignity.",
+   "t": 5.176,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "t": 6.13,
+   "line": 3
+  },
+  {
+   "w": "said",
+   "t": 6.22,
+   "line": 3
+  },
+  {
+   "w": "one",
+   "t": 6.44,
+   "line": 3
+  },
+  {
+   "w": "point",
+   "t": 6.77,
+   "line": 3
+  },
+  {
+   "w": "two",
+   "t": 7.11,
+   "line": 3
+  },
+  {
+   "w": "kilos.",
+   "t": 7.33,
+   "line": 3
+  },
+  {
+   "w": "Clearly",
+   "t": 8.264,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 8.764,
+   "line": 4
+  },
+  {
+   "w": "mistake.",
+   "t": 8.834,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 9.827,
+   "line": 5
+  },
+  {
+   "w": "removed",
+   "t": 9.937,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "t": 10.627,
+   "line": 5
+  },
+  {
+   "w": "monocle.",
+   "t": 10.787,
+   "line": 5
+  },
+  {
+   "w": "One",
+   "t": 11.758,
+   "line": 6
+  },
+  {
+   "w": "point",
+   "t": 12.038,
+   "line": 6
+  },
+  {
+   "w": "two.",
+   "t": 12.378,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 13.184,
+   "line": 7
+  },
+  {
+   "w": "breathed",
+   "t": 13.284,
+   "line": 7
+  },
+  {
+   "w": "out",
+   "t": 13.714,
+   "line": 7
+  },
+  {
+   "w": "completely.",
+   "t": 13.924,
+   "line": 7
+  },
+  {
+   "w": "One",
+   "t": 14.979,
+   "line": 8
+  },
+  {
+   "w": "point",
+   "t": 15.259,
+   "line": 8
+  },
+  {
+   "w": "two.",
+   "t": 15.599,
+   "line": 8
+  },
+  {
+   "w": "The",
+   "t": 16.455,
+   "line": 9
+  },
+  {
+   "w": "Staff",
+   "t": 16.515,
+   "line": 9
+  },
+  {
+   "w": "said,",
+   "t": 16.815,
+   "line": 9
+  },
+  {
+   "w": "\"Very",
+   "t": 17.345,
+   "line": 9
+  },
+  {
+   "w": "brave.\"",
+   "t": 17.605,
+   "line": 9
+  },
+  {
+   "w": "Then",
+   "t": 18.484,
+   "line": 10
+  },
+  {
+   "w": "she",
+   "t": 18.654,
+   "line": 10
+  },
+  {
+   "w": "gave",
+   "t": 18.804,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 19.054,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 19.254,
+   "line": 10
+  },
+  {
+   "w": "treat.",
+   "t": 19.344,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 20.208,
+   "line": 11
+  },
+  {
+   "w": "ate",
+   "t": 20.348,
+   "line": 11
+  },
+  {
+   "w": "it",
+   "t": 20.638,
+   "line": 11
+  },
+  {
+   "w": "on",
+   "t": 20.898,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 21.068,
+   "line": 11
+  },
+  {
+   "w": "scale.",
+   "t": 21.128,
+   "line": 11
+  },
+  {
+   "w": "One",
+   "t": 22.028,
+   "line": 12
+  },
+  {
+   "w": "point",
+   "t": 22.308,
+   "line": 12
+  },
+  {
+   "w": "three.",
+   "t": 22.628,
+   "line": 12
+  },
+  {
+   "w": "Absolutely",
+   "t": 23.443,
+   "line": 13
+  },
+  {
+   "w": "worth",
+   "t": 24.083,
+   "line": 13
+  },
+  {
+   "w": "it.",
+   "t": 24.443,
+   "line": 13
+  }
+ ],
+ "total": 26.276
+}

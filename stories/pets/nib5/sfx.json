@@ -1,0 +1,57 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "ding",
+   "word": "weigh-in",
+   "gain": 0.4
+  },
+  {
+   "type": "boing",
+   "word": "stepped",
+   "gain": 0.3
+  },
+  {
+   "type": "click",
+   "word": "kilos",
+   "gain": 0.35
+  },
+  {
+   "type": "poof",
+   "word": "monocle",
+   "gain": 0.35
+  },
+  {
+   "type": "buzzer",
+   "word": "two",
+   "occ": 1,
+   "gain": 0.3
+  },
+  {
+   "type": "poof",
+   "word": "breathed",
+   "gain": 0.3
+  },
+  {
+   "type": "buzzer",
+   "word": "two",
+   "occ": 2,
+   "gain": 0.3
+  },
+  {
+   "type": "ding",
+   "word": "treat",
+   "gain": 0.35
+  },
+  {
+   "type": "click",
+   "word": "three",
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "word": "worth",
+   "gain": 0.45
+  }
+ ]
+}
