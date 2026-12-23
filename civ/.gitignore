@@ -1,0 +1,17 @@
+node_modules/
+package-lock.json
+models/
+ep*/node_modules
+ep*/voice/*.onnx
+ep*/voice/*.bin
+ep*/voice/*.wav
+ep*/voice/vo.json
+ep*/plan/
+ep*/st/
+ep*/sc/
+ep*/*.wav
+ep*/*.mp4
+ep*/*.log
+ep*/words.json
+ep*/facts.json
+__pycache__/
