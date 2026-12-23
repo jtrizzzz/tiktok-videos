@@ -1,0 +1,51 @@
+{
+ "music_stop": null,
+ "events": [
+  {
+   "type": "ding",
+   "word": "present",
+   "gain": 0.4
+  },
+  {
+   "type": "poof",
+   "word": "opened",
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "word": "velvet",
+   "gain": 0.3
+  },
+  {
+   "type": "boing",
+   "word": "pushed",
+   "gain": 0.3
+  },
+  {
+   "type": "boing",
+   "word": "climbed",
+   "gain": 0.3
+  },
+  {
+   "type": "click",
+   "word": "nothing",
+   "gain": 0.3
+  },
+  {
+   "type": "poof",
+   "word": "cushion",
+   "occ": 1,
+   "gain": 0.3
+  },
+  {
+   "type": "ding",
+   "word": "palace",
+   "gain": 0.4
+  },
+  {
+   "type": "ding",
+   "word": "christmas",
+   "gain": 0.45
+  }
+ ]
+}

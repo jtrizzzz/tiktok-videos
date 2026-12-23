@@ -1,0 +1,121 @@
+[
+ {
+  "text": "The Staff gave me a present.",
+  "shots": [
+   [
+    "staff_gift",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It had a giant gold bow.",
+  "shots": [
+   [
+    "gift_bow",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I opened it with great dignity.",
+  "shots": [
+   [
+    "nib_open",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Inside was a velvet cushion.",
+  "shots": [
+   [
+    "cushion_reveal",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Very soft. Very royal.",
+  "shots": [
+   [
+    "nib_approve",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "Then I pushed it out.",
+  "shots": [
+   [
+    "nib_push",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And climbed into the box.",
+  "shots": [
+   [
+    "nib_climb",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The Staff said, \"You prefer the box?\"",
+  "shots": [
+   [
+    "staff_ask",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I said nothing.",
+  "shots": [
+   [
+    "nib_silent",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "A lord never explains himself.",
+  "shots": [
+   [
+    "nib_lord",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So she put the cushion in too.",
+  "shots": [
+   [
+    "cushion_drop",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Now it is a palace.",
+  "shots": [
+   [
+    "palace",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Merry Christmas to me.",
+  "shots": [
+   [
+    "nib_end",
+    0
+   ]
+  ]
+ }
+]

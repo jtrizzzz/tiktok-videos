@@ -1,0 +1,106 @@
+[
+ {
+  "shot": "staff_gift",
+  "start": 0,
+  "end": 2.014,
+  "f0": 0,
+  "f1": 60,
+  "line": 0
+ },
+ {
+  "shot": "gift_bow",
+  "start": 2.014,
+  "end": 3.828,
+  "f0": 60,
+  "f1": 115,
+  "line": 1
+ },
+ {
+  "shot": "nib_open",
+  "start": 3.828,
+  "end": 6.027,
+  "f0": 115,
+  "f1": 181,
+  "line": 2
+ },
+ {
+  "shot": "cushion_reveal",
+  "start": 6.027,
+  "end": 8.174,
+  "f0": 181,
+  "f1": 245,
+  "line": 3
+ },
+ {
+  "shot": "nib_approve",
+  "start": 8.174,
+  "end": 10.15,
+  "f0": 245,
+  "f1": 305,
+  "line": 4
+ },
+ {
+  "shot": "nib_push",
+  "start": 10.15,
+  "end": 11.693,
+  "f0": 305,
+  "f1": 351,
+  "line": 5
+ },
+ {
+  "shot": "nib_climb",
+  "start": 11.693,
+  "end": 13.57,
+  "f0": 351,
+  "f1": 407,
+  "line": 6
+ },
+ {
+  "shot": "staff_ask",
+  "start": 13.57,
+  "end": 15.872,
+  "f0": 407,
+  "f1": 476,
+  "line": 7
+ },
+ {
+  "shot": "nib_silent",
+  "start": 15.872,
+  "end": 17.174,
+  "f0": 476,
+  "f1": 515,
+  "line": 8
+ },
+ {
+  "shot": "nib_lord",
+  "start": 17.174,
+  "end": 19.469,
+  "f0": 515,
+  "f1": 584,
+  "line": 9
+ },
+ {
+  "shot": "cushion_drop",
+  "start": 19.469,
+  "end": 21.371,
+  "f0": 584,
+  "f1": 641,
+  "line": 10
+ },
+ {
+  "shot": "palace",
+  "start": 21.371,
+  "end": 22.969,
+  "f0": 641,
+  "f1": 689,
+  "line": 11
+ },
+ {
+  "shot": "nib_end",
+  "start": 22.969,
+  "end": 26.024,
+  "f0": 689,
+  "f1": 781,
+  "line": 12
+ }
+]

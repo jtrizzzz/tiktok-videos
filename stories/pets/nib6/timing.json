@@ -1,0 +1,425 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 1.774,
+   "text": "The Staff gave me a present."
+  },
+  {
+   "scene": "",
+   "start": 2.114,
+   "end": 3.588,
+   "text": "It had a giant gold bow."
+  },
+  {
+   "scene": "",
+   "start": 3.928,
+   "end": 5.787,
+   "text": "I opened it with great dignity."
+  },
+  {
+   "scene": "",
+   "start": 6.127,
+   "end": 7.934,
+   "text": "Inside was a velvet cushion."
+  },
+  {
+   "scene": "",
+   "start": 8.274,
+   "end": 9.95,
+   "text": "Very soft. Very royal."
+  },
+  {
+   "scene": "",
+   "start": 10.25,
+   "end": 11.453,
+   "text": "Then I pushed it out."
+  },
+  {
+   "scene": "",
+   "start": 11.793,
+   "end": 13.33,
+   "text": "And climbed into the box."
+  },
+  {
+   "scene": "",
+   "start": 13.67,
+   "end": 15.632,
+   "text": "The Staff said, \"You prefer the box?\""
+  },
+  {
+   "scene": "",
+   "start": 15.972,
+   "end": 16.974,
+   "text": "I said nothing."
+  },
+  {
+   "scene": "",
+   "start": 17.274,
+   "end": 19.229,
+   "text": "A lord never explains himself."
+  },
+  {
+   "scene": "",
+   "start": 19.569,
+   "end": 21.131,
+   "text": "So she put the cushion in too."
+  },
+  {
+   "scene": "",
+   "start": 21.471,
+   "end": 22.729,
+   "text": "Now it is a palace."
+  },
+  {
+   "scene": "",
+   "start": 23.069,
+   "end": 24.424,
+   "text": "Merry Christmas to me."
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "Staff",
+   "t": 0.33,
+   "line": 0
+  },
+  {
+   "w": "gave",
+   "t": 0.73,
+   "line": 0
+  },
+  {
+   "w": "me",
+   "t": 1.02,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 1.19,
+   "line": 0
+  },
+  {
+   "w": "present.",
+   "t": 1.24,
+   "line": 0
+  },
+  {
+   "w": "It",
+   "t": 2.114,
+   "line": 1
+  },
+  {
+   "w": "had",
+   "t": 2.194,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "t": 2.374,
+   "line": 1
+  },
+  {
+   "w": "giant",
+   "t": 2.414,
+   "line": 1
+  },
+  {
+   "w": "gold",
+   "t": 2.844,
+   "line": 1
+  },
+  {
+   "w": "bow.",
+   "t": 3.154,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.928,
+   "line": 2
+  },
+  {
+   "w": "opened",
+   "t": 4.078,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "t": 4.438,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "t": 4.698,
+   "line": 2
+  },
+  {
+   "w": "great",
+   "t": 4.838,
+   "line": 2
+  },
+  {
+   "w": "dignity.",
+   "t": 5.158,
+   "line": 2
+  },
+  {
+   "w": "Inside",
+   "t": 6.127,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "t": 6.817,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "t": 6.957,
+   "line": 3
+  },
+  {
+   "w": "velvet",
+   "t": 7.007,
+   "line": 3
+  },
+  {
+   "w": "cushion.",
+   "t": 7.407,
+   "line": 3
+  },
+  {
+   "w": "Very",
+   "t": 8.274,
+   "line": 4
+  },
+  {
+   "w": "soft.",
+   "t": 8.554,
+   "line": 4
+  },
+  {
+   "w": "Very",
+   "t": 9.124,
+   "line": 4
+  },
+  {
+   "w": "royal.",
+   "t": 9.434,
+   "line": 4
+  },
+  {
+   "w": "Then",
+   "t": 10.25,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 10.45,
+   "line": 5
+  },
+  {
+   "w": "pushed",
+   "t": 10.59,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "t": 10.93,
+   "line": 5
+  },
+  {
+   "w": "out.",
+   "t": 11.04,
+   "line": 5
+  },
+  {
+   "w": "And",
+   "t": 11.793,
+   "line": 6
+  },
+  {
+   "w": "climbed",
+   "t": 11.933,
+   "line": 6
+  },
+  {
+   "w": "into",
+   "t": 12.393,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 12.733,
+   "line": 6
+  },
+  {
+   "w": "box.",
+   "t": 12.833,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "t": 13.67,
+   "line": 7
+  },
+  {
+   "w": "Staff",
+   "t": 13.73,
+   "line": 7
+  },
+  {
+   "w": "said,",
+   "t": 14.03,
+   "line": 7
+  },
+  {
+   "w": "\"You",
+   "t": 14.57,
+   "line": 7
+  },
+  {
+   "w": "prefer",
+   "t": 14.7,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 15.02,
+   "line": 7
+  },
+  {
+   "w": "box?\"",
+   "t": 15.12,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 15.972,
+   "line": 8
+  },
+  {
+   "w": "said",
+   "t": 16.082,
+   "line": 8
+  },
+  {
+   "w": "nothing.",
+   "t": 16.382,
+   "line": 8
+  },
+  {
+   "w": "A",
+   "t": 17.274,
+   "line": 9
+  },
+  {
+   "w": "lord",
+   "t": 17.324,
+   "line": 9
+  },
+  {
+   "w": "never",
+   "t": 17.704,
+   "line": 9
+  },
+  {
+   "w": "explains",
+   "t": 18.194,
+   "line": 9
+  },
+  {
+   "w": "himself.",
+   "t": 18.694,
+   "line": 9
+  },
+  {
+   "w": "So",
+   "t": 19.569,
+   "line": 10
+  },
+  {
+   "w": "she",
+   "t": 19.689,
+   "line": 10
+  },
+  {
+   "w": "put",
+   "t": 19.809,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 19.969,
+   "line": 10
+  },
+  {
+   "w": "cushion",
+   "t": 20.059,
+   "line": 10
+  },
+  {
+   "w": "in",
+   "t": 20.459,
+   "line": 10
+  },
+  {
+   "w": "too.",
+   "t": 20.669,
+   "line": 10
+  },
+  {
+   "w": "Now",
+   "t": 21.471,
+   "line": 11
+  },
+  {
+   "w": "it",
+   "t": 21.821,
+   "line": 11
+  },
+  {
+   "w": "is",
+   "t": 21.981,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "t": 22.101,
+   "line": 11
+  },
+  {
+   "w": "palace.",
+   "t": 22.161,
+   "line": 11
+  },
+  {
+   "w": "Merry",
+   "t": 23.069,
+   "line": 12
+  },
+  {
+   "w": "Christmas",
+   "t": 23.359,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 23.929,
+   "line": 12
+  },
+  {
+   "w": "me.",
+   "t": 24.049,
+   "line": 12
+  }
+ ],
+ "total": 26.024
+}
