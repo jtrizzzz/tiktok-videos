@@ -1,0 +1,7 @@
+done s03_slow_race.mp4 52 frames 3817 ms/f
+done s18_laces_drawer.mp4 69 frames 2833 ms/f
+[mp4 @ 0x557735568a80] Unable to re-open /home/claude/tiktok-videos/stories/episodes/ep18/scenes/tmp_s30_family.mp4 output file for shifting data
+[out#0/mp4 @ 0x5577355612c0] Error writing trailer: No such file or directory
+ffmpeg failed s30_family.mp4
+done s30_family.mp4 57 frames 3303 ms/f
+done s31_dev_ask.mp4 87 frames 2914 ms/f

@@ -1,0 +1,26 @@
+done s00_hook_tie.mp4 32 frames 4265 ms/f
+done s01_hook_zoom.mp4 38 frames 3887 ms/f
+done s04_tie_tight.mp4 67 frames 3234 ms/f
+done s06_beat_bus.mp4 44 frames 3643 ms/f
+done s18_laces_drawer.mp4 69 frames 3140 ms/f
+done s19_sad_alone.mp4 40 frames 3772 ms/f
+done s20_sis_letter.mp4 88 frames 3470 ms/f
+done s21_forgot.mp4 33 frames 2649 ms/f
+done s22_truck_leave.mp4 52 frames 2827 ms/f
+done s23_sis_cry.mp4 37 frames 2541 ms/f
+done s24_tie_again.mp4 78 frames 3230 ms/f
+done s25_run_catch.mp4 26 frames 3277 ms/f
+done s26_hand_letter.mp4 41 frames 4233 ms/f
+done s27_xmas_morning.mp4 74 frames 3523 ms/f
+done s28_shoes_gift.mp4 65 frames 2939 ms/f
+done s29_sis_zoom.mp4 63 frames 3330 ms/f
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at /home/claude/tiktok-videos/stories/render2.js:35:13 {
+  log: []
+}
+
+Node.js v22.24.0

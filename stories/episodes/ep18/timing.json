@@ -1,0 +1,1282 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.103,
+   "text": "What if tying your shoes made you faster than a car?"
+  },
+  {
+   "scene": "",
+   "start": 2.443,
+   "end": 4.919,
+   "text": "My name is Dev, and I was always the slowest kid in class."
+  },
+  {
+   "scene": "",
+   "start": 5.259,
+   "end": 7.156,
+   "text": "One morning, I tied my laces extra tight."
+  },
+  {
+   "scene": "",
+   "start": 7.496,
+   "end": 9.457,
+   "text": "Whoosh! I zoomed down the whole street in two seconds."
+  },
+  {
+   "scene": "",
+   "start": 9.797,
+   "end": 10.914,
+   "text": "I even beat the school bus."
+  },
+  {
+   "scene": "",
+   "start": 11.254,
+   "end": 13.199,
+   "text": "Soon, neighbors paid me five dollars a delivery."
+  },
+  {
+   "scene": "",
+   "start": 13.539,
+   "end": 15.682,
+   "text": "Forgotten lunches, lost homework, even hot pizza."
+  },
+  {
+   "scene": "",
+   "start": 16.022,
+   "end": 17.603,
+   "text": "In one month, I made three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 17.943,
+   "end": 19.159,
+   "text": "Everyone called me Zoom Kid."
+  },
+  {
+   "scene": "",
+   "start": 19.499,
+   "end": 20.814,
+   "text": "But then, I got way too fast."
+  },
+  {
+   "scene": "",
+   "start": 21.154,
+   "end": 23.674,
+   "text": "At sports day, I ran so fast I made a giant gust of wind."
+  },
+  {
+   "scene": "",
+   "start": 24.014,
+   "end": 25.778,
+   "text": "It blew away every hat and the whole bake sale."
+  },
+  {
+   "scene": "",
+   "start": 26.118,
+   "end": 27.711,
+   "text": "Even my teacher's papers went flying."
+  },
+  {
+   "scene": "",
+   "start": 28.051,
+   "end": 30.041,
+   "text": "So I hid my laces in a drawer and stopped running."
+  },
+  {
+   "scene": "",
+   "start": 30.381,
+   "end": 31.308,
+   "text": "No more Zoom Kid."
+  },
+  {
+   "scene": "",
+   "start": 31.708,
+   "end": 34.309,
+   "text": "Then on Christmas Eve, my little sister wrote her letter to Santa."
+  },
+  {
+   "scene": "",
+   "start": 34.649,
+   "end": 37.122,
+   "text": "But she forgot to mail it, and the last mail truck was leaving."
+  },
+  {
+   "scene": "",
+   "start": 37.462,
+   "end": 38.366,
+   "text": "She started to cry."
+  },
+  {
+   "scene": "",
+   "start": 38.706,
+   "end": 40.957,
+   "text": "So I got my laces and tied my shoes one more time."
+  },
+  {
+   "scene": "",
+   "start": 41.297,
+   "end": 43.208,
+   "text": "Whoosh! I caught the truck just before it drove away."
+  },
+  {
+   "scene": "",
+   "start": 43.548,
+   "end": 45.664,
+   "text": "On Christmas morning, she got exactly what she wished for."
+  },
+  {
+   "scene": "",
+   "start": 46.004,
+   "end": 47.822,
+   "text": "A brand new pair of running shoes, just like mine."
+  },
+  {
+   "scene": "",
+   "start": 48.162,
+   "end": 49.979,
+   "text": "And when she tied them, she zoomed right out the door!"
+  },
+  {
+   "scene": "",
+   "start": 50.279,
+   "end": 51.838,
+   "text": "I guess super speed runs in the family."
+  },
+  {
+   "scene": "",
+   "start": 52.178,
+   "end": 53.382,
+   "text": "What would you do with super speed?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "tying",
+   "t": 0.43,
+   "line": 0
+  },
+  {
+   "w": "your",
+   "t": 0.72,
+   "line": 0
+  },
+  {
+   "w": "shoes",
+   "t": 0.81,
+   "line": 0
+  },
+  {
+   "w": "made",
+   "t": 1.11,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.25,
+   "line": 0
+  },
+  {
+   "w": "faster",
+   "t": 1.32,
+   "line": 0
+  },
+  {
+   "w": "than",
+   "t": 1.63,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 1.74,
+   "line": 0
+  },
+  {
+   "w": "car?",
+   "t": 1.78,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.443,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.523,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.703,
+   "line": 1
+  },
+  {
+   "w": "Dev,",
+   "t": 2.823,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.233,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.353,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.383,
+   "line": 1
+  },
+  {
+   "w": "always",
+   "t": 3.493,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 3.793,
+   "line": 1
+  },
+  {
+   "w": "slowest",
+   "t": 3.863,
+   "line": 1
+  },
+  {
+   "w": "kid",
+   "t": 4.273,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "t": 4.443,
+   "line": 1
+  },
+  {
+   "w": "class.",
+   "t": 4.533,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.259,
+   "line": 2
+  },
+  {
+   "w": "morning,",
+   "t": 5.389,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.699,
+   "line": 2
+  },
+  {
+   "w": "tied",
+   "t": 5.819,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.069,
+   "line": 2
+  },
+  {
+   "w": "laces",
+   "t": 6.199,
+   "line": 2
+  },
+  {
+   "w": "extra",
+   "t": 6.549,
+   "line": 2
+  },
+  {
+   "w": "tight.",
+   "t": 6.839,
+   "line": 2
+  },
+  {
+   "w": "Whoosh!",
+   "t": 7.496,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 7.756,
+   "line": 3
+  },
+  {
+   "w": "zoomed",
+   "t": 7.896,
+   "line": 3
+  },
+  {
+   "w": "down",
+   "t": 8.176,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.336,
+   "line": 3
+  },
+  {
+   "w": "whole",
+   "t": 8.396,
+   "line": 3
+  },
+  {
+   "w": "street",
+   "t": 8.556,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "t": 8.796,
+   "line": 3
+  },
+  {
+   "w": "two",
+   "t": 8.886,
+   "line": 3
+  },
+  {
+   "w": "seconds.",
+   "t": 9.046,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 9.797,
+   "line": 4
+  },
+  {
+   "w": "even",
+   "t": 9.867,
+   "line": 4
+  },
+  {
+   "w": "beat",
+   "t": 10.107,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 10.267,
+   "line": 4
+  },
+  {
+   "w": "school",
+   "t": 10.337,
+   "line": 4
+  },
+  {
+   "w": "bus.",
+   "t": 10.587,
+   "line": 4
+  },
+  {
+   "w": "Soon,",
+   "t": 11.254,
+   "line": 5
+  },
+  {
+   "w": "neighbors",
+   "t": 11.564,
+   "line": 5
+  },
+  {
+   "w": "paid",
+   "t": 11.894,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "t": 12.094,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 12.184,
+   "line": 5
+  },
+  {
+   "w": "dollars",
+   "t": 12.454,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "t": 12.764,
+   "line": 5
+  },
+  {
+   "w": "delivery.",
+   "t": 12.794,
+   "line": 5
+  },
+  {
+   "w": "Forgotten",
+   "t": 13.539,
+   "line": 6
+  },
+  {
+   "w": "lunches,",
+   "t": 13.889,
+   "line": 6
+  },
+  {
+   "w": "lost",
+   "t": 14.319,
+   "line": 6
+  },
+  {
+   "w": "homework,",
+   "t": 14.579,
+   "line": 6
+  },
+  {
+   "w": "even",
+   "t": 14.919,
+   "line": 6
+  },
+  {
+   "w": "hot",
+   "t": 15.109,
+   "line": 6
+  },
+  {
+   "w": "pizza.",
+   "t": 15.319,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 16.022,
+   "line": 7
+  },
+  {
+   "w": "one",
+   "t": 16.102,
+   "line": 7
+  },
+  {
+   "w": "month,",
+   "t": 16.232,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.432,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 16.562,
+   "line": 7
+  },
+  {
+   "w": "three",
+   "t": 16.732,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 16.932,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 17.182,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 17.943,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 18.293,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 18.493,
+   "line": 8
+  },
+  {
+   "w": "Zoom",
+   "t": 18.593,
+   "line": 8
+  },
+  {
+   "w": "Kid.",
+   "t": 18.843,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "t": 19.499,
+   "line": 9
+  },
+  {
+   "w": "then,",
+   "t": 19.589,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 19.779,
+   "line": 9
+  },
+  {
+   "w": "got",
+   "t": 19.869,
+   "line": 9
+  },
+  {
+   "w": "way",
+   "t": 20.069,
+   "line": 9
+  },
+  {
+   "w": "too",
+   "t": 20.229,
+   "line": 9
+  },
+  {
+   "w": "fast.",
+   "t": 20.399,
+   "line": 9
+  },
+  {
+   "w": "At",
+   "t": 21.154,
+   "line": 10
+  },
+  {
+   "w": "sports",
+   "t": 21.214,
+   "line": 10
+  },
+  {
+   "w": "day,",
+   "t": 21.494,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 21.714,
+   "line": 10
+  },
+  {
+   "w": "ran",
+   "t": 21.824,
+   "line": 10
+  },
+  {
+   "w": "so",
+   "t": 22.034,
+   "line": 10
+  },
+  {
+   "w": "fast",
+   "t": 22.214,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 22.534,
+   "line": 10
+  },
+  {
+   "w": "made",
+   "t": 22.604,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 22.724,
+   "line": 10
+  },
+  {
+   "w": "giant",
+   "t": 22.764,
+   "line": 10
+  },
+  {
+   "w": "gust",
+   "t": 23.084,
+   "line": 10
+  },
+  {
+   "w": "of",
+   "t": 23.284,
+   "line": 10
+  },
+  {
+   "w": "wind.",
+   "t": 23.364,
+   "line": 10
+  },
+  {
+   "w": "It",
+   "t": 24.014,
+   "line": 11
+  },
+  {
+   "w": "blew",
+   "t": 24.084,
+   "line": 11
+  },
+  {
+   "w": "away",
+   "t": 24.224,
+   "line": 11
+  },
+  {
+   "w": "every",
+   "t": 24.444,
+   "line": 11
+  },
+  {
+   "w": "hat",
+   "t": 24.674,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 24.934,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 25.024,
+   "line": 11
+  },
+  {
+   "w": "whole",
+   "t": 25.084,
+   "line": 11
+  },
+  {
+   "w": "bake",
+   "t": 25.294,
+   "line": 11
+  },
+  {
+   "w": "sale.",
+   "t": 25.474,
+   "line": 11
+  },
+  {
+   "w": "Even",
+   "t": 26.118,
+   "line": 12
+  },
+  {
+   "w": "my",
+   "t": 26.258,
+   "line": 12
+  },
+  {
+   "w": "teacher's",
+   "t": 26.378,
+   "line": 12
+  },
+  {
+   "w": "papers",
+   "t": 26.738,
+   "line": 12
+  },
+  {
+   "w": "went",
+   "t": 27.118,
+   "line": 12
+  },
+  {
+   "w": "flying.",
+   "t": 27.268,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 28.051,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 28.151,
+   "line": 13
+  },
+  {
+   "w": "hid",
+   "t": 28.251,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 28.401,
+   "line": 13
+  },
+  {
+   "w": "laces",
+   "t": 28.551,
+   "line": 13
+  },
+  {
+   "w": "in",
+   "t": 28.901,
+   "line": 13
+  },
+  {
+   "w": "a",
+   "t": 28.971,
+   "line": 13
+  },
+  {
+   "w": "drawer",
+   "t": 29.011,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 29.361,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 29.461,
+   "line": 13
+  },
+  {
+   "w": "running.",
+   "t": 29.741,
+   "line": 13
+  },
+  {
+   "w": "No",
+   "t": 30.381,
+   "line": 14
+  },
+  {
+   "w": "more",
+   "t": 30.521,
+   "line": 14
+  },
+  {
+   "w": "Zoom",
+   "t": 30.701,
+   "line": 14
+  },
+  {
+   "w": "Kid.",
+   "t": 30.981,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 31.708,
+   "line": 15
+  },
+  {
+   "w": "on",
+   "t": 31.798,
+   "line": 15
+  },
+  {
+   "w": "Christmas",
+   "t": 31.918,
+   "line": 15
+  },
+  {
+   "w": "Eve,",
+   "t": 32.268,
+   "line": 15
+  },
+  {
+   "w": "my",
+   "t": 32.768,
+   "line": 15
+  },
+  {
+   "w": "little",
+   "t": 32.878,
+   "line": 15
+  },
+  {
+   "w": "sister",
+   "t": 33.038,
+   "line": 15
+  },
+  {
+   "w": "wrote",
+   "t": 33.358,
+   "line": 15
+  },
+  {
+   "w": "her",
+   "t": 33.518,
+   "line": 15
+  },
+  {
+   "w": "letter",
+   "t": 33.578,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 33.818,
+   "line": 15
+  },
+  {
+   "w": "Santa.",
+   "t": 33.908,
+   "line": 15
+  },
+  {
+   "w": "But",
+   "t": 34.649,
+   "line": 16
+  },
+  {
+   "w": "she",
+   "t": 34.739,
+   "line": 16
+  },
+  {
+   "w": "forgot",
+   "t": 34.799,
+   "line": 16
+  },
+  {
+   "w": "to",
+   "t": 35.049,
+   "line": 16
+  },
+  {
+   "w": "mail",
+   "t": 35.129,
+   "line": 16
+  },
+  {
+   "w": "it,",
+   "t": 35.389,
+   "line": 16
+  },
+  {
+   "w": "and",
+   "t": 35.709,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 35.829,
+   "line": 16
+  },
+  {
+   "w": "last",
+   "t": 35.889,
+   "line": 16
+  },
+  {
+   "w": "mail",
+   "t": 36.179,
+   "line": 16
+  },
+  {
+   "w": "truck",
+   "t": 36.409,
+   "line": 16
+  },
+  {
+   "w": "was",
+   "t": 36.649,
+   "line": 16
+  },
+  {
+   "w": "leaving.",
+   "t": 36.779,
+   "line": 16
+  },
+  {
+   "w": "She",
+   "t": 37.462,
+   "line": 17
+  },
+  {
+   "w": "started",
+   "t": 37.592,
+   "line": 17
+  },
+  {
+   "w": "to",
+   "t": 37.872,
+   "line": 17
+  },
+  {
+   "w": "cry.",
+   "t": 37.942,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 38.706,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 38.796,
+   "line": 18
+  },
+  {
+   "w": "got",
+   "t": 38.856,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 39.016,
+   "line": 18
+  },
+  {
+   "w": "laces",
+   "t": 39.136,
+   "line": 18
+  },
+  {
+   "w": "and",
+   "t": 39.656,
+   "line": 18
+  },
+  {
+   "w": "tied",
+   "t": 39.766,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 39.966,
+   "line": 18
+  },
+  {
+   "w": "shoes",
+   "t": 40.086,
+   "line": 18
+  },
+  {
+   "w": "one",
+   "t": 40.386,
+   "line": 18
+  },
+  {
+   "w": "more",
+   "t": 40.496,
+   "line": 18
+  },
+  {
+   "w": "time.",
+   "t": 40.616,
+   "line": 18
+  },
+  {
+   "w": "Whoosh!",
+   "t": 41.297,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 41.567,
+   "line": 19
+  },
+  {
+   "w": "caught",
+   "t": 41.687,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 41.847,
+   "line": 19
+  },
+  {
+   "w": "truck",
+   "t": 41.907,
+   "line": 19
+  },
+  {
+   "w": "just",
+   "t": 42.137,
+   "line": 19
+  },
+  {
+   "w": "before",
+   "t": 42.337,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 42.557,
+   "line": 19
+  },
+  {
+   "w": "drove",
+   "t": 42.617,
+   "line": 19
+  },
+  {
+   "w": "away.",
+   "t": 42.847,
+   "line": 19
+  },
+  {
+   "w": "On",
+   "t": 43.548,
+   "line": 20
+  },
+  {
+   "w": "Christmas",
+   "t": 43.638,
+   "line": 20
+  },
+  {
+   "w": "morning,",
+   "t": 43.948,
+   "line": 20
+  },
+  {
+   "w": "she",
+   "t": 44.388,
+   "line": 20
+  },
+  {
+   "w": "got",
+   "t": 44.488,
+   "line": 20
+  },
+  {
+   "w": "exactly",
+   "t": 44.588,
+   "line": 20
+  },
+  {
+   "w": "what",
+   "t": 45.008,
+   "line": 20
+  },
+  {
+   "w": "she",
+   "t": 45.128,
+   "line": 20
+  },
+  {
+   "w": "wished",
+   "t": 45.208,
+   "line": 20
+  },
+  {
+   "w": "for.",
+   "t": 45.418,
+   "line": 20
+  },
+  {
+   "w": "A",
+   "t": 46.004,
+   "line": 21
+  },
+  {
+   "w": "brand",
+   "t": 46.044,
+   "line": 21
+  },
+  {
+   "w": "new",
+   "t": 46.304,
+   "line": 21
+  },
+  {
+   "w": "pair",
+   "t": 46.394,
+   "line": 21
+  },
+  {
+   "w": "of",
+   "t": 46.584,
+   "line": 21
+  },
+  {
+   "w": "running",
+   "t": 46.654,
+   "line": 21
+  },
+  {
+   "w": "shoes,",
+   "t": 46.844,
+   "line": 21
+  },
+  {
+   "w": "just",
+   "t": 47.194,
+   "line": 21
+  },
+  {
+   "w": "like",
+   "t": 47.364,
+   "line": 21
+  },
+  {
+   "w": "mine.",
+   "t": 47.494,
+   "line": 21
+  },
+  {
+   "w": "And",
+   "t": 48.192,
+   "line": 22
+  },
+  {
+   "w": "when",
+   "t": 48.312,
+   "line": 22
+  },
+  {
+   "w": "she",
+   "t": 48.433,
+   "line": 22
+  },
+  {
+   "w": "tied",
+   "t": 48.554,
+   "line": 22
+  },
+  {
+   "w": "them,",
+   "t": 48.674,
+   "line": 22
+  },
+  {
+   "w": "she",
+   "t": 48.94,
+   "line": 22
+  },
+  {
+   "w": "zoomed",
+   "t": 49.06,
+   "line": 22
+  },
+  {
+   "w": "right",
+   "t": 49.302,
+   "line": 22
+  },
+  {
+   "w": "out",
+   "t": 49.422,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 49.543,
+   "line": 22
+  },
+  {
+   "w": "door!",
+   "t": 49.664,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 50.279,
+   "line": 23
+  },
+  {
+   "w": "guess",
+   "t": 50.319,
+   "line": 23
+  },
+  {
+   "w": "super",
+   "t": 50.489,
+   "line": 23
+  },
+  {
+   "w": "speed",
+   "t": 50.709,
+   "line": 23
+  },
+  {
+   "w": "runs",
+   "t": 51.059,
+   "line": 23
+  },
+  {
+   "w": "in",
+   "t": 51.329,
+   "line": 23
+  },
+  {
+   "w": "the",
+   "t": 51.389,
+   "line": 23
+  },
+  {
+   "w": "family.",
+   "t": 51.459,
+   "line": 23
+  },
+  {
+   "w": "What",
+   "t": 52.178,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 52.268,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 52.368,
+   "line": 24
+  },
+  {
+   "w": "do",
+   "t": 52.438,
+   "line": 24
+  },
+  {
+   "w": "with",
+   "t": 52.578,
+   "line": 24
+  },
+  {
+   "w": "super",
+   "t": 52.678,
+   "line": 24
+  },
+  {
+   "w": "speed?",
+   "t": 52.968,
+   "line": 24
+  }
+ ],
+ "total": 54.982
+}
