@@ -1,0 +1,1262 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.043,
+   "text": "What if everything you drew with chalk came to life?"
+  },
+  {
+   "scene": "",
+   "start": 2.383,
+   "end": 4.903,
+   "text": "My name is Ivy, and all I had was one old box of chalk."
+  },
+  {
+   "scene": "",
+   "start": 5.243,
+   "end": 7.19,
+   "text": "One day, I drew a red balloon on the sidewalk."
+  },
+  {
+   "scene": "",
+   "start": 7.53,
+   "end": 8.88,
+   "text": "Pop! It floated right off the ground."
+  },
+  {
+   "scene": "",
+   "start": 9.22,
+   "end": 11.674,
+   "text": "Then I drew an ice cream cone, and it tasted like strawberry."
+  },
+  {
+   "scene": "",
+   "start": 12.014,
+   "end": 13.863,
+   "text": "Soon, neighbors paid me five dollars a drawing."
+  },
+  {
+   "scene": "",
+   "start": 14.203,
+   "end": 16.051,
+   "text": "I drew them shady trees and bright flower beds."
+  },
+  {
+   "scene": "",
+   "start": 16.391,
+   "end": 18.039,
+   "text": "In two months, I made four hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 18.379,
+   "end": 19.707,
+   "text": "Everyone called me the Chalk Queen."
+  },
+  {
+   "scene": "",
+   "start": 20.047,
+   "end": 22.058,
+   "text": "But then, I started doodling without even thinking."
+  },
+  {
+   "scene": "",
+   "start": 22.398,
+   "end": 24.632,
+   "text": "In math class, I doodled a rain cloud on the chalkboard."
+  },
+  {
+   "scene": "",
+   "start": 24.972,
+   "end": 26.657,
+   "text": "It floated out and rained on the whole class."
+  },
+  {
+   "scene": "",
+   "start": 26.997,
+   "end": 28.55,
+   "text": "Everyone got soaked, even my teacher."
+  },
+  {
+   "scene": "",
+   "start": 28.89,
+   "end": 30.858,
+   "text": "So I locked my chalk in a box and stopped drawing."
+  },
+  {
+   "scene": "",
+   "start": 31.198,
+   "end": 32.186,
+   "text": "No more Chalk Queen."
+  },
+  {
+   "scene": "",
+   "start": 32.586,
+   "end": 35.075,
+   "text": "Then on Christmas Eve, I went to help at the town toy drive."
+  },
+  {
+   "scene": "",
+   "start": 35.415,
+   "end": 36.637,
+   "text": "But the toy truck never came."
+  },
+  {
+   "scene": "",
+   "start": 36.977,
+   "end": 38.745,
+   "text": "Every kid in line was going home with nothing."
+  },
+  {
+   "scene": "",
+   "start": 39.085,
+   "end": 40.979,
+   "text": "So I ran home and grabbed my old chalk box."
+  },
+  {
+   "scene": "",
+   "start": 41.319,
+   "end": 42.953,
+   "text": "And I drew the biggest pile of presents ever."
+  },
+  {
+   "scene": "",
+   "start": 43.293,
+   "end": 44.739,
+   "text": "One for every single kid in line!"
+  },
+  {
+   "scene": "",
+   "start": 45.079,
+   "end": 47.0,
+   "text": "Their faces lit up brighter than the Christmas lights."
+  },
+  {
+   "scene": "",
+   "start": 47.3,
+   "end": 49.219,
+   "text": "That night, I used up my very last piece of chalk."
+  },
+  {
+   "scene": "",
+   "start": 49.559,
+   "end": 50.938,
+   "text": "And it was the best thing I ever drew."
+  },
+  {
+   "scene": "",
+   "start": 51.278,
+   "end": 52.214,
+   "text": "What would you draw first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.35,
+   "line": 0
+  },
+  {
+   "w": "everything",
+   "t": 0.42,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.83,
+   "line": 0
+  },
+  {
+   "w": "drew",
+   "t": 0.91,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "t": 1.06,
+   "line": 0
+  },
+  {
+   "w": "chalk",
+   "t": 1.18,
+   "line": 0
+  },
+  {
+   "w": "came",
+   "t": 1.46,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "t": 1.61,
+   "line": 0
+  },
+  {
+   "w": "life?",
+   "t": 1.69,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.383,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.463,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.653,
+   "line": 1
+  },
+  {
+   "w": "Ivy,",
+   "t": 2.783,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.143,
+   "line": 1
+  },
+  {
+   "w": "all",
+   "t": 3.393,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.513,
+   "line": 1
+  },
+  {
+   "w": "had",
+   "t": 3.593,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "t": 3.733,
+   "line": 1
+  },
+  {
+   "w": "one",
+   "t": 3.863,
+   "line": 1
+  },
+  {
+   "w": "old",
+   "t": 4.053,
+   "line": 1
+  },
+  {
+   "w": "box",
+   "t": 4.193,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "t": 4.493,
+   "line": 1
+  },
+  {
+   "w": "chalk.",
+   "t": 4.553,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.243,
+   "line": 2
+  },
+  {
+   "w": "day,",
+   "t": 5.393,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.603,
+   "line": 2
+  },
+  {
+   "w": "drew",
+   "t": 5.723,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 5.903,
+   "line": 2
+  },
+  {
+   "w": "red",
+   "t": 5.963,
+   "line": 2
+  },
+  {
+   "w": "balloon",
+   "t": 6.183,
+   "line": 2
+  },
+  {
+   "w": "on",
+   "t": 6.503,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.593,
+   "line": 2
+  },
+  {
+   "w": "sidewalk.",
+   "t": 6.653,
+   "line": 2
+  },
+  {
+   "w": "Pop!",
+   "t": 7.53,
+   "line": 3
+  },
+  {
+   "w": "It",
+   "t": 7.77,
+   "line": 3
+  },
+  {
+   "w": "floated",
+   "t": 7.85,
+   "line": 3
+  },
+  {
+   "w": "right",
+   "t": 8.14,
+   "line": 3
+  },
+  {
+   "w": "off",
+   "t": 8.33,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.41,
+   "line": 3
+  },
+  {
+   "w": "ground.",
+   "t": 8.49,
+   "line": 3
+  },
+  {
+   "w": "Then",
+   "t": 9.22,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 9.31,
+   "line": 4
+  },
+  {
+   "w": "drew",
+   "t": 9.4,
+   "line": 4
+  },
+  {
+   "w": "an",
+   "t": 9.57,
+   "line": 4
+  },
+  {
+   "w": "ice",
+   "t": 9.66,
+   "line": 4
+  },
+  {
+   "w": "cream",
+   "t": 9.87,
+   "line": 4
+  },
+  {
+   "w": "cone,",
+   "t": 10.12,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 10.61,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "t": 10.72,
+   "line": 4
+  },
+  {
+   "w": "tasted",
+   "t": 10.78,
+   "line": 4
+  },
+  {
+   "w": "like",
+   "t": 11.09,
+   "line": 4
+  },
+  {
+   "w": "strawberry.",
+   "t": 11.22,
+   "line": 4
+  },
+  {
+   "w": "Soon,",
+   "t": 12.014,
+   "line": 5
+  },
+  {
+   "w": "neighbors",
+   "t": 12.324,
+   "line": 5
+  },
+  {
+   "w": "paid",
+   "t": 12.654,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "t": 12.854,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "t": 12.944,
+   "line": 5
+  },
+  {
+   "w": "dollars",
+   "t": 13.184,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "t": 13.474,
+   "line": 5
+  },
+  {
+   "w": "drawing.",
+   "t": 13.514,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 14.203,
+   "line": 6
+  },
+  {
+   "w": "drew",
+   "t": 14.253,
+   "line": 6
+  },
+  {
+   "w": "them",
+   "t": 14.383,
+   "line": 6
+  },
+  {
+   "w": "shady",
+   "t": 14.493,
+   "line": 6
+  },
+  {
+   "w": "trees",
+   "t": 14.763,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "t": 15.123,
+   "line": 6
+  },
+  {
+   "w": "bright",
+   "t": 15.223,
+   "line": 6
+  },
+  {
+   "w": "flower",
+   "t": 15.453,
+   "line": 6
+  },
+  {
+   "w": "beds.",
+   "t": 15.723,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 16.391,
+   "line": 7
+  },
+  {
+   "w": "two",
+   "t": 16.471,
+   "line": 7
+  },
+  {
+   "w": "months,",
+   "t": 16.621,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.921,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 17.051,
+   "line": 7
+  },
+  {
+   "w": "four",
+   "t": 17.211,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 17.401,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 17.621,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 18.379,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 18.739,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 18.939,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 19.019,
+   "line": 8
+  },
+  {
+   "w": "Chalk",
+   "t": 19.079,
+   "line": 8
+  },
+  {
+   "w": "Queen.",
+   "t": 19.359,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "t": 20.077,
+   "line": 9
+  },
+  {
+   "w": "then,",
+   "t": 20.202,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 20.478,
+   "line": 9
+  },
+  {
+   "w": "started",
+   "t": 20.603,
+   "line": 9
+  },
+  {
+   "w": "doodling",
+   "t": 20.854,
+   "line": 9
+  },
+  {
+   "w": "without",
+   "t": 21.105,
+   "line": 9
+  },
+  {
+   "w": "even",
+   "t": 21.356,
+   "line": 9
+  },
+  {
+   "w": "thinking.",
+   "t": 21.607,
+   "line": 9
+  },
+  {
+   "w": "In",
+   "t": 22.428,
+   "line": 10
+  },
+  {
+   "w": "math",
+   "t": 22.568,
+   "line": 10
+  },
+  {
+   "w": "class,",
+   "t": 22.708,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 23.016,
+   "line": 10
+  },
+  {
+   "w": "doodled",
+   "t": 23.156,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 23.435,
+   "line": 10
+  },
+  {
+   "w": "rain",
+   "t": 23.575,
+   "line": 10
+  },
+  {
+   "w": "cloud",
+   "t": 23.715,
+   "line": 10
+  },
+  {
+   "w": "on",
+   "t": 23.855,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 23.995,
+   "line": 10
+  },
+  {
+   "w": "chalkboard.",
+   "t": 24.135,
+   "line": 10
+  },
+  {
+   "w": "It",
+   "t": 24.972,
+   "line": 11
+  },
+  {
+   "w": "floated",
+   "t": 25.042,
+   "line": 11
+  },
+  {
+   "w": "out",
+   "t": 25.292,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 25.502,
+   "line": 11
+  },
+  {
+   "w": "rained",
+   "t": 25.612,
+   "line": 11
+  },
+  {
+   "w": "on",
+   "t": 25.932,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 26.022,
+   "line": 11
+  },
+  {
+   "w": "whole",
+   "t": 26.082,
+   "line": 11
+  },
+  {
+   "w": "class.",
+   "t": 26.262,
+   "line": 11
+  },
+  {
+   "w": "Everyone",
+   "t": 26.997,
+   "line": 12
+  },
+  {
+   "w": "got",
+   "t": 27.277,
+   "line": 12
+  },
+  {
+   "w": "soaked,",
+   "t": 27.447,
+   "line": 12
+  },
+  {
+   "w": "even",
+   "t": 27.787,
+   "line": 12
+  },
+  {
+   "w": "my",
+   "t": 28.007,
+   "line": 12
+  },
+  {
+   "w": "teacher.",
+   "t": 28.127,
+   "line": 12
+  },
+  {
+   "w": "So",
+   "t": 28.89,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 28.98,
+   "line": 13
+  },
+  {
+   "w": "locked",
+   "t": 29.08,
+   "line": 13
+  },
+  {
+   "w": "my",
+   "t": 29.34,
+   "line": 13
+  },
+  {
+   "w": "chalk",
+   "t": 29.46,
+   "line": 13
+  },
+  {
+   "w": "in",
+   "t": 29.73,
+   "line": 13
+  },
+  {
+   "w": "a",
+   "t": 29.79,
+   "line": 13
+  },
+  {
+   "w": "box",
+   "t": 29.82,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 30.13,
+   "line": 13
+  },
+  {
+   "w": "stopped",
+   "t": 30.22,
+   "line": 13
+  },
+  {
+   "w": "drawing.",
+   "t": 30.47,
+   "line": 13
+  },
+  {
+   "w": "No",
+   "t": 31.198,
+   "line": 14
+  },
+  {
+   "w": "more",
+   "t": 31.338,
+   "line": 14
+  },
+  {
+   "w": "Chalk",
+   "t": 31.498,
+   "line": 14
+  },
+  {
+   "w": "Queen.",
+   "t": 31.778,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 32.586,
+   "line": 15
+  },
+  {
+   "w": "on",
+   "t": 32.676,
+   "line": 15
+  },
+  {
+   "w": "Christmas",
+   "t": 32.786,
+   "line": 15
+  },
+  {
+   "w": "Eve,",
+   "t": 33.146,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 33.636,
+   "line": 15
+  },
+  {
+   "w": "went",
+   "t": 33.706,
+   "line": 15
+  },
+  {
+   "w": "to",
+   "t": 33.836,
+   "line": 15
+  },
+  {
+   "w": "help",
+   "t": 33.896,
+   "line": 15
+  },
+  {
+   "w": "at",
+   "t": 34.076,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 34.136,
+   "line": 15
+  },
+  {
+   "w": "town",
+   "t": 34.196,
+   "line": 15
+  },
+  {
+   "w": "toy",
+   "t": 34.486,
+   "line": 15
+  },
+  {
+   "w": "drive.",
+   "t": 34.696,
+   "line": 15
+  },
+  {
+   "w": "But",
+   "t": 35.415,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 35.565,
+   "line": 16
+  },
+  {
+   "w": "toy",
+   "t": 35.625,
+   "line": 16
+  },
+  {
+   "w": "truck",
+   "t": 35.785,
+   "line": 16
+  },
+  {
+   "w": "never",
+   "t": 36.025,
+   "line": 16
+  },
+  {
+   "w": "came.",
+   "t": 36.265,
+   "line": 16
+  },
+  {
+   "w": "Every",
+   "t": 36.977,
+   "line": 17
+  },
+  {
+   "w": "kid",
+   "t": 37.147,
+   "line": 17
+  },
+  {
+   "w": "in",
+   "t": 37.337,
+   "line": 17
+  },
+  {
+   "w": "line",
+   "t": 37.427,
+   "line": 17
+  },
+  {
+   "w": "was",
+   "t": 37.697,
+   "line": 17
+  },
+  {
+   "w": "going",
+   "t": 37.807,
+   "line": 17
+  },
+  {
+   "w": "home",
+   "t": 38.057,
+   "line": 17
+  },
+  {
+   "w": "with",
+   "t": 38.307,
+   "line": 17
+  },
+  {
+   "w": "nothing.",
+   "t": 38.417,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 39.085,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 39.175,
+   "line": 18
+  },
+  {
+   "w": "ran",
+   "t": 39.245,
+   "line": 18
+  },
+  {
+   "w": "home",
+   "t": 39.445,
+   "line": 18
+  },
+  {
+   "w": "and",
+   "t": 39.705,
+   "line": 18
+  },
+  {
+   "w": "grabbed",
+   "t": 39.825,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 40.115,
+   "line": 18
+  },
+  {
+   "w": "old",
+   "t": 40.255,
+   "line": 18
+  },
+  {
+   "w": "chalk",
+   "t": 40.385,
+   "line": 18
+  },
+  {
+   "w": "box.",
+   "t": 40.625,
+   "line": 18
+  },
+  {
+   "w": "And",
+   "t": 41.319,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 41.409,
+   "line": 19
+  },
+  {
+   "w": "drew",
+   "t": 41.479,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 41.629,
+   "line": 19
+  },
+  {
+   "w": "biggest",
+   "t": 41.739,
+   "line": 19
+  },
+  {
+   "w": "pile",
+   "t": 42.019,
+   "line": 19
+  },
+  {
+   "w": "of",
+   "t": 42.289,
+   "line": 19
+  },
+  {
+   "w": "presents",
+   "t": 42.349,
+   "line": 19
+  },
+  {
+   "w": "ever.",
+   "t": 42.679,
+   "line": 19
+  },
+  {
+   "w": "One",
+   "t": 43.293,
+   "line": 20
+  },
+  {
+   "w": "for",
+   "t": 43.483,
+   "line": 20
+  },
+  {
+   "w": "every",
+   "t": 43.623,
+   "line": 20
+  },
+  {
+   "w": "single",
+   "t": 43.853,
+   "line": 20
+  },
+  {
+   "w": "kid",
+   "t": 44.133,
+   "line": 20
+  },
+  {
+   "w": "in",
+   "t": 44.313,
+   "line": 20
+  },
+  {
+   "w": "line!",
+   "t": 44.403,
+   "line": 20
+  },
+  {
+   "w": "Their",
+   "t": 45.079,
+   "line": 21
+  },
+  {
+   "w": "faces",
+   "t": 45.169,
+   "line": 21
+  },
+  {
+   "w": "lit",
+   "t": 45.559,
+   "line": 21
+  },
+  {
+   "w": "up",
+   "t": 45.699,
+   "line": 21
+  },
+  {
+   "w": "brighter",
+   "t": 45.819,
+   "line": 21
+  },
+  {
+   "w": "than",
+   "t": 46.189,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 46.289,
+   "line": 21
+  },
+  {
+   "w": "Christmas",
+   "t": 46.349,
+   "line": 21
+  },
+  {
+   "w": "lights.",
+   "t": 46.689,
+   "line": 21
+  },
+  {
+   "w": "That",
+   "t": 47.3,
+   "line": 22
+  },
+  {
+   "w": "night,",
+   "t": 47.4,
+   "line": 22
+  },
+  {
+   "w": "I",
+   "t": 47.63,
+   "line": 22
+  },
+  {
+   "w": "used",
+   "t": 47.71,
+   "line": 22
+  },
+  {
+   "w": "up",
+   "t": 47.93,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 48.01,
+   "line": 22
+  },
+  {
+   "w": "very",
+   "t": 48.14,
+   "line": 22
+  },
+  {
+   "w": "last",
+   "t": 48.36,
+   "line": 22
+  },
+  {
+   "w": "piece",
+   "t": 48.61,
+   "line": 22
+  },
+  {
+   "w": "of",
+   "t": 48.82,
+   "line": 22
+  },
+  {
+   "w": "chalk.",
+   "t": 48.89,
+   "line": 22
+  },
+  {
+   "w": "And",
+   "t": 49.559,
+   "line": 23
+  },
+  {
+   "w": "it",
+   "t": 49.649,
+   "line": 23
+  },
+  {
+   "w": "was",
+   "t": 49.709,
+   "line": 23
+  },
+  {
+   "w": "the",
+   "t": 49.799,
+   "line": 23
+  },
+  {
+   "w": "best",
+   "t": 49.899,
+   "line": 23
+  },
+  {
+   "w": "thing",
+   "t": 50.149,
+   "line": 23
+  },
+  {
+   "w": "I",
+   "t": 50.319,
+   "line": 23
+  },
+  {
+   "w": "ever",
+   "t": 50.399,
+   "line": 23
+  },
+  {
+   "w": "drew.",
+   "t": 50.629,
+   "line": 23
+  },
+  {
+   "w": "What",
+   "t": 51.278,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 51.378,
+   "line": 24
+  },
+  {
+   "w": "you",
+   "t": 51.478,
+   "line": 24
+  },
+  {
+   "w": "draw",
+   "t": 51.548,
+   "line": 24
+  },
+  {
+   "w": "first?",
+   "t": 51.778,
+   "line": 24
+  }
+ ],
+ "total": 53.814
+}

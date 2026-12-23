@@ -1,0 +1,21 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "boing", "word": "came", "gain": 0.4},
+  {"type": "boing", "word": "pop", "gain": 0.4},
+  {"type": "ding", "word": "strawberry", "gain": 0.4},
+  {"type": "ding", "word": "dollars", "shot": "pay_five", "gain": 0.4},
+  {"type": "boing", "word": "trees", "gain": 0.35},
+  {"type": "boing", "word": "flower", "gain": 0.35},
+  {"type": "ticks", "shot": "money_400"},
+  {"type": "ding", "word": "dollars", "shot": "money_400", "gain": 0.45},
+  {"type": "ding", "word": "queen", "shot": "chalk_queen", "gain": 0.45},
+  {"type": "boing", "word": "floated", "shot": "cloud_out", "gain": 0.3},
+  {"type": "buzzer", "word": "rained", "gain": 0.2},
+  {"type": "buzzer", "word": "soaked", "gain": 0.22},
+  {"type": "click", "word": "locked", "gain": 0.4},
+  {"type": "buzzer", "word": "never", "gain": 0.2},
+  {"type": "boing", "word": "biggest", "shot": "presents_pop", "gain": 0.45},
+  {"type": "ding", "word": "every", "shot": "presents_give", "gain": 0.45},
+  {"type": "ding", "word": "lit", "gain": 0.4},
+  {"type": "ding", "word": "best", "gain": 0.4}
+ ]}
