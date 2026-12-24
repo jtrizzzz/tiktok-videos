@@ -7,6 +7,8 @@ k = Kokoro('models/kokoro-v1.0.onnx', 'models/voices-v1.0.bin')
 STYLE = .7 * k.get_voice_style('am_adam') + .3 * k.get_voice_style('am_liam')
 lines = json.load(open(f'{ep}/script.json'))
 dec = Decoder(samprate=16000, bestpath=False)
+for _w, _ph in {'hummed': 'HH AH M D'}.items():  # words missing from the aligner dictionary
+    if dec.lookup_word(_w) is None: dec.add_word(_w, _ph, True)
 def norm(w): return re.sub(r"[^a-z']", '', w.lower())
 def syl(w):
     w = norm(w) or 'a'; return max(1, len(re.findall('[aeiouy]+', w)) - (1 if w.endswith('e') and len(w) > 3 else 0))

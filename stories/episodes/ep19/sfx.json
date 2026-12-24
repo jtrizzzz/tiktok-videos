@@ -1,0 +1,21 @@
+{"music_stop": "But then",
+ "events": [
+  {"type": "poof", "word": "invisible", "occ": 0, "gain": 0.3},
+  {"type": "buzzer", "word": "nobody", "occ": 0, "gain": 0.18},
+  {"type": "poof", "word": "poof", "gain": 0.3},
+  {"type": "boing", "word": "floated", "gain": 0.35},
+  {"type": "ding", "word": "back", "occ": 0, "gain": 0.35},
+  {"type": "ding", "word": "dollars", "shot": "pay_five", "gain": 0.4},
+  {"type": "poof", "word": "disappear", "gain": 0.3},
+  {"type": "ticks", "shot": "money_400"},
+  {"type": "ding", "word": "dollars", "shot": "money_400", "gain": 0.45},
+  {"type": "ding", "word": "magnificent", "gain": 0.45},
+  {"type": "poof", "word": "vanished", "shot": "class_vanish", "gain": 0.3},
+  {"type": "buzzer", "word": "absent", "gain": 0.2},
+  {"type": "click", "word": "zipped", "gain": 0.4},
+  {"type": "poof", "word": "hummed", "shot": "hum_again", "gain": 0.3},
+  {"type": "click", "word": "knocked", "gain": 0.45},
+  {"type": "ding", "word": "christmas", "shot": "gifts_card", "gain": 0.45},
+  {"type": "boing", "word": "song", "shot": "finn_hum", "gain": 0.4},
+  {"type": "ding", "word": "secret", "gain": 0.4}
+ ]}

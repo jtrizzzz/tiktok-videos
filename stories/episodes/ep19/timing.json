@@ -1,0 +1,1323 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.123,
+   "text": "What if every time you hummed, you turned invisible?"
+  },
+  {
+   "scene": "",
+   "start": 2.463,
+   "end": 4.768,
+   "text": "My name is Tess, and nobody at school ever noticed me."
+  },
+  {
+   "scene": "",
+   "start": 5.108,
+   "end": 6.934,
+   "text": "One night, I hummed a song while brushing my teeth."
+  },
+  {
+   "scene": "",
+   "start": 7.274,
+   "end": 9.495,
+   "text": "Poof! I vanished, and my toothbrush just floated in the air."
+  },
+  {
+   "scene": "",
+   "start": 9.835,
+   "end": 11.465,
+   "text": "When I stopped humming, I popped right back."
+  },
+  {
+   "scene": "",
+   "start": 11.805,
+   "end": 13.457,
+   "text": "So I started a magic show in my backyard."
+  },
+  {
+   "scene": "",
+   "start": 13.797,
+   "end": 15.762,
+   "text": "Kids paid five dollars to watch me disappear."
+  },
+  {
+   "scene": "",
+   "start": 16.102,
+   "end": 17.683,
+   "text": "In one month, I made four hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 18.023,
+   "end": 19.69,
+   "text": "Everyone called me Tess the Magnificent."
+  },
+  {
+   "scene": "",
+   "start": 20.03,
+   "end": 21.922,
+   "text": "But then, I started humming without even trying."
+  },
+  {
+   "scene": "",
+   "start": 22.262,
+   "end": 23.912,
+   "text": "During a spelling test, I hummed and vanished."
+  },
+  {
+   "scene": "",
+   "start": 24.252,
+   "end": 26.239,
+   "text": "My teacher marked me absent and called my mom."
+  },
+  {
+   "scene": "",
+   "start": 26.579,
+   "end": 27.907,
+   "text": "Mom searched the whole town for me."
+  },
+  {
+   "scene": "",
+   "start": 28.247,
+   "end": 29.806,
+   "text": "When I came back, she hugged me so tight."
+  },
+  {
+   "scene": "",
+   "start": 30.146,
+   "end": 31.63,
+   "text": "So I zipped my lips and stopped humming."
+  },
+  {
+   "scene": "",
+   "start": 31.97,
+   "end": 32.969,
+   "text": "No more magic shows."
+  },
+  {
+   "scene": "",
+   "start": 33.369,
+   "end": 35.984,
+   "text": "Then on Christmas Eve, I saw old Mister Finn sitting all alone."
+  },
+  {
+   "scene": "",
+   "start": 36.324,
+   "end": 38.116,
+   "text": "He told me nobody had visited him in years."
+  },
+  {
+   "scene": "",
+   "start": 38.456,
+   "end": 39.963,
+   "text": "So I hummed my song one more time."
+  },
+  {
+   "scene": "",
+   "start": 40.303,
+   "end": 43.095,
+   "text": "Invisible, I carried presents, cookies and a tiny tree to his door."
+  },
+  {
+   "scene": "",
+   "start": 43.435,
+   "end": 45.406,
+   "text": "I knocked, and when he opened the door, nobody was there."
+  },
+  {
+   "scene": "",
+   "start": 45.746,
+   "end": 47.751,
+   "text": "Just presents and a card that said Merry Christmas."
+  },
+  {
+   "scene": "",
+   "start": 48.091,
+   "end": 49.783,
+   "text": "He hugged the card and laughed like a little kid."
+  },
+  {
+   "scene": "",
+   "start": 50.123,
+   "end": 51.971,
+   "text": "Then he looked my way and hummed my exact song."
+  },
+  {
+   "scene": "",
+   "start": 52.271,
+   "end": 53.988,
+   "text": "I guess Mister Finn knew my secret all along."
+  },
+  {
+   "scene": "",
+   "start": 54.328,
+   "end": 55.949,
+   "text": "What would you do if you could turn invisible?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.63,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.87,
+   "line": 0
+  },
+  {
+   "w": "hummed,",
+   "t": 0.96,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.31,
+   "line": 0
+  },
+  {
+   "w": "turned",
+   "t": 1.4,
+   "line": 0
+  },
+  {
+   "w": "invisible?",
+   "t": 1.66,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.463,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.543,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.743,
+   "line": 1
+  },
+  {
+   "w": "Tess,",
+   "t": 2.853,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.333,
+   "line": 1
+  },
+  {
+   "w": "nobody",
+   "t": 3.453,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "t": 3.793,
+   "line": 1
+  },
+  {
+   "w": "school",
+   "t": 3.863,
+   "line": 1
+  },
+  {
+   "w": "ever",
+   "t": 4.133,
+   "line": 1
+  },
+  {
+   "w": "noticed",
+   "t": 4.313,
+   "line": 1
+  },
+  {
+   "w": "me.",
+   "t": 4.603,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "t": 5.108,
+   "line": 2
+  },
+  {
+   "w": "night,",
+   "t": 5.228,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.458,
+   "line": 2
+  },
+  {
+   "w": "hummed",
+   "t": 5.548,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 5.728,
+   "line": 2
+  },
+  {
+   "w": "song",
+   "t": 5.758,
+   "line": 2
+  },
+  {
+   "w": "while",
+   "t": 6.068,
+   "line": 2
+  },
+  {
+   "w": "brushing",
+   "t": 6.188,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.468,
+   "line": 2
+  },
+  {
+   "w": "teeth.",
+   "t": 6.598,
+   "line": 2
+  },
+  {
+   "w": "Poof!",
+   "t": 7.274,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 7.554,
+   "line": 3
+  },
+  {
+   "w": "vanished,",
+   "t": 7.644,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 7.984,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "t": 8.075,
+   "line": 3
+  },
+  {
+   "w": "toothbrush",
+   "t": 8.184,
+   "line": 3
+  },
+  {
+   "w": "just",
+   "t": 8.595,
+   "line": 3
+  },
+  {
+   "w": "floated",
+   "t": 8.774,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "t": 9.075,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.134,
+   "line": 3
+  },
+  {
+   "w": "air.",
+   "t": 9.264,
+   "line": 3
+  },
+  {
+   "w": "When",
+   "t": 9.835,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 9.925,
+   "line": 4
+  },
+  {
+   "w": "stopped",
+   "t": 9.995,
+   "line": 4
+  },
+  {
+   "w": "humming,",
+   "t": 10.285,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 10.585,
+   "line": 4
+  },
+  {
+   "w": "popped",
+   "t": 10.695,
+   "line": 4
+  },
+  {
+   "w": "right",
+   "t": 10.945,
+   "line": 4
+  },
+  {
+   "w": "back.",
+   "t": 11.175,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "t": 11.805,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 11.905,
+   "line": 5
+  },
+  {
+   "w": "started",
+   "t": 11.985,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "t": 12.255,
+   "line": 5
+  },
+  {
+   "w": "magic",
+   "t": 12.285,
+   "line": 5
+  },
+  {
+   "w": "show",
+   "t": 12.595,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "t": 12.855,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "t": 12.915,
+   "line": 5
+  },
+  {
+   "w": "backyard.",
+   "t": 13.035,
+   "line": 5
+  },
+  {
+   "w": "Kids",
+   "t": 13.797,
+   "line": 6
+  },
+  {
+   "w": "paid",
+   "t": 13.977,
+   "line": 6
+  },
+  {
+   "w": "five",
+   "t": 14.207,
+   "line": 6
+  },
+  {
+   "w": "dollars",
+   "t": 14.477,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 14.847,
+   "line": 6
+  },
+  {
+   "w": "watch",
+   "t": 14.927,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 15.177,
+   "line": 6
+  },
+  {
+   "w": "disappear.",
+   "t": 15.267,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 16.102,
+   "line": 7
+  },
+  {
+   "w": "one",
+   "t": 16.192,
+   "line": 7
+  },
+  {
+   "w": "month,",
+   "t": 16.312,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.522,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 16.652,
+   "line": 7
+  },
+  {
+   "w": "four",
+   "t": 16.802,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 17.032,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 17.252,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 18.023,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 18.373,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 18.613,
+   "line": 8
+  },
+  {
+   "w": "Tess",
+   "t": 18.703,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 18.993,
+   "line": 8
+  },
+  {
+   "w": "Magnificent.",
+   "t": 19.063,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "t": 20.03,
+   "line": 9
+  },
+  {
+   "w": "then,",
+   "t": 20.12,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 20.39,
+   "line": 9
+  },
+  {
+   "w": "started",
+   "t": 20.46,
+   "line": 9
+  },
+  {
+   "w": "humming",
+   "t": 20.75,
+   "line": 9
+  },
+  {
+   "w": "without",
+   "t": 21.04,
+   "line": 9
+  },
+  {
+   "w": "even",
+   "t": 21.3,
+   "line": 9
+  },
+  {
+   "w": "trying.",
+   "t": 21.52,
+   "line": 9
+  },
+  {
+   "w": "During",
+   "t": 22.262,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 22.402,
+   "line": 10
+  },
+  {
+   "w": "spelling",
+   "t": 22.432,
+   "line": 10
+  },
+  {
+   "w": "test,",
+   "t": 22.772,
+   "line": 10
+  },
+  {
+   "w": "I",
+   "t": 23.062,
+   "line": 10
+  },
+  {
+   "w": "hummed",
+   "t": 23.202,
+   "line": 10
+  },
+  {
+   "w": "and",
+   "t": 23.422,
+   "line": 10
+  },
+  {
+   "w": "vanished.",
+   "t": 23.512,
+   "line": 10
+  },
+  {
+   "w": "My",
+   "t": 24.252,
+   "line": 11
+  },
+  {
+   "w": "teacher",
+   "t": 24.342,
+   "line": 11
+  },
+  {
+   "w": "marked",
+   "t": 24.662,
+   "line": 11
+  },
+  {
+   "w": "me",
+   "t": 24.862,
+   "line": 11
+  },
+  {
+   "w": "absent",
+   "t": 24.952,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 25.392,
+   "line": 11
+  },
+  {
+   "w": "called",
+   "t": 25.532,
+   "line": 11
+  },
+  {
+   "w": "my",
+   "t": 25.752,
+   "line": 11
+  },
+  {
+   "w": "mom.",
+   "t": 25.892,
+   "line": 11
+  },
+  {
+   "w": "Mom",
+   "t": 26.579,
+   "line": 12
+  },
+  {
+   "w": "searched",
+   "t": 26.779,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 27.049,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 27.119,
+   "line": 12
+  },
+  {
+   "w": "town",
+   "t": 27.279,
+   "line": 12
+  },
+  {
+   "w": "for",
+   "t": 27.599,
+   "line": 12
+  },
+  {
+   "w": "me.",
+   "t": 27.689,
+   "line": 12
+  },
+  {
+   "w": "When",
+   "t": 28.247,
+   "line": 13
+  },
+  {
+   "w": "I",
+   "t": 28.337,
+   "line": 13
+  },
+  {
+   "w": "came",
+   "t": 28.417,
+   "line": 13
+  },
+  {
+   "w": "back,",
+   "t": 28.657,
+   "line": 13
+  },
+  {
+   "w": "she",
+   "t": 28.907,
+   "line": 13
+  },
+  {
+   "w": "hugged",
+   "t": 29.027,
+   "line": 13
+  },
+  {
+   "w": "me",
+   "t": 29.207,
+   "line": 13
+  },
+  {
+   "w": "so",
+   "t": 29.317,
+   "line": 13
+  },
+  {
+   "w": "tight.",
+   "t": 29.477,
+   "line": 13
+  },
+  {
+   "w": "So",
+   "t": 30.146,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 30.236,
+   "line": 14
+  },
+  {
+   "w": "zipped",
+   "t": 30.336,
+   "line": 14
+  },
+  {
+   "w": "my",
+   "t": 30.596,
+   "line": 14
+  },
+  {
+   "w": "lips",
+   "t": 30.756,
+   "line": 14
+  },
+  {
+   "w": "and",
+   "t": 30.986,
+   "line": 14
+  },
+  {
+   "w": "stopped",
+   "t": 31.076,
+   "line": 14
+  },
+  {
+   "w": "humming.",
+   "t": 31.316,
+   "line": 14
+  },
+  {
+   "w": "No",
+   "t": 31.97,
+   "line": 15
+  },
+  {
+   "w": "more",
+   "t": 32.1,
+   "line": 15
+  },
+  {
+   "w": "magic",
+   "t": 32.26,
+   "line": 15
+  },
+  {
+   "w": "shows.",
+   "t": 32.58,
+   "line": 15
+  },
+  {
+   "w": "Then",
+   "t": 33.369,
+   "line": 16
+  },
+  {
+   "w": "on",
+   "t": 33.459,
+   "line": 16
+  },
+  {
+   "w": "Christmas",
+   "t": 33.579,
+   "line": 16
+  },
+  {
+   "w": "Eve,",
+   "t": 33.919,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 34.409,
+   "line": 16
+  },
+  {
+   "w": "saw",
+   "t": 34.489,
+   "line": 16
+  },
+  {
+   "w": "old",
+   "t": 34.709,
+   "line": 16
+  },
+  {
+   "w": "Mister",
+   "t": 34.869,
+   "line": 16
+  },
+  {
+   "w": "Finn",
+   "t": 35.079,
+   "line": 16
+  },
+  {
+   "w": "sitting",
+   "t": 35.259,
+   "line": 16
+  },
+  {
+   "w": "all",
+   "t": 35.509,
+   "line": 16
+  },
+  {
+   "w": "alone.",
+   "t": 35.649,
+   "line": 16
+  },
+  {
+   "w": "He",
+   "t": 36.324,
+   "line": 17
+  },
+  {
+   "w": "told",
+   "t": 36.384,
+   "line": 17
+  },
+  {
+   "w": "me",
+   "t": 36.594,
+   "line": 17
+  },
+  {
+   "w": "nobody",
+   "t": 36.684,
+   "line": 17
+  },
+  {
+   "w": "had",
+   "t": 37.064,
+   "line": 17
+  },
+  {
+   "w": "visited",
+   "t": 37.184,
+   "line": 17
+  },
+  {
+   "w": "him",
+   "t": 37.464,
+   "line": 17
+  },
+  {
+   "w": "in",
+   "t": 37.584,
+   "line": 17
+  },
+  {
+   "w": "years.",
+   "t": 37.734,
+   "line": 17
+  },
+  {
+   "w": "So",
+   "t": 38.456,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 38.556,
+   "line": 18
+  },
+  {
+   "w": "hummed",
+   "t": 38.656,
+   "line": 18
+  },
+  {
+   "w": "my",
+   "t": 38.866,
+   "line": 18
+  },
+  {
+   "w": "song",
+   "t": 38.986,
+   "line": 18
+  },
+  {
+   "w": "one",
+   "t": 39.296,
+   "line": 18
+  },
+  {
+   "w": "more",
+   "t": 39.436,
+   "line": 18
+  },
+  {
+   "w": "time.",
+   "t": 39.606,
+   "line": 18
+  },
+  {
+   "w": "Invisible,",
+   "t": 40.303,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 40.723,
+   "line": 19
+  },
+  {
+   "w": "carried",
+   "t": 40.813,
+   "line": 19
+  },
+  {
+   "w": "presents,",
+   "t": 41.083,
+   "line": 19
+  },
+  {
+   "w": "cookies",
+   "t": 41.493,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 41.993,
+   "line": 19
+  },
+  {
+   "w": "a",
+   "t": 42.103,
+   "line": 19
+  },
+  {
+   "w": "tiny",
+   "t": 42.133,
+   "line": 19
+  },
+  {
+   "w": "tree",
+   "t": 42.393,
+   "line": 19
+  },
+  {
+   "w": "to",
+   "t": 42.603,
+   "line": 19
+  },
+  {
+   "w": "his",
+   "t": 42.673,
+   "line": 19
+  },
+  {
+   "w": "door.",
+   "t": 42.793,
+   "line": 19
+  },
+  {
+   "w": "I",
+   "t": 43.435,
+   "line": 20
+  },
+  {
+   "w": "knocked,",
+   "t": 43.505,
+   "line": 20
+  },
+  {
+   "w": "and",
+   "t": 43.865,
+   "line": 20
+  },
+  {
+   "w": "when",
+   "t": 43.965,
+   "line": 20
+  },
+  {
+   "w": "he",
+   "t": 44.055,
+   "line": 20
+  },
+  {
+   "w": "opened",
+   "t": 44.135,
+   "line": 20
+  },
+  {
+   "w": "the",
+   "t": 44.335,
+   "line": 20
+  },
+  {
+   "w": "door,",
+   "t": 44.395,
+   "line": 20
+  },
+  {
+   "w": "nobody",
+   "t": 44.635,
+   "line": 20
+  },
+  {
+   "w": "was",
+   "t": 44.995,
+   "line": 20
+  },
+  {
+   "w": "there.",
+   "t": 45.135,
+   "line": 20
+  },
+  {
+   "w": "Just",
+   "t": 45.746,
+   "line": 21
+  },
+  {
+   "w": "presents",
+   "t": 45.936,
+   "line": 21
+  },
+  {
+   "w": "and",
+   "t": 46.346,
+   "line": 21
+  },
+  {
+   "w": "a",
+   "t": 46.476,
+   "line": 21
+  },
+  {
+   "w": "card",
+   "t": 46.506,
+   "line": 21
+  },
+  {
+   "w": "that",
+   "t": 46.826,
+   "line": 21
+  },
+  {
+   "w": "said",
+   "t": 46.936,
+   "line": 21
+  },
+  {
+   "w": "Merry",
+   "t": 47.106,
+   "line": 21
+  },
+  {
+   "w": "Christmas.",
+   "t": 47.326,
+   "line": 21
+  },
+  {
+   "w": "He",
+   "t": 48.091,
+   "line": 22
+  },
+  {
+   "w": "hugged",
+   "t": 48.161,
+   "line": 22
+  },
+  {
+   "w": "the",
+   "t": 48.341,
+   "line": 22
+  },
+  {
+   "w": "card",
+   "t": 48.401,
+   "line": 22
+  },
+  {
+   "w": "and",
+   "t": 48.741,
+   "line": 22
+  },
+  {
+   "w": "laughed",
+   "t": 48.871,
+   "line": 22
+  },
+  {
+   "w": "like",
+   "t": 49.151,
+   "line": 22
+  },
+  {
+   "w": "a",
+   "t": 49.281,
+   "line": 22
+  },
+  {
+   "w": "little",
+   "t": 49.311,
+   "line": 22
+  },
+  {
+   "w": "kid.",
+   "t": 49.461,
+   "line": 22
+  },
+  {
+   "w": "Then",
+   "t": 50.123,
+   "line": 23
+  },
+  {
+   "w": "he",
+   "t": 50.213,
+   "line": 23
+  },
+  {
+   "w": "looked",
+   "t": 50.273,
+   "line": 23
+  },
+  {
+   "w": "my",
+   "t": 50.443,
+   "line": 23
+  },
+  {
+   "w": "way",
+   "t": 50.573,
+   "line": 23
+  },
+  {
+   "w": "and",
+   "t": 50.823,
+   "line": 23
+  },
+  {
+   "w": "hummed",
+   "t": 50.943,
+   "line": 23
+  },
+  {
+   "w": "my",
+   "t": 51.163,
+   "line": 23
+  },
+  {
+   "w": "exact",
+   "t": 51.283,
+   "line": 23
+  },
+  {
+   "w": "song.",
+   "t": 51.623,
+   "line": 23
+  },
+  {
+   "w": "I",
+   "t": 52.271,
+   "line": 24
+  },
+  {
+   "w": "guess",
+   "t": 52.311,
+   "line": 24
+  },
+  {
+   "w": "Mister",
+   "t": 52.491,
+   "line": 24
+  },
+  {
+   "w": "Finn",
+   "t": 52.701,
+   "line": 24
+  },
+  {
+   "w": "knew",
+   "t": 52.951,
+   "line": 24
+  },
+  {
+   "w": "my",
+   "t": 53.061,
+   "line": 24
+  },
+  {
+   "w": "secret",
+   "t": 53.181,
+   "line": 24
+  },
+  {
+   "w": "all",
+   "t": 53.551,
+   "line": 24
+  },
+  {
+   "w": "along.",
+   "t": 53.691,
+   "line": 24
+  },
+  {
+   "w": "What",
+   "t": 54.328,
+   "line": 25
+  },
+  {
+   "w": "would",
+   "t": 54.428,
+   "line": 25
+  },
+  {
+   "w": "you",
+   "t": 54.528,
+   "line": 25
+  },
+  {
+   "w": "do",
+   "t": 54.618,
+   "line": 25
+  },
+  {
+   "w": "if",
+   "t": 54.848,
+   "line": 25
+  },
+  {
+   "w": "you",
+   "t": 54.958,
+   "line": 25
+  },
+  {
+   "w": "could",
+   "t": 55.048,
+   "line": 25
+  },
+  {
+   "w": "turn",
+   "t": 55.198,
+   "line": 25
+  },
+  {
+   "w": "invisible?",
+   "t": 55.438,
+   "line": 25
+  }
+ ],
+ "total": 57.549
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "shot": "hook_hum",
+  "start": 0,
+  "end": 1.25,
+  "f0": 0,
+  "f1": 38,
+  "line": 0
+ },
+ {
+  "shot": "hook_vanish",
+  "start": 1.25,
+  "end": 2.363,
+  "f0": 38,
+  "f1": 71,
+  "line": 0
+ },
+ {
+  "shot": "tess_intro",
+  "start": 2.363,
+  "end": 3.393,
+  "f0": 71,
+  "f1": 102,
+  "line": 1
+ },
+ {
+  "shot": "ignored",
+  "start": 3.393,
+  "end": 5.008,
+  "f0": 102,
+  "f1": 150,
+  "line": 1
+ },
+ {
+  "shot": "hum_brush",
+  "start": 5.008,
+  "end": 7.174,
+  "f0": 150,
+  "f1": 215,
+  "line": 2
+ },
+ {
+  "shot": "brush_float",
+  "start": 7.174,
+  "end": 9.735,
+  "f0": 215,
+  "f1": 292,
+  "line": 3
+ },
+ {
+  "shot": "pop_back",
+  "start": 9.735,
+  "end": 11.705,
+  "f0": 292,
+  "f1": 351,
+  "line": 4
+ },
+ {
+  "shot": "magic_show",
+  "start": 11.705,
+  "end": 13.697,
+  "f0": 351,
+  "f1": 411,
+  "line": 5
+ },
+ {
+  "shot": "pay_five",
+  "start": 13.697,
+  "end": 14.867,
+  "f0": 411,
+  "f1": 446,
+  "line": 6
+ },
+ {
+  "shot": "show_vanish",
+  "start": 14.867,
+  "end": 16.002,
+  "f0": 446,
+  "f1": 480,
+  "line": 6
+ },
+ {
+  "shot": "money_400",
+  "start": 16.002,
+  "end": 17.923,
+  "f0": 480,
+  "f1": 538,
+  "line": 7
+ },
+ {
+  "shot": "magnificent",
+  "start": 17.923,
+  "end": 19.93,
+  "f0": 538,
+  "f1": 598,
+  "line": 8
+ },
+ {
+  "shot": "hum_accident",
+  "start": 19.93,
+  "end": 22.162,
+  "f0": 598,
+  "f1": 665,
+  "line": 9
+ },
+ {
+  "shot": "class_test",
+  "start": 22.162,
+  "end": 23.142,
+  "f0": 665,
+  "f1": 694,
+  "line": 10
+ },
+ {
+  "shot": "class_vanish",
+  "start": 23.142,
+  "end": 24.152,
+  "f0": 694,
+  "f1": 725,
+  "line": 10
+ },
+ {
+  "shot": "absent",
+  "start": 24.152,
+  "end": 25.472,
+  "f0": 725,
+  "f1": 764,
+  "line": 11
+ },
+ {
+  "shot": "mom_phone",
+  "start": 25.472,
+  "end": 26.479,
+  "f0": 764,
+  "f1": 794,
+  "line": 11
+ },
+ {
+  "shot": "mom_search",
+  "start": 26.479,
+  "end": 28.147,
+  "f0": 794,
+  "f1": 844,
+  "line": 12
+ },
+ {
+  "shot": "mom_hug",
+  "start": 28.147,
+  "end": 30.046,
+  "f0": 844,
+  "f1": 901,
+  "line": 13
+ },
+ {
+  "shot": "zip_lips",
+  "start": 30.046,
+  "end": 31.87,
+  "f0": 901,
+  "f1": 956,
+  "line": 14
+ },
+ {
+  "shot": "sad_alone",
+  "start": 31.87,
+  "end": 33.269,
+  "f0": 956,
+  "f1": 998,
+  "line": 15
+ },
+ {
+  "shot": "finn_alone",
+  "start": 33.269,
+  "end": 36.224,
+  "f0": 998,
+  "f1": 1087,
+  "line": 16
+ },
+ {
+  "shot": "finn_talk",
+  "start": 36.224,
+  "end": 38.356,
+  "f0": 1087,
+  "f1": 1151,
+  "line": 17
+ },
+ {
+  "shot": "hum_again",
+  "start": 38.356,
+  "end": 40.203,
+  "f0": 1151,
+  "f1": 1206,
+  "line": 18
+ },
+ {
+  "shot": "sneak_gifts",
+  "start": 40.203,
+  "end": 42.043,
+  "f0": 1206,
+  "f1": 1261,
+  "line": 19
+ },
+ {
+  "shot": "gift_door",
+  "start": 42.043,
+  "end": 43.335,
+  "f0": 1261,
+  "f1": 1300,
+  "line": 19
+ },
+ {
+  "shot": "knock",
+  "start": 43.335,
+  "end": 43.905,
+  "f0": 1300,
+  "f1": 1317,
+  "line": 20
+ },
+ {
+  "shot": "finn_open",
+  "start": 43.905,
+  "end": 45.646,
+  "f0": 1317,
+  "f1": 1369,
+  "line": 20
+ },
+ {
+  "shot": "gifts_card",
+  "start": 45.646,
+  "end": 47.991,
+  "f0": 1369,
+  "f1": 1440,
+  "line": 21
+ },
+ {
+  "shot": "finn_laugh",
+  "start": 47.991,
+  "end": 50.023,
+  "f0": 1440,
+  "f1": 1501,
+  "line": 22
+ },
+ {
+  "shot": "finn_hum",
+  "start": 50.023,
+  "end": 52.171,
+  "f0": 1501,
+  "f1": 1565,
+  "line": 23
+ },
+ {
+  "shot": "secret",
+  "start": 52.171,
+  "end": 54.228,
+  "f0": 1565,
+  "f1": 1627,
+  "line": 24
+ },
+ {
+  "shot": "tess_ask",
+  "start": 54.228,
+  "end": 57.549,
+  "f0": 1627,
+  "f1": 1726,
+  "line": 25
+ }
+]
