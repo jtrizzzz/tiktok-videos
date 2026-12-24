@@ -29,3 +29,8 @@ Reference episode: ep1. Match its look, voice, captions and pace. Do not match i
 - Captions sit at y 1372. Move them only if they cover a label.
 - Keep important things between y 190 and y 1600, the app covers the rest.
 - Fixing one scene means rendering only that scene again.
+
+## Lessons from ep2
+- ep2 has winter, a bakery with 200 countable loaves, a queue, red coats for believers and a cupboard wall. Do not reuse them as the main picture of the next episodes.
+- Buffer upload_client_file is refused in the cloud (error -32021). Go straight to the civ-media branch and upload_asset with the raw url.
+- Never reuse the name n inside audio.py, it holds the length of the sound.
