@@ -8,3 +8,11 @@ TikTok series (the channel that was Lord Nibbleton). One small thing grows until
 - The last frame matches the first so the video loops.
 - The cube is always true to scale. Above 1.2 m the coin pattern on it is enlarged so it still reads as pennies.
 - Every episode needs a new object, new places and a different ending.
+
+# First-person format (dig)
+Made from two reference videos James liked: one what-if rule that keeps doubling, one nonstop shot, live counter top left, short serif captions. Use new ideas, never remake the reference videos.
+- Voice is the exact What If voice: tts.py is stories/tts2.py. Keep narration to about 20 short lines.
+- build.py needs parts.json, made from penny/film.html by slicing its helpers, sky and post effects.
+- Brightness: comp.py GA is a contrast curve per place. Never dim by multiplying, it turns colors gray. Target 85 to 155.
+- Captions sit at y 1490, clear of the shovel. The counter is cream, never red on lava.
+- Render takes about 65 minutes for 43 seconds.

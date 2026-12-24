@@ -1,0 +1,102 @@
+[
+{
+"scene": "yard",
+"text": "What if every dig went twice as deep?",
+"gap": 0.7
+},
+{
+"scene": "yard",
+"text": "Dig one. Two feet.",
+"gap": 1.35
+},
+{
+"scene": "yard2",
+"text": "Dig five. Thirty-two feet.",
+"gap": 0.25
+},
+{
+"scene": "yard2",
+"text": "Sam looks tiny.",
+"gap": 1.45
+},
+{
+"scene": "subway",
+"text": "Dig seven. You land in a subway.",
+"gap": 2.1
+},
+{
+"scene": "fossil",
+"text": "Dig nine. A dinosaur!",
+"gap": 0.3
+},
+{
+"scene": "fossil",
+"text": "You could stop here.",
+"gap": 0.4
+},
+{
+"scene": "fossil",
+"text": "You don't.",
+"gap": 1.35
+},
+{
+"scene": "crystal",
+"text": "Dig twelve. A cave full of crystals.",
+"gap": 1.75
+},
+{
+"scene": "heat",
+"text": "Dig sixteen. Deeper than any hole ever made.",
+"gap": 0.35
+},
+{
+"scene": "heat",
+"text": "And it's getting hot.",
+"gap": 1.45
+},
+{
+"scene": "magma",
+"text": "Dig twenty-two. Your shovel is melting.",
+"gap": 1.6
+},
+{
+"scene": "core",
+"text": "Dig twenty-four. Earth's core.",
+"gap": 0.3
+},
+{
+"scene": "core",
+"text": "It's about as hot as the Sun.",
+"gap": 1.5
+},
+{
+"scene": "flip",
+"text": "Dig twenty-five. You pass the center.",
+"gap": 0.35
+},
+{
+"scene": "flip",
+"text": "Now down is up.",
+"gap": 1.25
+},
+{
+"scene": "ocean",
+"text": "Dig twenty-six. You pop out the other side.",
+"gap": 0.45
+},
+{
+"scene": "ocean",
+"text": "And it's the middle of the ocean.",
+"gap": 1.0
+},
+{
+"scene": "end",
+"text": "Uh, Sam?",
+"gap": 0.6
+},
+{
+"scene": "end",
+"text": "We made a drain.",
+"gap": 1.7
+}
+]

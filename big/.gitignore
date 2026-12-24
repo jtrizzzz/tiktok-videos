@@ -11,3 +11,6 @@
 */*.log
 */words.json
 __pycache__/
+*/models
+*/ep/voice.wav
+*/ep/timing.json
