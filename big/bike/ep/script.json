@@ -1,0 +1,97 @@
+[
+{
+"scene": "street",
+"text": "What if every pedal made you twice as fast?",
+"gap": 0.35
+},
+{
+"scene": "street",
+"text": "Sam yells something about the brakes.",
+"gap": 0.45
+},
+{
+"scene": "street",
+"text": "Pedal one. Five miles an hour.",
+"gap": 1.0
+},
+{
+"scene": "town",
+"text": "Pedal five. Eighty.",
+"gap": 0.2
+},
+{
+"scene": "town",
+"text": "You pass every car.",
+"gap": 1.0
+},
+{
+"scene": "highway",
+"text": "Pedal six. The police give up.",
+"gap": 1.3
+},
+{
+"scene": "runway",
+"text": "Pedal seven. You beat a jet.",
+"gap": 1.35
+},
+{
+"scene": "desert",
+"text": "Pedal nine. You break the sound barrier.",
+"gap": 1.45
+},
+{
+"scene": "ocean",
+"text": "Pedal eleven. You cross the ocean.",
+"gap": 0.3
+},
+{
+"scene": "ocean",
+"text": "You're too fast to sink.",
+"gap": 1.1
+},
+{
+"scene": "leave",
+"text": "Pedal fourteen. You leave Earth.",
+"gap": 1.5
+},
+{
+"scene": "moon",
+"text": "Pedal eighteen. Bye, Moon.",
+"gap": 1.35
+},
+{
+"scene": "saturn",
+"text": "Pedal twenty-three. You ride the rings of Saturn.",
+"gap": 1.35
+},
+{
+"scene": "light",
+"text": "Pedal twenty-seven. Half the speed of light.",
+"gap": 0.4
+},
+{
+"scene": "light",
+"text": "One more would beat light itself.",
+"gap": 0.6
+},
+{
+"scene": "end",
+"text": "But nothing can.",
+"gap": 0.35
+},
+{
+"scene": "end",
+"text": "Your chain snaps.",
+"gap": 0.7
+},
+{
+"scene": "end",
+"text": "And now you remember what Sam said.",
+"gap": 0.45
+},
+{
+"scene": "end",
+"text": "No brakes.",
+"gap": 1.9
+}
+]
