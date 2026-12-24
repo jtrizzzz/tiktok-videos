@@ -1,0 +1,13 @@
+*/node_modules
+*/voice/*.onnx
+*/voice/*.bin
+*/voice/*.wav
+*/voice/vo.json
+*/plan/
+*/st/
+*/sc/
+*/*.wav
+*/*.mp4
+*/*.log
+*/words.json
+__pycache__/
