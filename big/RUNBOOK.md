@@ -50,3 +50,4 @@ Before posting, watch the sheet as a stranger would. If seconds 0 to 3 would not
 - In audio.py never reuse the names N, D, X, A or M.
 - When the world moves past a still camera, rock() must use the mesh's own position for its texture, as bike does, or the ground looks frozen. Use mirrored repeat so no seam shows.
 - Bright skies and water need GA 1.4 to 1.8. Check the brightness list from finish.sh every time.
+- When an episode adds a better effect, sound or camera trick that others can use, copy it into kit too, so quality keeps climbing. Test kit with setup.sh on a throwaway name before pushing.
