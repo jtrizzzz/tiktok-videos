@@ -2,6 +2,18 @@
 First-person what-if videos for James. YouTube 7:30 am and 7:30 pm, TikTok at noon with the morning video. Reference episodes: dig and bike. Read both before starting. penny is an older third-person episode, use it only for its helpers.
 All commands run from big/. Bash calls time out after 10 minutes, so renders run in the background and you wait with a loop on render.log, sleeping under 9 minutes a call. Give every ffmpeg -nostdin and every background job < /dev/null.
 
+## The bar (James, Dec 24: better hook, more taste, 100x cooler). Every video must pass all of this before posting
+1. Cold open. Frame 0 is the wildest shot of the whole video, already moving, with the counter at its huge number. The voice starts within 0.1 s and says something that cannot be true yet: "You're on a bike." "Going twenty million miles an hour." "Here's how that happened." No title card, no greeting. Then a fast rewind of real shots back to an ordinary start. All inside 4 seconds.
+2. A promise and a payoff. Early on someone gives a warning or detail that seems like a joke, and it decides the ending. The last line lands on it and stops. No outro, no asking for follows in the voice.
+3. At least three jaw-drop moments spread over the video, each something large passing very close to the camera or a sudden change of scale. Not just a new background.
+4. One slow-motion beat around a near miss, with the sound pulled down and then slammed back.
+5. The light tells the story. Never the same time of day all through. Go somewhere, for example morning, sunset, dusk, night with a lamp, space. Neighbouring places must differ clearly in color.
+6. The camera behaves like a head: it leans, ducks, looks back, flinches. It is never locked off for more than 3 seconds.
+7. Finishing: lens flare when a light is in frame, fine grain, slight color fringing at speed, word by word captions.
+8. Sound: music that builds from almost nothing, drops at the biggest change and goes silent before the last line. Effects stay restrained.
+9. Restraint. One idea per shot, few colors per place, short lines, dry humor. Cut any line that only describes what is on screen.
+Before posting, watch the sheet as a stranger would. If seconds 0 to 3 would not stop you scrolling, or any 4 seconds in a row look alike, fix it first. If there is not enough time to pass, finish the best version you can and still post on time.
+
 ## Files in an episode
 - facts.py: every number shown or spoken, proved first. If a claim is about the real world, check it with a web search.
 - ep/script.json: about 20 short lines with scene names and gaps. tts.py makes the voice: 70% am_adam, 30% am_liam, speed 1.05, played 1.3x, the exact What If voice. Never change it.
@@ -10,7 +22,7 @@ All commands run from big/. Bash calls time out after 10 minutes, so renders run
 ## Steps
 0. Read episodes.json. Pick a rule and places clearly different from the last five. Set something up early and pay it off at the end, like the brakes in bike.
 1. bash setup.sh NAME, which copies the newest episode as a start. Then replace its world, not just its words. New places, new held object, new counter, new ending, new sleeve color.
-2. facts.py, script.json, python3 tts.py, python3 plan.py. Aim for 38 to 50 seconds, with 1 to 2 second gaps where the picture and sound carry it. Hook title on screen from frame 0, first big change before 5 seconds, a new place every 2.5 to 4 seconds.
+2. facts.py, script.json, python3 tts.py, python3 plan.py. Aim for 38 to 50 seconds, with 1 to 2 second gaps where the picture and sound carry it. Cold open and rewind first (see The bar), first big change before 7 seconds, a new place every 2.5 to 4 seconds.
 3. Write world.js and motion.js, then python3 build.py and bash look.sh FRAME FRAME ... which puts stills in st/m.jpg. Look at 12 to 18 frames at a time, covering every place, every transition and the first and last frame. Fix until all are right. If the page does not load, the first ERR line says why, often a name declared twice.
 4. Render as early as you can: nohup python3 film.py render 0-190 190-284 ... > render.log 2>&1 < /dev/null &   ranges must join up to the total frames. 2 to 3.3 seconds a frame. One process only. Delete old files in sc/ first.
 5. While it renders: comp.py and audio.py. python3 comp.py still FRAME ... uses the stills in st/.
