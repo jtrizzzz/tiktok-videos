@@ -1,0 +1,23 @@
+[
+{"scene": "hook", "text": "You're smaller than an atom.", "gap": 0.08},
+{"scene": "hook", "text": "And you're still shrinking.", "gap": 0.3},
+{"scene": "rew", "text": "Here's how that happened.", "gap": 0.45},
+{"scene": "room", "text": "Every time you blink, you get half as tall.", "gap": 0.3},
+{"scene": "room", "text": "Your brother swears there's a tiny world under your bed.", "gap": 0.35},
+{"scene": "room", "text": "So you go look.", "gap": 0.5},
+{"scene": "room", "text": "Blink two. Knee high.", "gap": 0.6},
+{"scene": "run", "text": "Blink four. Now you fit under it.", "gap": 1.1},
+{"scene": "lego", "text": "Blink seven. A toy brick comes up to your chest.", "gap": 1.0},
+{"scene": "ant", "text": "Blink ten. Something's coming.", "gap": 0.5},
+{"scene": "ant", "text": "Blink twelve. An ant. Seven times your size.", "gap": 1.3},
+{"scene": "mite", "text": "Blink thirteen. A dust mite. They live in your bed.", "gap": 1.0},
+{"scene": "hair", "text": "Blink fifteen. One of your brother's hairs.", "gap": 1.1},
+{"scene": "germ", "text": "Blink twenty. Germs are bigger than you.", "gap": 1.1},
+{"scene": "virus", "text": "Blink twenty-four. A virus drifts by. Your size.", "gap": 1.1},
+{"scene": "air", "text": "Blink thirty-two. The air hits you like hail.", "gap": 1.1},
+{"scene": "atom", "text": "Blink thirty-five. Smaller than one atom.", "gap": 0.4},
+{"scene": "atom", "text": "And there's something inside it.", "gap": 1.0},
+{"scene": "end", "text": "A tiny world.", "gap": 0.6},
+{"scene": "end", "text": "With a tiny house.", "gap": 1.0},
+{"scene": "end", "text": "Your brother was right.", "gap": 1.6}
+]
