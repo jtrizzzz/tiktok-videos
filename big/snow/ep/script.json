@@ -1,0 +1,23 @@
+[
+{"scene": "hook", "text": "You're standing on a snowball.", "gap": 0.08},
+{"scene": "hook", "text": "It's bigger than the Moon.", "gap": 0.3},
+{"scene": "rew", "text": "Here's how that happened.", "gap": 0.45},
+{"scene": "yard", "text": "Every time it rolls, it doubles.", "gap": 0.3},
+{"scene": "yard", "text": "Mom's only rule: be home before dark.", "gap": 0.45},
+{"scene": "yard", "text": "Roll two. Four feet.", "gap": 0.9},
+{"scene": "climb", "text": "Roll three. Taller than you. So you climb on.", "gap": 0.9},
+{"scene": "street", "text": "Roll six. Taller than your house.", "gap": 1.3},
+{"scene": "town", "text": "Roll nine. The whole town fits under you.", "gap": 1.2},
+{"scene": "hills", "text": "Roll twelve. Hills are speed bumps now.", "gap": 1.3},
+{"scene": "peaks", "text": "Roll fifteen. Taller than Mount Everest.", "gap": 0.3},
+{"scene": "peaks", "text": "Planes have to dodge you.", "gap": 1.6},
+{"scene": "high", "text": "Roll seventeen. The sky goes black.", "gap": 1.2},
+{"scene": "orbit", "text": "Roll nineteen. You're in space.", "gap": 1.2},
+{"scene": "station", "text": "Roll twenty-one. Higher than the space station.", "gap": 1.2},
+{"scene": "moon", "text": "Roll twenty-four. Bigger than the Moon.", "gap": 1.3},
+{"scene": "earth", "text": "Roll twenty-six. Bigger than Earth.", "gap": 0.9},
+{"scene": "end", "text": "And it just rolled in front of the Sun.", "gap": 1.3},
+{"scene": "end", "text": "It's dark. Everywhere.", "gap": 1.0},
+{"scene": "end", "text": "Mom said be home before dark.", "gap": 0.6},
+{"scene": "end", "text": "You are the dark.", "gap": 1.6}
+]
