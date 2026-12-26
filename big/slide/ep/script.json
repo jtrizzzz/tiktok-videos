@@ -1,0 +1,102 @@
+[
+{
+"scene": "hook",
+"text": "You're on a slide.",
+"gap": 0.08
+},
+{
+"scene": "hook",
+"text": "It's almost four thousand miles long.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.45
+},
+{
+"scene": "yard",
+"text": "It started out ten feet long.",
+"gap": 0.25
+},
+{
+"scene": "yard",
+"text": "Every bend makes it twice as long.",
+"gap": 0.3
+},
+{
+"scene": "yard",
+"text": "Mom yells, one last go!",
+"gap": 0.45
+},
+{
+"scene": "yard",
+"text": "Bend one. Twenty feet.",
+"gap": 0.95
+},
+{
+"scene": "roofs",
+"text": "Bend four. Over the roofs.",
+"gap": 1.5
+},
+{
+"scene": "town",
+"text": "Bend seven. Down Main Street.",
+"gap": 1.5
+},
+{
+"scene": "forest",
+"text": "Bend ten. Duck!",
+"gap": 2.0
+},
+{
+"scene": "canyon",
+"text": "Bend thirteen. The ground just leaves.",
+"gap": 1.5
+},
+{
+"scene": "sea",
+"text": "Bend eighteen. Goodbye, coastline.",
+"gap": 1.5
+},
+{
+"scene": "night",
+"text": "Bend twenty-one. A ship honks at you.",
+"gap": 1.6
+},
+{
+"scene": "dawn",
+"text": "Bend twenty-two. Someone else's morning.",
+"gap": 1.5
+},
+{
+"scene": "home",
+"text": "Bend twenty-four. Thirty-one thousand miles.",
+"gap": 0.3
+},
+{
+"scene": "home",
+"text": "Longer than the whole planet.",
+"gap": 0.4
+},
+{
+"scene": "home",
+"text": "So it goes all the way around,",
+"gap": 0.15
+},
+{
+"scene": "home",
+"text": "and drops you in your own back yard.",
+"gap": 0.9
+},
+{
+"scene": "end",
+"text": "Mom said one last go.",
+"gap": 0.65
+},
+{
+"scene": "end",
+"text": "Technically, it still is.",
+"gap": 1.7
+}
+]
