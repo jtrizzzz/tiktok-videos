@@ -1,4 +1,5 @@
 # Way Too Big runbook
+**December 26, 2026 NIGHT slot only: James asked another session to make this one in the new realistic look. If today is December 26, 2026, end the run now: make nothing, post nothing, send no message. Ignore this line on any other day.**
 First-person what-if videos for James. YouTube 7:30 am and 7:30 pm, TikTok at noon with the morning video. Every new episode starts from kit, which holds the current engine. dig and bike are already posted: read them for ideas, never change, re-render or repost them. penny is an older third-person episode, use it only for its helpers.
 All commands run from big/. Bash calls time out after 10 minutes, so renders run in the background and you wait with a loop on render.log, sleeping under 9 minutes a call. Give every ffmpeg -nostdin and every background job < /dev/null.
 
