@@ -1,0 +1,97 @@
+[
+{
+"scene": "hook",
+"text": "That's your back yard down there.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "You're a million feet up.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.45
+},
+{
+"scene": "yard",
+"text": "Every bounce goes ten times higher.",
+"gap": 0.25
+},
+{
+"scene": "yard",
+"text": "Dad says, two minutes, then he's packing it up.",
+"gap": 0.4
+},
+{
+"scene": "b1",
+"text": "Bounce one. One foot.",
+"gap": 0.35
+},
+{
+"scene": "b2",
+"text": "Bounce two. Ten feet.",
+"gap": 0.75
+},
+{
+"scene": "b3",
+"text": "Bounce three. A hundred feet.",
+"gap": 1.35
+},
+{
+"scene": "b4",
+"text": "Bounce four. A thousand.",
+"gap": 0.25
+},
+{
+"scene": "b4",
+"text": "There's the whole town.",
+"gap": 1.05
+},
+{
+"scene": "b5",
+"text": "Bounce five. Ten thousand.",
+"gap": 0.25
+},
+{
+"scene": "b5",
+"text": "Straight through a cloud.",
+"gap": 1.05
+},
+{
+"scene": "b6",
+"text": "Bounce six. A hundred thousand.",
+"gap": 0.25
+},
+{
+"scene": "b6",
+"text": "The sky turns black.",
+"gap": 1.15
+},
+{
+"scene": "b7",
+"text": "Bounce seven. A million.",
+"gap": 0.4
+},
+{
+"scene": "b7",
+"text": "That's space.",
+"gap": 1.9
+},
+{
+"scene": "fall",
+"text": "Now you have to come back down.",
+"gap": 0.45
+},
+{
+"scene": "fall",
+"text": "Onto the trampoline.",
+"gap": 0.95
+},
+{
+"scene": "end",
+"text": "The one Dad packed up.",
+"gap": 1.5
+}
+]
