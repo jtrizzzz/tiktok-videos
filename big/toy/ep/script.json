@@ -1,0 +1,16 @@
+[
+{"scene":"hook","text":"I'm six thousand feet tall.","gap":0.1},
+{"scene":"hook","text":"And I'm still in the game.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"start","text":"Ten HP. One shield potion left.","gap":0.3},
+{"scene":"start","text":"Every sip makes me ten times bigger.","gap":0.5},
+{"scene":"s1","text":"Sip one. Sixty feet.","gap":0.3},
+{"scene":"s1","text":"The squad hunting me stopped shooting.","gap":0.8},
+{"scene":"s2","text":"Sip two. Six hundred feet.","gap":0.3},
+{"scene":"s2","text":"Taller than the clouds.","gap":0.8},
+{"scene":"s3","text":"Sip three. Six thousand feet.","gap":0.3},
+{"scene":"s3","text":"I can see the whole island.","gap":0.7},
+{"scene":"end","text":"Then the storm closed in.","gap":0.3},
+{"scene":"end","text":"The last circle was smaller than my shoe.","gap":0.4},
+{"scene":"end","text":"So I stood on it.","gap":1.3}
+]
