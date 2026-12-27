@@ -1,0 +1,20 @@
+[
+{"scene":"hook","text":"You're on top of a sandcastle.","gap":0.1},
+{"scene":"hook","text":"It's ninety five miles tall.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"beach","text":"Every pat makes your castle ten times taller.","gap":0.25},
+{"scene":"beach","text":"Dad forgot the umbrella. No shade anywhere.","gap":0.45},
+{"scene":"b1","text":"Pat one. Five feet.","gap":0.25},
+{"scene":"b1","text":"So you take the stairs.","gap":0.8},
+{"scene":"b2","text":"Pat two. Fifty feet.","gap":0.9},
+{"scene":"b3","text":"Pat three. Five hundred.","gap":0.25},
+{"scene":"b3","text":"There goes the pier.","gap":0.9},
+{"scene":"b4","text":"Pat four. Five thousand.","gap":0.25},
+{"scene":"b4","text":"That's the whole coast.","gap":0.9},
+{"scene":"b5","text":"Pat five. Fifty thousand.","gap":0.25},
+{"scene":"b5","text":"Higher than the planes.","gap":0.9},
+{"scene":"b6","text":"Pat six. Ninety five miles.","gap":0.3},
+{"scene":"b6","text":"That's space.","gap":1.2},
+{"scene":"end","text":"Dad wanted shade.","gap":0.5},
+{"scene":"end","text":"Now the whole town has it.","gap":1.4}
+]

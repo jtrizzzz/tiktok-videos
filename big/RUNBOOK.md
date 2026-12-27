@@ -54,3 +54,4 @@ Voice near -15 dB, effects, ambience and music each about 14 to 16 dB under it. 
 - Never run two tests while the render is going: each one costs it minutes.
 - From where you sit on something huge, its own cut faces are edge-on and never show: plan the looks at what you can see (the drop past your feet, the ground, the horizon), and hide the body and its shadow when the camera leans into it, or it paints black blobs.
 - Objects swallowed by a growing thing: test their bounding-box centre, not their origin, since many meshes are built at the world origin.
+- castle: sit at an edge with legs over the drop (a seat back from the edge sees only floor), give tower tops their own flat cap mesh (smooth lofts shade the rim black), keep the grown thing a darker tone than the ground, and start veil() only at the step that really passes the clouds. At 864 the realistic scenes took 20 to 50 s a frame, about 4.5 hours for 395 frames.
