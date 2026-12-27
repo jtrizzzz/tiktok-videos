@@ -19,7 +19,7 @@ On December 26, 2026 James said: hyper realistic, more detail and character in e
 - Average brightness 85 to 155, space and dusk may be darker. Blown out under 3 percent.
 
 ## Time. The render decides everything
-2 cores. 864x1536 with 6 samples is about 27 s a frame, 720x1280 about 20 s, and 15 real frames are needed per second of video. A 30 second video is 440 frames: about 3.3 hours at 864, 2.5 hours at 720. Finishing takes about 45 minutes more. So: script, facts and plan in 20 minutes, building and stills in 60, then render. If under 3 hours 20 minutes are left before the slot when you start the render, use 720 (change it in render.sh). Keep the video at 28 to 32 seconds. Leave the CPU alone while it renders.
+Runs start about 7 hours before the slot, at 12:33 am and 12:33 pm New York time. 2 cores. 864x1536 with 6 samples is about 27 s a frame, 720x1280 about 20 s, and 15 real frames are needed per second of video. A 30 second video is 440 frames: about 3.3 hours at 864, 2.5 hours at 720. Finishing takes about 45 minutes more. So: script, facts and plan in 20 minutes, building and stills in 60, then render. Rendering at 864 needs at least 4 hours 30 minutes left before the slot, finishing and posting included. With less than that, use 720 (change it in render.sh). Keep the video at 28 to 32 seconds. Leave the CPU alone while it renders.
 
 ## Steps (from big/)
 0. Read episodes.json. Pick a rule, a place and an ending clearly different from the last five. A new place needs new models, not new words on the old yard.
