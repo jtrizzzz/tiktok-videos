@@ -52,3 +52,5 @@ Voice near -15 dB, effects, ambience and music each about 14 to 16 dB under it. 
 - comp.py keeps only frames within 5 of the current one. The rewind walks backwards, so without that it fills the memory and the machine kills it. If one half dies, run python3 comp.py part A B part0.mp4 again and join the halves.
 - Text that states a height must not appear before you are there.
 - Never run two tests while the render is going: each one costs it minutes.
+- From where you sit on something huge, its own cut faces are edge-on and never show: plan the looks at what you can see (the drop past your feet, the ground, the horizon), and hide the body and its shadow when the camera leans into it, or it paints black blobs.
+- Objects swallowed by a growing thing: test their bounding-box centre, not their origin, since many meshes are built at the world origin.

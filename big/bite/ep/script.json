@@ -1,0 +1,92 @@
+[
+{
+"scene": "hook",
+"text": "You're sitting on a sandwich.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "It's a million feet long.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "park",
+"text": "Every bite makes your sub ten times bigger.",
+"gap": 0.25
+},
+{
+"scene": "park",
+"text": "Dad says, you have to finish it.",
+"gap": 0.45
+},
+{
+"scene": "b1",
+"text": "Bite one. Ten feet.",
+"gap": 0.25
+},
+{
+"scene": "b1",
+"text": "So you climb on.",
+"gap": 0.6
+},
+{
+"scene": "b2",
+"text": "Bite two. A hundred feet.",
+"gap": 0.9
+},
+{
+"scene": "b3",
+"text": "Bite three. A thousand.",
+"gap": 0.25
+},
+{
+"scene": "b3",
+"text": "There goes the park.",
+"gap": 0.9
+},
+{
+"scene": "b4",
+"text": "Bite four. Ten thousand.",
+"gap": 0.25
+},
+{
+"scene": "b4",
+"text": "That's the whole city.",
+"gap": 0.9
+},
+{
+"scene": "b5",
+"text": "Bite five. A hundred thousand.",
+"gap": 0.25
+},
+{
+"scene": "b5",
+"text": "Right through a cloud.",
+"gap": 0.9
+},
+{
+"scene": "b6",
+"text": "Bite six. A million.",
+"gap": 0.3
+},
+{
+"scene": "b6",
+"text": "The sky turns black.",
+"gap": 1.2
+},
+{
+"scene": "end",
+"text": "Dad said, finish it.",
+"gap": 0.5
+},
+{
+"scene": "end",
+"text": "This could take a while.",
+"gap": 1.4
+}
+]
