@@ -1,0 +1,20 @@
+[
+{"scene":"hook","text":"You're on a stepladder.","gap":0.1},
+{"scene":"hook","text":"It's a hundred and fourteen miles tall.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"yard","text":"Dad wants the lights down before New Year's.","gap":0.3},
+{"scene":"yard","text":"You're one inch short.","gap":0.3},
+{"scene":"yard","text":"And every tiptoe makes the ladder ten times taller.","gap":0.45},
+{"scene":"t1","text":"Tiptoe one. Sixty feet.","gap":0.25},
+{"scene":"t1","text":"Way past the roof.","gap":0.9},
+{"scene":"t2","text":"Tiptoe two. Six hundred.","gap":0.25},
+{"scene":"t2","text":"Sorry, neighbors.","gap":0.9},
+{"scene":"t3","text":"Tiptoe three. Six thousand.","gap":0.25},
+{"scene":"t3","text":"That's the whole town.","gap":0.9},
+{"scene":"t4","text":"Tiptoe four. Sixty thousand.","gap":0.25},
+{"scene":"t4","text":"That plane is under your feet.","gap":0.9},
+{"scene":"t5","text":"Tiptoe five. A hundred and fourteen miles.","gap":0.3},
+{"scene":"t5","text":"Welcome to space.","gap":1.2},
+{"scene":"end","text":"You were one inch short.","gap":0.5},
+{"scene":"end","text":"Now you're slightly too high.","gap":1.4}
+]
