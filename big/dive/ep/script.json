@@ -1,0 +1,92 @@
+[
+{
+"scene": "hook",
+"text": "You're on the high dive.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "It's a hundred and eighty nine miles high.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "pool",
+"text": "It's only ten feet. Your friends are waiting.",
+"gap": 0.3
+},
+{
+"scene": "pool",
+"text": "The lifeguard says jump, or climb down.",
+"gap": 0.3
+},
+{
+"scene": "pool",
+"text": "And every time you chicken out, it gets ten times higher.",
+"gap": 0.45
+},
+{
+"scene": "c1",
+"text": "Nope. A hundred feet.",
+"gap": 0.25
+},
+{
+"scene": "c1",
+"text": "Your friends look tiny.",
+"gap": 0.9
+},
+{
+"scene": "c2",
+"text": "Nope. A thousand.",
+"gap": 0.25
+},
+{
+"scene": "c2",
+"text": "Look at all those pools.",
+"gap": 0.9
+},
+{
+"scene": "c3",
+"text": "Nope. Ten thousand.",
+"gap": 0.25
+},
+{
+"scene": "c3",
+"text": "That's above the clouds.",
+"gap": 0.9
+},
+{
+"scene": "c4",
+"text": "Nope. A hundred thousand.",
+"gap": 0.25
+},
+{
+"scene": "c4",
+"text": "Still not jumping.",
+"gap": 0.9
+},
+{
+"scene": "c5",
+"text": "Nope. A hundred and eighty nine miles.",
+"gap": 0.3
+},
+{
+"scene": "c5",
+"text": "Welcome to space.",
+"gap": 1.2
+},
+{
+"scene": "end",
+"text": "The lifeguard said jump, or climb down.",
+"gap": 0.5
+},
+{
+"scene": "end",
+"text": "That's a long climb.",
+"gap": 1.4
+}
+]
