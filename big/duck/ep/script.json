@@ -1,0 +1,92 @@
+[
+{
+"scene": "hook",
+"text": "You're sitting on a rubber duck.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "Its head is in space.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "lake",
+"text": "It's a blow-up duck. Four feet tall.",
+"gap": 0.3
+},
+{
+"scene": "lake",
+"text": "Dad says stay where he can see you.",
+"gap": 0.3
+},
+{
+"scene": "lake",
+"text": "And every squeeze makes it ten times bigger.",
+"gap": 0.45
+},
+{
+"scene": "c1",
+"text": "Squeak. Forty feet.",
+"gap": 0.25
+},
+{
+"scene": "c1",
+"text": "Dad's watching.",
+"gap": 0.8
+},
+{
+"scene": "c2",
+"text": "Squeak. Four hundred.",
+"gap": 0.25
+},
+{
+"scene": "c2",
+"text": "That's the whole lake.",
+"gap": 0.8
+},
+{
+"scene": "c3",
+"text": "Squeak. Four thousand.",
+"gap": 0.25
+},
+{
+"scene": "c3",
+"text": "The lake's somewhere under its chin.",
+"gap": 0.8
+},
+{
+"scene": "c4",
+"text": "Squeak. Forty thousand.",
+"gap": 0.25
+},
+{
+"scene": "c4",
+"text": "A plane just went past its face.",
+"gap": 0.8
+},
+{
+"scene": "c5",
+"text": "Squeak. Seventy six miles.",
+"gap": 0.3
+},
+{
+"scene": "c5",
+"text": "You're just short of space.",
+"gap": 1.1
+},
+{
+"scene": "end",
+"text": "Dad said stay where he can see you.",
+"gap": 0.5
+},
+{
+"scene": "end",
+"text": "Everyone can see you.",
+"gap": 1.4
+}
+]
