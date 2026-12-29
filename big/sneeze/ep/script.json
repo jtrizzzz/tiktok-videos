@@ -1,0 +1,18 @@
+[
+{"scene":"hook","text":"You're smaller than a grain of salt.","gap":0.1},
+{"scene":"hook","text":"That ball is pollen.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"yard","text":"Dandelions make you sneeze.","gap":0.25},
+{"scene":"yard","text":"Dad's about to turn the sprinkler on.","gap":0.3},
+{"scene":"yard","text":"And every sneeze makes you ten times smaller.","gap":0.45},
+{"scene":"c1","text":"Achoo. Six inches.","gap":0.25},
+{"scene":"c1","text":"The dandelions are taller than you.","gap":1.0},
+{"scene":"c2","text":"Achoo. Point six inches.","gap":0.25},
+{"scene":"c2","text":"The grass is a forest.","gap":1.0},
+{"scene":"c3","text":"Achoo. Smaller than an ant.","gap":0.25},
+{"scene":"c3","text":"Please keep walking.","gap":1.0},
+{"scene":"c4","text":"Achoo. Six thousandths of an inch.","gap":0.3},
+{"scene":"c4","text":"Nobody even said bless you.","gap":1.0},
+{"scene":"end","text":"Dad turned the sprinkler on.","gap":0.5},
+{"scene":"end","text":"One drop is plenty.","gap":1.5}
+]

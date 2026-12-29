@@ -1,1 +1,147 @@
-{"episodes": [{"id": "penny", "title": "One Penny That Doubles Every Day", "rule": "a penny doubles every day", "places": "desk, living room, street, city, mountains, Moon, Earth", "ending": "back to one penny", "posted": false}, {"id": "dig", "title": "What If Every Dig Went Twice As Deep?", "rule": "every dig goes twice as deep", "places": "yard, shaft, subway, fossil, crystal cave, lava, core, ocean", "ending": "you made a drain in the ocean", "posted": true}, {"id": "bike", "title": "What If Every Pedal Made You Twice As Fast?", "rule": "every pedal doubles your speed", "places": "street, town, highway, runway, desert, ocean, Earth orbit, Moon, Saturn rings, light speed, galaxy", "ending": "the chain snaps and there are no brakes", "posted": true}, {"id": "snow", "title": "What If Your Snowball Doubled Every Roll?", "rule": "a snowball doubles in size every roll, and you ride on top", "places": "yard, street, town with a Christmas tree, hills, mountains at sunset, stratosphere, orbit, space station, Moon, Earth", "ending": "it rolls in front of the Sun: Mom said be home before dark, you are the dark", "posted": true}, {"id": "shrink", "title": "What If Every Blink Made You Half As Tall?", "rule": "every blink halves your height, from 1.7 m to 1.55 pm", "places": "bedroom at night, under the bed with a flashlight, toy bricks, an ant, a dust mite, a hair, germs, a virus, air molecules, atoms, a tiny world inside an atom", "ending": "inside an atom there is a tiny world with your house: your brother was right", "posted": true}, {"id": "slide", "title": "What If Every Bend Made Your Slide Twice As Long?", "rule": "every bend doubles the length of your slide, from 10 ft to 31,775 miles", "places": "treehouse in the back yard, over rooftops with chimneys, down Main Street, through forest treetops with a branch to duck, a deep canyon at sunset, a coast with a lighthouse at dusk, a container ship at night, desert dunes at dawn with a hot air balloon, home street", "ending": "the slide wraps around the Earth and drops you in your own back yard: Mom said one last go, technically it still is", "posted": true}, {"id": "tramp", "title": "What If Every Bounce Went 10 Times Higher?", "rule": "every trampoline bounce goes ten times higher, from 1 foot to 1,000,000 feet, all seven shown", "places": "one real back yard seen from higher and higher: neighbours, the whole town, through a cloud, the edge of space, space over the US East Coast, the same yard at dusk", "ending": "you fall back and Dad has packed the trampoline up: a taped box and a pale circle in the grass", "look": "realistic, Blender path tracing", "posted": true}, {"id": "bite", "title": "What If Every Bite Made Your Sandwich 10 Times Bigger?", "rule": "every bite makes your footlong sub ten times bigger, from 1 ft to 1,000,000 ft, you ride on top of it, six bites shown", "places": "picnic blanket in a big city park with Dad at the grill, on top of the sub over the park, the downtown towers, a great lake coastline through a cloud, 47 miles up over the Midwest with a black sky", "ending": "Dad said you have to finish it: you sit on a 189 mile sub over the curved Earth, this could take a while", "look": "realistic, Blender path tracing", "posted": true}, {"id": "castle", "title": "What If Every Pat Made Your Sandcastle 10 Times Taller?", "rule": "every pat makes your 6 inch sandcastle ten times bigger, from 6 in to 500,000 ft, six pats shown, it grows out to sea from the foot of its stairs and you sit at the top of the stairs", "places": "a Gulf coast beach in the afternoon with Dad, towels, umbrellas, a pier, a lifeguard tower, pastel hotels and palms, the beach town from above, the whole coast, over the clouds with an airliner below, 95 miles up over Florida", "ending": "Dad forgot the umbrella: the castle's shadow now lies across the whole town and far inland, its battlements drawn on the Earth", "look": "realistic, Blender path tracing", "posted": true}, {"id": "ladder", "title": "What If Every Tiptoe Made Your Ladder 10 Times Taller?", "rule": "every tiptoe makes your 6 ft stepladder ten times taller, from 6 ft to 600,000 ft, five tiptoes shown, it grows about its back feet by the house wall and you stand on the top step, turning round after tiptoe two", "places": "a winter side yard with Dad holding a box of lights, the gutter with old bulb lights just out of reach, over our roof and chimney, the neighbourhood from 400 ft, the whole town with the ladder's long shadow, 40,000 ft over the clouds with an airliner below, 76 miles up over the Carolinas", "ending": "you were one inch short of the lights: now you're slightly too high, looking down past your sneakers at the Earth", "look": "realistic, Blender path tracing", "posted": true}, {"id": "dive", "title": "What If Chickening Out Made the High Dive 10 Times Higher?", "rule": "every time you chicken out on the 10 ft springboard it gets ten times bigger, from 10 ft to 1,000,000 ft, five chicken-outs shown, it grows about the point on the water under its front edge so you always stand right over the pool", "places": "a desert town pool on a summer afternoon with friends treading water below, a lifeguard in red, lane ropes, loungers, umbrellas, shade sails, palms and saguaros, the stucco town full of backyard pools from 1,000 ft, above the clouds at 10,000 ft, the desert at 100,000 ft, 189 miles up over Arizona and the Gulf of California", "ending": "the lifeguard said jump or climb down: now it's a 189 mile climb, looking down past your water shoes at the Earth", "look": "realistic, Blender path tracing", "posted": "tiktok only: YouTube refused it, Buffer daily posting limit"}, {"id": "duck", "title": "What If Every Squeeze Made Your Rubber Duck 10 Times Bigger?", "rule": "every squeeze makes your 4 ft blow-up duck ten times bigger, from 4 ft to 400,000 ft, five squeezes shown, it grows about the point under your seat on its beak, 8 cm from the tip", "places": "a north woods lake in Minnesota on a still afternoon with Dad fishing off the dock, a log cabin, a red canoe, Adirondack chairs, a loon, a pontoon boat, the whole lake with its pine islands from 98 m, forest and lakes to the horizon from 980 m, above the clouds with an airliner passing its face, 61 miles up with the Earth's limb below", "ending": "Dad said stay where he can see you: the duck's head is in space, so everyone can see you", "look": "realistic, Blender path tracing", "posted": true}], "ideas": ["every time you tap the glass you shrink ten times, down into your own fish tank: gravel boulders, a snail the size of a bus, the filter's whirlpool", "every page you turn makes the library book ten times longer, until the shelves become a canyon and you are lost in the stacks", "every candle you blow out sends you ten years forward in the same kitchen, until the house is a ruin in a forest", "every time you knock on the snow fort it doubles, sideways across the town, until it is a wall across the state", "every sneeze makes you ten times smaller in your own back garden: grass like a forest, an ant like a horse, a dewdrop like a pool", "every step takes you twice as far", "your balloon doubles in size with every breath", "every time you blink a hundred years pass, then a thousand", "every drop of rain is twice as big as the last", "your elevator goes up twice as many floors at every stop", "gravity gets twice as strong every ten seconds", "every sip makes your drink twice as big: cup, bathtub, pool, lake, ocean", "every floor your elevator climbs is twice as tall as the last", "every time you sneeze, the wind doubles: hat, umbrella, kite, roof, clouds", "every coin you drop lands twice as far down: well, mine, cave, ocean trench", "every scoop makes your ice cream cone twice as tall", "every flick of the light switch makes the night ten times darker, from one bedroom window to the whole street, city and stars", "every sneeze makes your bubble gum bubble ten times bigger, until it floats you off the school field", "every page you turn makes your library book ten times longer, until the shelves become a canyon", "every candle you blow out makes your birthday cake ten times taller", "every time you knock, your snow fort doubles in size until it is a mountain range", "every lap makes the school running track twice as long, until it wraps the state", "every time you hit snooze your alarm clock gets ten times bigger, until your bedroom is inside it", "every time you say I'm not hungry your plate of spaghetti doubles, from a kitchen table to a city", "every time you wind it, your toy robot takes a step ten times longer, from the kitchen floor across the state", "every time you tap the glass, your goldfish bowl gets ten times bigger, until the house sits inside it"]}
+{
+ "episodes": [
+  {
+   "id": "penny",
+   "title": "One Penny That Doubles Every Day",
+   "rule": "a penny doubles every day",
+   "places": "desk, living room, street, city, mountains, Moon, Earth",
+   "ending": "back to one penny",
+   "posted": false
+  },
+  {
+   "id": "dig",
+   "title": "What If Every Dig Went Twice As Deep?",
+   "rule": "every dig goes twice as deep",
+   "places": "yard, shaft, subway, fossil, crystal cave, lava, core, ocean",
+   "ending": "you made a drain in the ocean",
+   "posted": true
+  },
+  {
+   "id": "bike",
+   "title": "What If Every Pedal Made You Twice As Fast?",
+   "rule": "every pedal doubles your speed",
+   "places": "street, town, highway, runway, desert, ocean, Earth orbit, Moon, Saturn rings, light speed, galaxy",
+   "ending": "the chain snaps and there are no brakes",
+   "posted": true
+  },
+  {
+   "id": "snow",
+   "title": "What If Your Snowball Doubled Every Roll?",
+   "rule": "a snowball doubles in size every roll, and you ride on top",
+   "places": "yard, street, town with a Christmas tree, hills, mountains at sunset, stratosphere, orbit, space station, Moon, Earth",
+   "ending": "it rolls in front of the Sun: Mom said be home before dark, you are the dark",
+   "posted": true
+  },
+  {
+   "id": "shrink",
+   "title": "What If Every Blink Made You Half As Tall?",
+   "rule": "every blink halves your height, from 1.7 m to 1.55 pm",
+   "places": "bedroom at night, under the bed with a flashlight, toy bricks, an ant, a dust mite, a hair, germs, a virus, air molecules, atoms, a tiny world inside an atom",
+   "ending": "inside an atom there is a tiny world with your house: your brother was right",
+   "posted": true
+  },
+  {
+   "id": "slide",
+   "title": "What If Every Bend Made Your Slide Twice As Long?",
+   "rule": "every bend doubles the length of your slide, from 10 ft to 31,775 miles",
+   "places": "treehouse in the back yard, over rooftops with chimneys, down Main Street, through forest treetops with a branch to duck, a deep canyon at sunset, a coast with a lighthouse at dusk, a container ship at night, desert dunes at dawn with a hot air balloon, home street",
+   "ending": "the slide wraps around the Earth and drops you in your own back yard: Mom said one last go, technically it still is",
+   "posted": true
+  },
+  {
+   "id": "tramp",
+   "title": "What If Every Bounce Went 10 Times Higher?",
+   "rule": "every trampoline bounce goes ten times higher, from 1 foot to 1,000,000 feet, all seven shown",
+   "places": "one real back yard seen from higher and higher: neighbours, the whole town, through a cloud, the edge of space, space over the US East Coast, the same yard at dusk",
+   "ending": "you fall back and Dad has packed the trampoline up: a taped box and a pale circle in the grass",
+   "look": "realistic, Blender path tracing",
+   "posted": true
+  },
+  {
+   "id": "bite",
+   "title": "What If Every Bite Made Your Sandwich 10 Times Bigger?",
+   "rule": "every bite makes your footlong sub ten times bigger, from 1 ft to 1,000,000 ft, you ride on top of it, six bites shown",
+   "places": "picnic blanket in a big city park with Dad at the grill, on top of the sub over the park, the downtown towers, a great lake coastline through a cloud, 47 miles up over the Midwest with a black sky",
+   "ending": "Dad said you have to finish it: you sit on a 189 mile sub over the curved Earth, this could take a while",
+   "look": "realistic, Blender path tracing",
+   "posted": true
+  },
+  {
+   "id": "castle",
+   "title": "What If Every Pat Made Your Sandcastle 10 Times Taller?",
+   "rule": "every pat makes your 6 inch sandcastle ten times bigger, from 6 in to 500,000 ft, six pats shown, it grows out to sea from the foot of its stairs and you sit at the top of the stairs",
+   "places": "a Gulf coast beach in the afternoon with Dad, towels, umbrellas, a pier, a lifeguard tower, pastel hotels and palms, the beach town from above, the whole coast, over the clouds with an airliner below, 95 miles up over Florida",
+   "ending": "Dad forgot the umbrella: the castle's shadow now lies across the whole town and far inland, its battlements drawn on the Earth",
+   "look": "realistic, Blender path tracing",
+   "posted": true
+  },
+  {
+   "id": "ladder",
+   "title": "What If Every Tiptoe Made Your Ladder 10 Times Taller?",
+   "rule": "every tiptoe makes your 6 ft stepladder ten times taller, from 6 ft to 600,000 ft, five tiptoes shown, it grows about its back feet by the house wall and you stand on the top step, turning round after tiptoe two",
+   "places": "a winter side yard with Dad holding a box of lights, the gutter with old bulb lights just out of reach, over our roof and chimney, the neighbourhood from 400 ft, the whole town with the ladder's long shadow, 40,000 ft over the clouds with an airliner below, 76 miles up over the Carolinas",
+   "ending": "you were one inch short of the lights: now you're slightly too high, looking down past your sneakers at the Earth",
+   "look": "realistic, Blender path tracing",
+   "posted": true
+  },
+  {
+   "id": "dive",
+   "title": "What If Chickening Out Made the High Dive 10 Times Higher?",
+   "rule": "every time you chicken out on the 10 ft springboard it gets ten times bigger, from 10 ft to 1,000,000 ft, five chicken-outs shown, it grows about the point on the water under its front edge so you always stand right over the pool",
+   "places": "a desert town pool on a summer afternoon with friends treading water below, a lifeguard in red, lane ropes, loungers, umbrellas, shade sails, palms and saguaros, the stucco town full of backyard pools from 1,000 ft, above the clouds at 10,000 ft, the desert at 100,000 ft, 189 miles up over Arizona and the Gulf of California",
+   "ending": "the lifeguard said jump or climb down: now it's a 189 mile climb, looking down past your water shoes at the Earth",
+   "look": "realistic, Blender path tracing",
+   "posted": "tiktok only: YouTube refused it, Buffer daily posting limit"
+  },
+  {
+   "id": "duck",
+   "title": "What If Every Squeeze Made Your Rubber Duck 10 Times Bigger?",
+   "rule": "every squeeze makes your 4 ft blow-up duck ten times bigger, from 4 ft to 400,000 ft, five squeezes shown, it grows about the point under your seat on its beak, 8 cm from the tip",
+   "places": "a north woods lake in Minnesota on a still afternoon with Dad fishing off the dock, a log cabin, a red canoe, Adirondack chairs, a loon, a pontoon boat, the whole lake with its pine islands from 98 m, forest and lakes to the horizon from 980 m, above the clouds with an airliner passing its face, 61 miles up with the Earth's limb below",
+   "ending": "Dad said stay where he can see you: the duck's head is in space, so everyone can see you",
+   "look": "realistic, Blender path tracing",
+   "posted": true
+  },
+  {
+   "id": "sneeze",
+   "title": "What If Every Sneeze Made You 10 Times Smaller?",
+   "rule": "every sneeze makes you ten times smaller, from 5 ft to 0.006 in, four sneezes shown, you shrink about the spot of lawn you stand on",
+   "places": "a back yard on a sunny afternoon with Dad at the tap by the house, a green oscillating sprinkler and hose, dandelions everywhere; the lawn from 6 in with a dandelion towering over you; a grass forest at 0.6 in with a ladybug; the soil at 0.06 in with a black garden ant walking past; sand grains like boulders and dandelion pollen like soccer balls at 0.006 in",
+   "ending": "Dad turns the sprinkler on: you look up through the grass at a falling drop 13 times your height, it lands on you and you are inside it",
+   "look": "realistic, Blender path tracing, no space: shrinking into the lawn",
+   "posted": {
+    "tiktok": "shareNow 2026-12-28 10:43 pm New York",
+    "youtube": "scheduled 2026-12-29 2:26 pm New York, kept 24 h clear of the 2:16 pm Dec 28 Short"
+   }
+  }
+ ],
+ "ideas": [
+  "every time you tap the glass you shrink ten times, down into your own fish tank: gravel boulders, a snail the size of a bus, the filter's whirlpool",
+  "every page you turn makes the library book ten times longer, until the shelves become a canyon and you are lost in the stacks",
+  "every candle you blow out sends you ten years forward in the same kitchen, until the house is a ruin in a forest",
+  "every time you knock on the snow fort it doubles, sideways across the town, until it is a wall across the state",
+  "every step takes you twice as far",
+  "your balloon doubles in size with every breath",
+  "every time you blink a hundred years pass, then a thousand",
+  "every drop of rain is twice as big as the last",
+  "your elevator goes up twice as many floors at every stop",
+  "gravity gets twice as strong every ten seconds",
+  "every sip makes your drink twice as big: cup, bathtub, pool, lake, ocean",
+  "every floor your elevator climbs is twice as tall as the last",
+  "every time you sneeze, the wind doubles: hat, umbrella, kite, roof, clouds",
+  "every coin you drop lands twice as far down: well, mine, cave, ocean trench",
+  "every scoop makes your ice cream cone twice as tall",
+  "every flick of the light switch makes the night ten times darker, from one bedroom window to the whole street, city and stars",
+  "every sneeze makes your bubble gum bubble ten times bigger, until it floats you off the school field",
+  "every page you turn makes your library book ten times longer, until the shelves become a canyon",
+  "every candle you blow out makes your birthday cake ten times taller",
+  "every time you knock, your snow fort doubles in size until it is a mountain range",
+  "every lap makes the school running track twice as long, until it wraps the state",
+  "every time you hit snooze your alarm clock gets ten times bigger, until your bedroom is inside it",
+  "every time you say I'm not hungry your plate of spaghetti doubles, from a kitchen table to a city",
+  "every time you wind it, your toy robot takes a step ten times longer, from the kitchen floor across the state",
+  "every time you tap the glass, your goldfish bowl gets ten times bigger, until the house sits inside it",
+  "every time you rub the lamp your goldfish's tank gets ten times longer, sideways across the house, the street and the town, and you swim along it",
+  "every time you knock on the old tree, ten years pass in the same back yard: the house ages, the tree grows, the town changes, the forest comes back"
+ ]
+}
