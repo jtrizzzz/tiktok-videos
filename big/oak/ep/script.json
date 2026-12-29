@@ -1,0 +1,18 @@
+[
+{"scene":"hook","text":"It's the year 3137.","gap":0.1},
+{"scene":"hook","text":"This was our back yard.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"yard","text":"Dad just planted a baby oak.","gap":0.25},
+{"scene":"yard","text":"He says it'll outlive us all.","gap":0.3},
+{"scene":"yard","text":"And every knock on the old tree skips ten times more years.","gap":0.45},
+{"scene":"c1","text":"Knock knock. One year.","gap":0.25},
+{"scene":"c1","text":"Dad is still out here.","gap":0.9},
+{"scene":"c2","text":"Knock knock. Ten years.","gap":0.25},
+{"scene":"c2","text":"Dad's hair went grey.","gap":0.9},
+{"scene":"c3","text":"Knock knock. A hundred years.","gap":0.25},
+{"scene":"c3","text":"Nobody lives here anymore.","gap":0.9},
+{"scene":"c4","text":"Knock knock. A thousand years.","gap":0.25},
+{"scene":"c4","text":"The house is gone.","gap":0.9},
+{"scene":"end","text":"Dad was right.","gap":0.4},
+{"scene":"end","text":"It outlived all of us.","gap":1.4}
+]
