@@ -1,0 +1,72 @@
+[
+{
+"scene": "hook",
+"text": "This is my whole street.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "Under eighty-three feet of snow.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "yard",
+"text": "Dad is shoveling one inch of snow.",
+"gap": 0.25
+},
+{
+"scene": "yard",
+"text": "He says school is still on.",
+"gap": 0.3
+},
+{
+"scene": "yard",
+"text": "And every flip of my snow globe makes the snow ten times deeper.",
+"gap": 0.6
+},
+{
+"scene": "c1",
+"text": "Flip. Ten inches.",
+"gap": 0.25
+},
+{
+"scene": "c1",
+"text": "Dad needs a bigger shovel.",
+"gap": 1.4
+},
+{
+"scene": "c2",
+"text": "Flip. A hundred inches.",
+"gap": 0.25
+},
+{
+"scene": "c2",
+"text": "Where did our car go?",
+"gap": 1.4
+},
+{
+"scene": "c3",
+"text": "Flip. A thousand inches.",
+"gap": 0.25
+},
+{
+"scene": "c3",
+"text": "Only the church is left.",
+"gap": 1.4
+},
+{
+"scene": "end",
+"text": "School is cancelled.",
+"gap": 0.4
+},
+{
+"scene": "end",
+"text": "Dad is still shoveling.",
+"gap": 2.2
+}
+]

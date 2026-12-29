@@ -276,7 +276,7 @@ def join(objs,name,hide=False):
             mp.append(ms.index(m))
         Mi.append(np.array(mp,np.int32)[np.clip(mi,0,len(mp)-1)]);nv+=n;nl+=k;ev.to_mesh_clear()
     c=np.concatenate;me=bpy.data.meshes.new(name);me.vertices.add(nv);me.vertices.foreach_set('co',c(V).ravel());me.loops.add(nl);me.loops.foreach_set('vertex_index',c(Lv));Ls=c(Ls);me.polygons.add(len(Ls));me.polygons.foreach_set('loop_start',Ls);[me.materials.append(m) for m in ms];me.polygons.foreach_set('material_index',c(Mi));me.polygons.foreach_set('use_smooth',c(Sm));me.update(calc_edges=True)
-    for o in al:bpy.data.objects.remove(o)
+    bpy.data.batch_remove(al)
     return link(bpy.data.objects.new(name,me),hide)
 def new_objects(fn,*a,**k):
     b=set(S().objects);fn(*a,**k);return [o for o in S().objects if o not in b and not o.parent]
