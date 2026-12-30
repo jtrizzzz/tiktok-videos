@@ -1,0 +1,16 @@
+[
+{"scene":"hook","text":"This hose reaches ten thousand feet.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"yard","text":"Dad said water the tomatoes.","gap":0.3},
+{"scene":"yard","text":"But every squeeze shoots ten times farther.","gap":1.0},
+{"scene":"c1","text":"Squeeze. Ten feet.","gap":0.25},
+{"scene":"c1","text":"Right over the tomatoes.","gap":1.5},
+{"scene":"c2","text":"Squeeze. A hundred feet.","gap":0.25},
+{"scene":"c2","text":"The neighbors' car is clean now.","gap":1.5},
+{"scene":"c3","text":"Squeeze. A thousand feet.","gap":0.25},
+{"scene":"c3","text":"Rain delay at the ball field.","gap":1.5},
+{"scene":"c4","text":"Squeeze. Ten thousand feet.","gap":0.25},
+{"scene":"c4","text":"That's the next town.","gap":1.3},
+{"scene":"end","text":"Dad came over to check.","gap":0.5},
+{"scene":"end","text":"The tomatoes are bone dry.","gap":2.0}
+]
