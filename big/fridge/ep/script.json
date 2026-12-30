@@ -1,0 +1,67 @@
+[
+{
+"scene": "hook",
+"text": "This is my fridge.",
+"gap": 0.1
+},
+{
+"scene": "hook",
+"text": "It's two thousand feet deep.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "yard",
+"text": "Dad needs milk for his cereal.",
+"gap": 0.3
+},
+{
+"scene": "yard",
+"text": "But every time I open our fridge, it gets ten times bigger inside.",
+"gap": 1.1
+},
+{
+"scene": "c1",
+"text": "Open. Twenty feet deep.",
+"gap": 0.25
+},
+{
+"scene": "c1",
+"text": "The eggs are beach balls.",
+"gap": 1.8
+},
+{
+"scene": "c2",
+"text": "Open. Two hundred feet.",
+"gap": 0.25
+},
+{
+"scene": "c2",
+"text": "The ketchup is taller than our house.",
+"gap": 1.8
+},
+{
+"scene": "c3",
+"text": "Open. Two thousand feet.",
+"gap": 0.25
+},
+{
+"scene": "c3",
+"text": "The ketchup is a skyscraper.",
+"gap": 1.1
+},
+{
+"scene": "end",
+"text": "Wait.",
+"gap": 0.35
+},
+{
+"scene": "end",
+"text": "The milk was in the door.",
+"gap": 2.2
+}
+]
