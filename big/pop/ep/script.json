@@ -1,0 +1,72 @@
+[
+{
+"scene": "hook",
+"text": "This is five million pieces of popcorn.",
+"gap": 0.3
+},
+{
+"scene": "rew",
+"text": "Here's how that happened.",
+"gap": 0.4
+},
+{
+"scene": "yard",
+"text": "Movie night. Dad's making a second bowl.",
+"gap": 0.3
+},
+{
+"scene": "yard",
+"text": "But every time I shake mine, there's ten times more.",
+"gap": 1.2
+},
+{
+"scene": "c1",
+"text": "Shake. Five thousand.",
+"gap": 0.25
+},
+{
+"scene": "c1",
+"text": "It's all over the couch.",
+"gap": 1.8
+},
+{
+"scene": "c2",
+"text": "Shake. Fifty thousand.",
+"gap": 0.25
+},
+{
+"scene": "c2",
+"text": "I can't see my legs.",
+"gap": 1.8
+},
+{
+"scene": "c3",
+"text": "Shake. Half a million.",
+"gap": 0.25
+},
+{
+"scene": "c3",
+"text": "The floor is gone.",
+"gap": 1.8
+},
+{
+"scene": "c4",
+"text": "Shake. Five million.",
+"gap": 0.25
+},
+{
+"scene": "c4",
+"text": "The TV is gone.",
+"gap": 1.4
+},
+{
+"scene": "end",
+"text": "Then Dad opened the door.",
+"gap": 0.5
+},
+{
+"scene": "end",
+"text": "He made more.",
+"gap": 2.3
+}
+]
