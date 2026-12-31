@@ -165,6 +165,17 @@
    "direction": "sideways across the land, you never move",
    "posted": true,
    "where": "TikTok 2026-12-30 2:00 pm New York shareNow; YouTube scheduled 2026-12-31 2:46 pm New York, 24 h after the 2:36 pm Dec 30 Short and 10 h after the 12:46 am Dec 31 one"
+  },
+  {
+   "id": "sink",
+   "title": "What If Every Bubble Sank You 10 Times Deeper?",
+   "rule": "every bubble you blow sinks you ten times deeper, from 3 ft to 30,000 ft under the surface, four bubbles shown; pressure by NOAA's one atmosphere per 33 ft, checked with rho g h",
+   "places": "just under the surface beside Dad's boat over a coral reef with the sun's caustics, Dad up on the boat; the reef at 30 ft with corals, sponges, sea fans and a fish school, the hull and anchor line overhead; the reef wall at 300 ft with sun shafts fading out above; black water at 3,000 ft with an anglerfish and its glowing lure in your dive torch; the trench floor at 30,000 ft with nodules, sea cucumbers and brittle stars",
+   "ending": "Dad's sunglasses sink ahead of you the whole way and land in the trench mud; you grab them, and your last bubble gets away: now how do I unblow a bubble?",
+   "look": "realistic, Blender path tracing",
+   "direction": "straight down underwater, one dive",
+   "posted": true,
+   "where": "TikTok 2026-12-30 8:30 pm New York shareNow; YouTube scheduled 2027-01-01 12:56 am New York, 24 h after the 12:46 am Dec 31 Short and 10 h after the 2:46 pm Dec 31 one"
   }
  ],
  "ideas": [
@@ -180,7 +191,6 @@
   "every sip makes your drink twice as big: cup, bathtub, pool, lake, ocean",
   "every floor your elevator climbs is twice as tall as the last",
   "every time you sneeze, the wind doubles: hat, umbrella, kite, roof, clouds",
-  "every coin you drop lands twice as far down: well, mine, cave, ocean trench",
   "every scoop makes your ice cream cone twice as tall",
   "every flick of the light switch makes the night ten times darker, from one bedroom window to the whole street, city and stars",
   "every sneeze makes your bubble gum bubble ten times bigger, until it floats you off the school field",
@@ -198,8 +208,10 @@
   "every time you wind the music box the ballerina's room inside it gets ten times bigger, and you look in through the lid at a ballroom, then a palace hall",
   "every time you lift the lid of the toy chest it is ten times deeper inside, and you look down past toys stacked like a city into a canyon of blocks",
   "every time you clap, the bubble bath makes ten times more bubbles, until the foam pours out of the bathroom window onto the street",
-  "every time you hit the piñata it holds ten times more candy, until the backyard party is knee deep in wrapped sweets",
+  "every time you hit the pi\u00f1ata it holds ten times more candy, until the backyard party is knee deep in wrapped sweets",
   "every time you blow on your dandelion clock, the seeds fly ten times farther, sideways over the fields, a river and the next county, and you ride the last one",
-  "every time you ring the bike bell the street ahead gets ten times longer, and you ride it past farms, a desert and the coast"
+  "every time you ring the bike bell the street ahead gets ten times longer, and you ride it past farms, a desert and the coast",
+  "every time you hiccup the hot air balloon basket drops ten times lower, from treetops through a canyon to a cave under the desert",
+  "every time you sharpen your pencil the drawing on your desk grows ten times bigger, until the doodled castle fills the classroom"
  ]
 }

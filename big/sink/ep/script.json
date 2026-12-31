@@ -1,0 +1,16 @@
+[
+{"scene":"hook","text":"I'm thirty thousand feet under the sea.","gap":0.3},
+{"scene":"rew","text":"Here's how that happened.","gap":0.4},
+{"scene":"surf","text":"Dad dropped his sunglasses off the boat.","gap":0.3},
+{"scene":"surf","text":"But every bubble I blow sinks me ten times deeper.","gap":1.0},
+{"scene":"c1","text":"Bubble. Thirty feet.","gap":0.25},
+{"scene":"c1","text":"The reef. They're still sinking.","gap":1.4},
+{"scene":"c2","text":"Bubble. Three hundred feet.","gap":0.25},
+{"scene":"c2","text":"The sun is almost gone.","gap":1.4},
+{"scene":"c3","text":"Bubble. Three thousand feet.","gap":0.25},
+{"scene":"c3","text":"Something down here has a flashlight too.","gap":1.4},
+{"scene":"c4","text":"Bubble. Thirty thousand feet.","gap":0.25},
+{"scene":"c4","text":"Deeper than Everest is tall.","gap":1.2},
+{"scene":"end","text":"Got them.","gap":0.6},
+{"scene":"end","text":"Now how do I unblow a bubble?","gap":1.8}
+]
