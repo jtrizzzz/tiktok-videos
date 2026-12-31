@@ -1,0 +1,274 @@
+[
+ {
+  "shot": "hook_burp",
+  "start": 0,
+  "end": 1.25,
+  "f0": 0,
+  "f1": 38,
+  "line": 0
+ },
+ {
+  "shot": "hook_float",
+  "start": 1.25,
+  "end": 2.327,
+  "f0": 38,
+  "f1": 70,
+  "line": 0
+ },
+ {
+  "shot": "zeke_intro",
+  "start": 2.327,
+  "end": 3.241,
+  "f0": 70,
+  "f1": 97,
+  "line": 1
+ },
+ {
+  "shot": "soda_stack",
+  "start": 3.241,
+  "end": 4.979,
+  "f0": 97,
+  "f1": 149,
+  "line": 1
+ },
+ {
+  "shot": "break_burp",
+  "start": 4.979,
+  "end": 6.131,
+  "f0": 149,
+  "f1": 184,
+  "line": 2
+ },
+ {
+  "shot": "family_float",
+  "start": 6.131,
+  "end": 7.884,
+  "f0": 184,
+  "f1": 237,
+  "line": 2
+ },
+ {
+  "shot": "pancakes",
+  "start": 7.884,
+  "end": 9.474,
+  "f0": 237,
+  "f1": 284,
+  "line": 3
+ },
+ {
+  "shot": "dog_swim",
+  "start": 9.474,
+  "end": 11.029,
+  "f0": 284,
+  "f1": 331,
+  "line": 3
+ },
+ {
+  "shot": "thud",
+  "start": 11.029,
+  "end": 13.138,
+  "f0": 331,
+  "f1": 394,
+  "line": 4
+ },
+ {
+  "shot": "class_burp",
+  "start": 13.138,
+  "end": 14.114,
+  "f0": 394,
+  "f1": 423,
+  "line": 5
+ },
+ {
+  "shot": "class_float",
+  "start": 14.114,
+  "end": 15.899,
+  "f0": 423,
+  "f1": 477,
+  "line": 5
+ },
+ {
+  "shot": "pay_five",
+  "start": 15.899,
+  "end": 17.129,
+  "f0": 477,
+  "f1": 514,
+  "line": 6
+ },
+ {
+  "shot": "recess_float",
+  "start": 17.129,
+  "end": 18.496,
+  "f0": 514,
+  "f1": 555,
+  "line": 6
+ },
+ {
+  "shot": "money_800",
+  "start": 18.496,
+  "end": 20.377,
+  "f0": 555,
+  "f1": 611,
+  "line": 7
+ },
+ {
+  "shot": "captain",
+  "start": 20.377,
+  "end": 22.006,
+  "f0": 611,
+  "f1": 660,
+  "line": 8
+ },
+ {
+  "shot": "fair_soda",
+  "start": 22.006,
+  "end": 24.442,
+  "f0": 660,
+  "f1": 733,
+  "line": 9
+ },
+ {
+  "shot": "mega_burp",
+  "start": 24.442,
+  "end": 25.732,
+  "f0": 733,
+  "f1": 772,
+  "line": 10
+ },
+ {
+  "shot": "town_float",
+  "start": 25.732,
+  "end": 26.765,
+  "f0": 772,
+  "f1": 803,
+  "line": 10
+ },
+ {
+  "shot": "cars_cows",
+  "start": 26.765,
+  "end": 27.505,
+  "f0": 803,
+  "f1": 825,
+  "line": 11
+ },
+ {
+  "shot": "houses_up",
+  "start": 27.505,
+  "end": 29.265,
+  "f0": 825,
+  "f1": 878,
+  "line": 11
+ },
+ {
+  "shot": "try_burp",
+  "start": 29.265,
+  "end": 30.085,
+  "f0": 878,
+  "f1": 903,
+  "line": 12
+ },
+ {
+  "shot": "empty_can",
+  "start": 30.085,
+  "end": 31.475,
+  "f0": 903,
+  "f1": 944,
+  "line": 12
+ },
+ {
+  "shot": "planet_spread",
+  "start": 31.475,
+  "end": 33.002,
+  "f0": 944,
+  "f1": 990,
+  "line": 13
+ },
+ {
+  "shot": "ocean_bubbles",
+  "start": 33.002,
+  "end": 35.986,
+  "f0": 990,
+  "f1": 1080,
+  "line": 14
+ },
+ {
+  "shot": "space_zeke",
+  "start": 35.986,
+  "end": 38.092,
+  "f0": 1080,
+  "f1": 1143,
+  "line": 15
+ },
+ {
+  "shot": "baby_float",
+  "start": 38.092,
+  "end": 40.464,
+  "f0": 1143,
+  "f1": 1214,
+  "line": 16
+ },
+ {
+  "shot": "baby_burp",
+  "start": 40.464,
+  "end": 42.313,
+  "f0": 1214,
+  "f1": 1269,
+  "line": 17
+ },
+ {
+  "shot": "slam",
+  "start": 42.313,
+  "end": 44.288,
+  "f0": 1269,
+  "f1": 1329,
+  "line": 18
+ },
+ {
+  "shot": "land_houses",
+  "start": 44.288,
+  "end": 45.218,
+  "f0": 1329,
+  "f1": 1357,
+  "line": 19
+ },
+ {
+  "shot": "whale_splash",
+  "start": 45.218,
+  "end": 47.026,
+  "f0": 1357,
+  "f1": 1411,
+  "line": 19
+ },
+ {
+  "shot": "sister_power",
+  "start": 47.026,
+  "end": 48.714,
+  "f0": 1411,
+  "f1": 1461,
+  "line": 20
+ },
+ {
+  "shot": "news_baby",
+  "start": 48.714,
+  "end": 50.754,
+  "f0": 1461,
+  "f1": 1523,
+  "line": 21
+ },
+ {
+  "shot": "baby_soda",
+  "start": 50.754,
+  "end": 52.336,
+  "f0": 1523,
+  "f1": 1570,
+  "line": 22
+ },
+ {
+  "shot": "zeke_ask",
+  "start": 52.336,
+  "end": 55.67,
+  "f0": 1570,
+  "f1": 1670,
+  "line": 23
+ }
+]

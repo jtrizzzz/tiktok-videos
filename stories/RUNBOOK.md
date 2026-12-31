@@ -152,3 +152,5 @@ kit changes) to main:
 ```
 cd /home/claude/tiktok-videos && git add stories && git -c user.name=jtrizzzz -c user.email=jtrizzzz@users.noreply.github.com commit -qm "Story epN" && git -c push.negotiate=true push -q origin HEAD:main
 ```
+
+Lesson (ep20, wilder premises): pick a rule whose chaos can climb room, school, town, planet, space in one line each, end on a twist from a character we already met, and keep burst effects away from faces (rings only, no sparkles at the mouth) so close-ups stay crisp.

@@ -1,0 +1,21 @@
+{"music_stop": "I tried to burp it back, but my soda was empty.",
+ "events": [
+  {"type": "boing", "word": "burped", "occ": 0, "gain": 0.35},
+  {"type": "boing", "word": "gravity", "occ": 0, "gain": 0.3},
+  {"type": "click", "word": "soda", "occ": 0, "gain": 0.35},
+  {"type": "boing", "word": "burped", "shot": "break_burp", "gain": 0.35},
+  {"type": "boing", "word": "floated", "shot": "family_float", "gain": 0.3},
+  {"type": "boom", "word": "thud", "gain": 0.4},
+  {"type": "boing", "word": "floated", "shot": "class_float", "gain": 0.3},
+  {"type": "ding", "word": "dollars", "shot": "pay_five", "gain": 0.4},
+  {"type": "ticks", "shot": "money_800"},
+  {"type": "ding", "word": "dollars", "shot": "money_800", "gain": 0.45},
+  {"type": "ding", "word": "burp", "shot": "captain", "gain": 0.45},
+  {"type": "boing", "word": "mega", "gain": 0.4},
+  {"type": "boom", "word": "town", "shot": "town_float", "gain": 0.3},
+  {"type": "buzzer", "word": "empty", "gain": 0.2},
+  {"type": "boing", "word": "burp", "shot": "baby_burp", "gain": 0.3},
+  {"type": "boom", "word": "boom", "gain": 0.5},
+  {"type": "ding", "word": "junior", "gain": 0.45},
+  {"type": "boing", "word": "soda", "shot": "baby_soda", "gain": 0.35}
+ ]}

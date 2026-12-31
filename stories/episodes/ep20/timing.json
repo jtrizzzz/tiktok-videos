@@ -1,0 +1,1256 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.087,
+   "text": "What if every time you burped, gravity turned off?"
+  },
+  {
+   "scene": "",
+   "start": 2.427,
+   "end": 4.739,
+   "text": "My name is Zeke, and I drink way too much fizzy soda."
+  },
+  {
+   "scene": "",
+   "start": 5.079,
+   "end": 7.644,
+   "text": "At breakfast, I burped, and my whole family floated to the ceiling."
+  },
+  {
+   "scene": "",
+   "start": 7.984,
+   "end": 10.789,
+   "text": "Dad's pancakes stuck to the ceiling, and our dog swam through the air."
+  },
+  {
+   "scene": "",
+   "start": 11.129,
+   "end": 12.898,
+   "text": "One more burp, and gravity came back. Thud!"
+  },
+  {
+   "scene": "",
+   "start": 13.238,
+   "end": 15.659,
+   "text": "So I burped at school, and the whole class floated, desks and all."
+  },
+  {
+   "scene": "",
+   "start": 15.999,
+   "end": 18.256,
+   "text": "Kids paid five dollars for a zero gravity recess."
+  },
+  {
+   "scene": "",
+   "start": 18.596,
+   "end": 20.137,
+   "text": "I made eight hundred dollars in one week."
+  },
+  {
+   "scene": "",
+   "start": 20.477,
+   "end": 21.766,
+   "text": "Everyone called me Captain Burp."
+  },
+  {
+   "scene": "",
+   "start": 22.106,
+   "end": 24.202,
+   "text": "Then, at the town fair, I drank the biggest soda ever."
+  },
+  {
+   "scene": "",
+   "start": 24.542,
+   "end": 26.525,
+   "text": "My mega burp turned off gravity for the whole town."
+  },
+  {
+   "scene": "",
+   "start": 26.865,
+   "end": 29.025,
+   "text": "Cars, cows and houses drifted up past the clouds."
+  },
+  {
+   "scene": "",
+   "start": 29.365,
+   "end": 31.235,
+   "text": "I tried to burp it back, but my soda was empty."
+  },
+  {
+   "scene": "",
+   "start": 31.575,
+   "end": 32.762,
+   "text": "Then it spread to the whole planet."
+  },
+  {
+   "scene": "",
+   "start": 33.102,
+   "end": 35.746,
+   "text": "Oceans floated up in giant wobbly bubbles, with whales inside."
+  },
+  {
+   "scene": "",
+   "start": 36.086,
+   "end": 37.852,
+   "text": "I floated so high, I could see the whole Earth."
+  },
+  {
+   "scene": "",
+   "start": 38.192,
+   "end": 40.224,
+   "text": "Then my baby sister floated by, sipping her bottle."
+  },
+  {
+   "scene": "",
+   "start": 40.564,
+   "end": 41.813,
+   "text": "And she let out the tiniest burp."
+  },
+  {
+   "scene": "",
+   "start": 42.413,
+   "end": 44.048,
+   "text": "Boom! Gravity slammed back on everywhere."
+  },
+  {
+   "scene": "",
+   "start": 44.388,
+   "end": 46.786,
+   "text": "Every house, cow and whale landed right back where it belonged."
+  },
+  {
+   "scene": "",
+   "start": 47.126,
+   "end": 48.474,
+   "text": "Turns out, she has my power too."
+  },
+  {
+   "scene": "",
+   "start": 48.814,
+   "end": 50.514,
+   "text": "Now the news calls her Captain Burp Junior."
+  },
+  {
+   "scene": "",
+   "start": 50.854,
+   "end": 51.886,
+   "text": "And she just found my soda."
+  },
+  {
+   "scene": "",
+   "start": 52.436,
+   "end": 54.07,
+   "text": "What would you do if your burps turned off gravity?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.28,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.381,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.482,
+   "line": 0
+  },
+  {
+   "w": "time",
+   "t": 0.785,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.886,
+   "line": 0
+  },
+  {
+   "w": "burped,",
+   "t": 0.987,
+   "line": 0
+  },
+  {
+   "w": "gravity",
+   "t": 1.31,
+   "line": 0
+  },
+  {
+   "w": "turned",
+   "t": 1.613,
+   "line": 0
+  },
+  {
+   "w": "off?",
+   "t": 1.815,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.457,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.593,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.729,
+   "line": 1
+  },
+  {
+   "w": "Zeke,",
+   "t": 2.865,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.165,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.301,
+   "line": 1
+  },
+  {
+   "w": "drink",
+   "t": 3.437,
+   "line": 1
+  },
+  {
+   "w": "way",
+   "t": 3.573,
+   "line": 1
+  },
+  {
+   "w": "too",
+   "t": 3.709,
+   "line": 1
+  },
+  {
+   "w": "much",
+   "t": 3.845,
+   "line": 1
+  },
+  {
+   "w": "fizzy",
+   "t": 3.981,
+   "line": 1
+  },
+  {
+   "w": "soda.",
+   "t": 4.254,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 5.109,
+   "line": 2
+  },
+  {
+   "w": "breakfast,",
+   "t": 5.224,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.592,
+   "line": 2
+  },
+  {
+   "w": "burped,",
+   "t": 5.707,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 6.076,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.191,
+   "line": 2
+  },
+  {
+   "w": "whole",
+   "t": 6.306,
+   "line": 2
+  },
+  {
+   "w": "family",
+   "t": 6.421,
+   "line": 2
+  },
+  {
+   "w": "floated",
+   "t": 6.766,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "t": 6.996,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 7.111,
+   "line": 2
+  },
+  {
+   "w": "ceiling.",
+   "t": 7.226,
+   "line": 2
+  },
+  {
+   "w": "Dad's",
+   "t": 7.984,
+   "line": 3
+  },
+  {
+   "w": "pancakes",
+   "t": 8.174,
+   "line": 3
+  },
+  {
+   "w": "stuck",
+   "t": 8.614,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "t": 8.814,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.894,
+   "line": 3
+  },
+  {
+   "w": "ceiling,",
+   "t": 8.954,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 9.534,
+   "line": 3
+  },
+  {
+   "w": "our",
+   "t": 9.654,
+   "line": 3
+  },
+  {
+   "w": "dog",
+   "t": 9.724,
+   "line": 3
+  },
+  {
+   "w": "swam",
+   "t": 10.004,
+   "line": 3
+  },
+  {
+   "w": "through",
+   "t": 10.304,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 10.434,
+   "line": 3
+  },
+  {
+   "w": "air.",
+   "t": 10.554,
+   "line": 3
+  },
+  {
+   "w": "One",
+   "t": 11.129,
+   "line": 4
+  },
+  {
+   "w": "more",
+   "t": 11.219,
+   "line": 4
+  },
+  {
+   "w": "burp,",
+   "t": 11.329,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 11.569,
+   "line": 4
+  },
+  {
+   "w": "gravity",
+   "t": 11.689,
+   "line": 4
+  },
+  {
+   "w": "came",
+   "t": 11.989,
+   "line": 4
+  },
+  {
+   "w": "back.",
+   "t": 12.179,
+   "line": 4
+  },
+  {
+   "w": "Thud!",
+   "t": 12.489,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "t": 13.268,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 13.394,
+   "line": 5
+  },
+  {
+   "w": "burped",
+   "t": 13.52,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "t": 13.772,
+   "line": 5
+  },
+  {
+   "w": "school,",
+   "t": 13.897,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 14.174,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 14.3,
+   "line": 5
+  },
+  {
+   "w": "whole",
+   "t": 14.426,
+   "line": 5
+  },
+  {
+   "w": "class",
+   "t": 14.552,
+   "line": 5
+  },
+  {
+   "w": "floated,",
+   "t": 14.678,
+   "line": 5
+  },
+  {
+   "w": "desks",
+   "t": 15.081,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 15.207,
+   "line": 5
+  },
+  {
+   "w": "all.",
+   "t": 15.333,
+   "line": 5
+  },
+  {
+   "w": "Kids",
+   "t": 15.999,
+   "line": 6
+  },
+  {
+   "w": "paid",
+   "t": 16.169,
+   "line": 6
+  },
+  {
+   "w": "five",
+   "t": 16.379,
+   "line": 6
+  },
+  {
+   "w": "dollars",
+   "t": 16.639,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "t": 17.029,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 17.139,
+   "line": 6
+  },
+  {
+   "w": "zero",
+   "t": 17.189,
+   "line": 6
+  },
+  {
+   "w": "gravity",
+   "t": 17.509,
+   "line": 6
+  },
+  {
+   "w": "recess.",
+   "t": 17.869,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 18.596,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 18.646,
+   "line": 7
+  },
+  {
+   "w": "eight",
+   "t": 18.856,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 18.986,
+   "line": 7
+  },
+  {
+   "w": "dollars",
+   "t": 19.226,
+   "line": 7
+  },
+  {
+   "w": "in",
+   "t": 19.596,
+   "line": 7
+  },
+  {
+   "w": "one",
+   "t": 19.706,
+   "line": 7
+  },
+  {
+   "w": "week.",
+   "t": 19.886,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 20.477,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 20.837,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 21.027,
+   "line": 8
+  },
+  {
+   "w": "Captain",
+   "t": 21.107,
+   "line": 8
+  },
+  {
+   "w": "Burp.",
+   "t": 21.467,
+   "line": 8
+  },
+  {
+   "w": "Then,",
+   "t": 22.106,
+   "line": 9
+  },
+  {
+   "w": "at",
+   "t": 22.236,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 22.306,
+   "line": 9
+  },
+  {
+   "w": "town",
+   "t": 22.366,
+   "line": 9
+  },
+  {
+   "w": "fair,",
+   "t": 22.606,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 22.976,
+   "line": 9
+  },
+  {
+   "w": "drank",
+   "t": 23.066,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 23.296,
+   "line": 9
+  },
+  {
+   "w": "biggest",
+   "t": 23.386,
+   "line": 9
+  },
+  {
+   "w": "soda",
+   "t": 23.666,
+   "line": 9
+  },
+  {
+   "w": "ever.",
+   "t": 23.926,
+   "line": 9
+  },
+  {
+   "w": "My",
+   "t": 24.542,
+   "line": 10
+  },
+  {
+   "w": "mega",
+   "t": 24.632,
+   "line": 10
+  },
+  {
+   "w": "burp",
+   "t": 24.862,
+   "line": 10
+  },
+  {
+   "w": "turned",
+   "t": 25.092,
+   "line": 10
+  },
+  {
+   "w": "off",
+   "t": 25.292,
+   "line": 10
+  },
+  {
+   "w": "gravity",
+   "t": 25.432,
+   "line": 10
+  },
+  {
+   "w": "for",
+   "t": 25.792,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 25.892,
+   "line": 10
+  },
+  {
+   "w": "whole",
+   "t": 25.972,
+   "line": 10
+  },
+  {
+   "w": "town.",
+   "t": 26.152,
+   "line": 10
+  },
+  {
+   "w": "Cars,",
+   "t": 26.865,
+   "line": 11
+  },
+  {
+   "w": "cows",
+   "t": 27.175,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 27.465,
+   "line": 11
+  },
+  {
+   "w": "houses",
+   "t": 27.565,
+   "line": 11
+  },
+  {
+   "w": "drifted",
+   "t": 27.905,
+   "line": 11
+  },
+  {
+   "w": "up",
+   "t": 28.175,
+   "line": 11
+  },
+  {
+   "w": "past",
+   "t": 28.295,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 28.525,
+   "line": 11
+  },
+  {
+   "w": "clouds.",
+   "t": 28.585,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 29.365,
+   "line": 12
+  },
+  {
+   "w": "tried",
+   "t": 29.415,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 29.615,
+   "line": 12
+  },
+  {
+   "w": "burp",
+   "t": 29.675,
+   "line": 12
+  },
+  {
+   "w": "it",
+   "t": 29.835,
+   "line": 12
+  },
+  {
+   "w": "back,",
+   "t": 29.905,
+   "line": 12
+  },
+  {
+   "w": "but",
+   "t": 30.145,
+   "line": 12
+  },
+  {
+   "w": "my",
+   "t": 30.275,
+   "line": 12
+  },
+  {
+   "w": "soda",
+   "t": 30.395,
+   "line": 12
+  },
+  {
+   "w": "was",
+   "t": 30.695,
+   "line": 12
+  },
+  {
+   "w": "empty.",
+   "t": 30.825,
+   "line": 12
+  },
+  {
+   "w": "Then",
+   "t": 31.575,
+   "line": 13
+  },
+  {
+   "w": "it",
+   "t": 31.665,
+   "line": 13
+  },
+  {
+   "w": "spread",
+   "t": 31.745,
+   "line": 13
+  },
+  {
+   "w": "to",
+   "t": 32.005,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 32.075,
+   "line": 13
+  },
+  {
+   "w": "whole",
+   "t": 32.145,
+   "line": 13
+  },
+  {
+   "w": "planet.",
+   "t": 32.355,
+   "line": 13
+  },
+  {
+   "w": "Oceans",
+   "t": 33.102,
+   "line": 14
+  },
+  {
+   "w": "floated",
+   "t": 33.432,
+   "line": 14
+  },
+  {
+   "w": "up",
+   "t": 33.652,
+   "line": 14
+  },
+  {
+   "w": "in",
+   "t": 33.762,
+   "line": 14
+  },
+  {
+   "w": "giant",
+   "t": 33.852,
+   "line": 14
+  },
+  {
+   "w": "wobbly",
+   "t": 34.162,
+   "line": 14
+  },
+  {
+   "w": "bubbles,",
+   "t": 34.432,
+   "line": 14
+  },
+  {
+   "w": "with",
+   "t": 34.902,
+   "line": 14
+  },
+  {
+   "w": "whales",
+   "t": 35.022,
+   "line": 14
+  },
+  {
+   "w": "inside.",
+   "t": 35.302,
+   "line": 14
+  },
+  {
+   "w": "I",
+   "t": 36.086,
+   "line": 15
+  },
+  {
+   "w": "floated",
+   "t": 36.136,
+   "line": 15
+  },
+  {
+   "w": "so",
+   "t": 36.406,
+   "line": 15
+  },
+  {
+   "w": "high,",
+   "t": 36.596,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 36.966,
+   "line": 15
+  },
+  {
+   "w": "could",
+   "t": 37.026,
+   "line": 15
+  },
+  {
+   "w": "see",
+   "t": 37.146,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 37.266,
+   "line": 15
+  },
+  {
+   "w": "whole",
+   "t": 37.336,
+   "line": 15
+  },
+  {
+   "w": "Earth.",
+   "t": 37.596,
+   "line": 15
+  },
+  {
+   "w": "Then",
+   "t": 38.192,
+   "line": 16
+  },
+  {
+   "w": "my",
+   "t": 38.282,
+   "line": 16
+  },
+  {
+   "w": "baby",
+   "t": 38.382,
+   "line": 16
+  },
+  {
+   "w": "sister",
+   "t": 38.662,
+   "line": 16
+  },
+  {
+   "w": "floated",
+   "t": 38.902,
+   "line": 16
+  },
+  {
+   "w": "by,",
+   "t": 39.192,
+   "line": 16
+  },
+  {
+   "w": "sipping",
+   "t": 39.542,
+   "line": 16
+  },
+  {
+   "w": "her",
+   "t": 39.802,
+   "line": 16
+  },
+  {
+   "w": "bottle.",
+   "t": 39.862,
+   "line": 16
+  },
+  {
+   "w": "And",
+   "t": 40.564,
+   "line": 17
+  },
+  {
+   "w": "she",
+   "t": 40.654,
+   "line": 17
+  },
+  {
+   "w": "let",
+   "t": 40.724,
+   "line": 17
+  },
+  {
+   "w": "out",
+   "t": 40.854,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 40.964,
+   "line": 17
+  },
+  {
+   "w": "tiniest",
+   "t": 41.024,
+   "line": 17
+  },
+  {
+   "w": "burp.",
+   "t": 41.474,
+   "line": 17
+  },
+  {
+   "w": "Boom!",
+   "t": 42.413,
+   "line": 18
+  },
+  {
+   "w": "Gravity",
+   "t": 42.673,
+   "line": 18
+  },
+  {
+   "w": "slammed",
+   "t": 43.023,
+   "line": 18
+  },
+  {
+   "w": "back",
+   "t": 43.333,
+   "line": 18
+  },
+  {
+   "w": "on",
+   "t": 43.523,
+   "line": 18
+  },
+  {
+   "w": "everywhere.",
+   "t": 43.593,
+   "line": 18
+  },
+  {
+   "w": "Every",
+   "t": 44.388,
+   "line": 19
+  },
+  {
+   "w": "house,",
+   "t": 44.558,
+   "line": 19
+  },
+  {
+   "w": "cow",
+   "t": 44.908,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 45.168,
+   "line": 19
+  },
+  {
+   "w": "whale",
+   "t": 45.278,
+   "line": 19
+  },
+  {
+   "w": "landed",
+   "t": 45.498,
+   "line": 19
+  },
+  {
+   "w": "right",
+   "t": 45.778,
+   "line": 19
+  },
+  {
+   "w": "back",
+   "t": 45.988,
+   "line": 19
+  },
+  {
+   "w": "where",
+   "t": 46.208,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 46.298,
+   "line": 19
+  },
+  {
+   "w": "belonged.",
+   "t": 46.358,
+   "line": 19
+  },
+  {
+   "w": "Turns",
+   "t": 47.126,
+   "line": 20
+  },
+  {
+   "w": "out,",
+   "t": 47.346,
+   "line": 20
+  },
+  {
+   "w": "she",
+   "t": 47.536,
+   "line": 20
+  },
+  {
+   "w": "has",
+   "t": 47.656,
+   "line": 20
+  },
+  {
+   "w": "my",
+   "t": 47.786,
+   "line": 20
+  },
+  {
+   "w": "power",
+   "t": 47.916,
+   "line": 20
+  },
+  {
+   "w": "too.",
+   "t": 48.166,
+   "line": 20
+  },
+  {
+   "w": "Now",
+   "t": 48.814,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 48.974,
+   "line": 21
+  },
+  {
+   "w": "news",
+   "t": 49.054,
+   "line": 21
+  },
+  {
+   "w": "calls",
+   "t": 49.314,
+   "line": 21
+  },
+  {
+   "w": "her",
+   "t": 49.534,
+   "line": 21
+  },
+  {
+   "w": "Captain",
+   "t": 49.594,
+   "line": 21
+  },
+  {
+   "w": "Burp",
+   "t": 49.954,
+   "line": 21
+  },
+  {
+   "w": "Junior.",
+   "t": 50.144,
+   "line": 21
+  },
+  {
+   "w": "And",
+   "t": 50.854,
+   "line": 22
+  },
+  {
+   "w": "she",
+   "t": 50.944,
+   "line": 22
+  },
+  {
+   "w": "just",
+   "t": 51.004,
+   "line": 22
+  },
+  {
+   "w": "found",
+   "t": 51.164,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 51.364,
+   "line": 22
+  },
+  {
+   "w": "soda.",
+   "t": 51.474,
+   "line": 22
+  },
+  {
+   "w": "What",
+   "t": 52.466,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 52.575,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 52.685,
+   "line": 23
+  },
+  {
+   "w": "do",
+   "t": 52.794,
+   "line": 23
+  },
+  {
+   "w": "if",
+   "t": 52.904,
+   "line": 23
+  },
+  {
+   "w": "your",
+   "t": 53.013,
+   "line": 23
+  },
+  {
+   "w": "burps",
+   "t": 53.123,
+   "line": 23
+  },
+  {
+   "w": "turned",
+   "t": 53.232,
+   "line": 23
+  },
+  {
+   "w": "off",
+   "t": 53.451,
+   "line": 23
+  },
+  {
+   "w": "gravity?",
+   "t": 53.56,
+   "line": 23
+  }
+ ],
+ "total": 55.67
+}
