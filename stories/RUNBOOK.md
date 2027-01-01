@@ -154,3 +154,4 @@ cd /home/claude/tiktok-videos && git add stories && git -c user.name=jtrizzzz -c
 ```
 
 Lesson (ep20, wilder premises): pick a rule whose chaos can climb room, school, town, planet, space in one line each, end on a twist from a character we already met, and keep burst effects away from faces (rings only, no sparkles at the mouth) so close-ups stay crisp.
+Lesson (ep21, crowds): use instanced flocks (one InstancedMesh per part) for hundreds to thousands of extras, keep crowds out of the last few units before the camera so no blurry blobs block the subject, clamp pops below the counter pill, and run stills in two batches because one browser crashes after about 25 heavy shots.

@@ -1,0 +1,282 @@
+[
+ {
+  "shot": "hook_say",
+  "start": 0,
+  "end": 1.09,
+  "f0": 0,
+  "f1": 33,
+  "line": 0
+ },
+ {
+  "shot": "hook_flood",
+  "start": 1.09,
+  "end": 3.079,
+  "f0": 33,
+  "f1": 92,
+  "line": 0
+ },
+ {
+  "shot": "priya_intro",
+  "start": 3.079,
+  "end": 4.109,
+  "f0": 92,
+  "f1": 123,
+  "line": 1
+ },
+ {
+  "shot": "priya_blocks",
+  "start": 4.109,
+  "end": 5.675,
+  "f0": 123,
+  "f1": 170,
+  "line": 1
+ },
+ {
+  "shot": "break_ask",
+  "start": 5.675,
+  "end": 7.405,
+  "f0": 170,
+  "f1": 222,
+  "line": 2
+ },
+ {
+  "shot": "plate_penguins",
+  "start": 7.405,
+  "end": 9.102,
+  "f0": 222,
+  "f1": 273,
+  "line": 2
+ },
+ {
+  "shot": "mom_spill",
+  "start": 9.102,
+  "end": 10.252,
+  "f0": 273,
+  "f1": 308,
+  "line": 3
+ },
+ {
+  "shot": "peng_eat",
+  "start": 10.252,
+  "end": 11.788,
+  "f0": 308,
+  "f1": 354,
+  "line": 3
+ },
+ {
+  "shot": "math_q",
+  "start": 11.788,
+  "end": 14.479,
+  "f0": 354,
+  "f1": 434,
+  "line": 4
+ },
+ {
+  "shot": "hundred_say",
+  "start": 14.479,
+  "end": 15.449,
+  "f0": 434,
+  "f1": 463,
+  "line": 5
+ },
+ {
+  "shot": "class_flood",
+  "start": 15.449,
+  "end": 17.355,
+  "f0": 463,
+  "f1": 521,
+  "line": 5
+ },
+ {
+  "shot": "hallway",
+  "start": 17.355,
+  "end": 19.989,
+  "f0": 521,
+  "f1": 600,
+  "line": 6
+ },
+ {
+  "shot": "recess_ride",
+  "start": 19.989,
+  "end": 22.485,
+  "f0": 600,
+  "f1": 675,
+  "line": 7
+ },
+ {
+  "shot": "queen",
+  "start": 22.485,
+  "end": 24.572,
+  "f0": 675,
+  "f1": 737,
+  "line": 8
+ },
+ {
+  "shot": "quiz",
+  "start": 24.572,
+  "end": 26.953,
+  "f0": 737,
+  "f1": 809,
+  "line": 9
+ },
+ {
+  "shot": "host_read",
+  "start": 26.953,
+  "end": 29.266,
+  "f0": 809,
+  "f1": 878,
+  "line": 10
+ },
+ {
+  "shot": "million_say",
+  "start": 29.266,
+  "end": 30.524,
+  "f0": 878,
+  "f1": 916,
+  "line": 11
+ },
+ {
+  "shot": "tv_burst",
+  "start": 30.524,
+  "end": 31.694,
+  "f0": 916,
+  "f1": 951,
+  "line": 12
+ },
+ {
+  "shot": "town_flood",
+  "start": 31.694,
+  "end": 32.991,
+  "f0": 951,
+  "f1": 990,
+  "line": 12
+ },
+ {
+  "shot": "street_flood",
+  "start": 32.991,
+  "end": 34.101,
+  "f0": 990,
+  "f1": 1023,
+  "line": 13
+ },
+ {
+  "shot": "fire_station",
+  "start": 34.101,
+  "end": 35.452,
+  "f0": 1023,
+  "f1": 1064,
+  "line": 13
+ },
+ {
+  "shot": "town_freeze",
+  "start": 35.452,
+  "end": 37.977,
+  "f0": 1064,
+  "f1": 1139,
+  "line": 14
+ },
+ {
+  "shot": "news_spread",
+  "start": 37.977,
+  "end": 38.617,
+  "f0": 1139,
+  "f1": 1159,
+  "line": 15
+ },
+ {
+  "shot": "earth_ice",
+  "start": 38.617,
+  "end": 40.173,
+  "f0": 1159,
+  "f1": 1205,
+  "line": 15
+ },
+ {
+  "shot": "ice_rink",
+  "start": 40.173,
+  "end": 42.456,
+  "f0": 1205,
+  "f1": 1274,
+  "line": 16
+ },
+ {
+  "shot": "dad_zero",
+  "start": 42.456,
+  "end": 44.053,
+  "f0": 1274,
+  "f1": 1322,
+  "line": 17
+ },
+ {
+  "shot": "breath",
+  "start": 44.053,
+  "end": 44.963,
+  "f0": 1322,
+  "f1": 1349,
+  "line": 18
+ },
+ {
+  "shot": "zero_say",
+  "start": 44.963,
+  "end": 45.929,
+  "f0": 1349,
+  "f1": 1378,
+  "line": 18
+ },
+ {
+  "shot": "poof",
+  "start": 45.929,
+  "end": 47.735,
+  "f0": 1378,
+  "f1": 1432,
+  "line": 19
+ },
+ {
+  "shot": "south_pole",
+  "start": 47.735,
+  "end": 48.965,
+  "f0": 1432,
+  "f1": 1469,
+  "line": 20
+ },
+ {
+  "shot": "peng_one",
+  "start": 48.965,
+  "end": 50.28,
+  "f0": 1469,
+  "f1": 1508,
+  "line": 20
+ },
+ {
+  "shot": "priya_pole",
+  "start": 50.28,
+  "end": 51.973,
+  "f0": 1508,
+  "f1": 1559,
+  "line": 21
+ },
+ {
+  "shot": "peng_power",
+  "start": 51.973,
+  "end": 53.844,
+  "f0": 1559,
+  "f1": 1615,
+  "line": 22
+ },
+ {
+  "shot": "counting",
+  "start": 53.844,
+  "end": 55.645,
+  "f0": 1615,
+  "f1": 1669,
+  "line": 23
+ },
+ {
+  "shot": "priya_ask",
+  "start": 55.645,
+  "end": 58.667,
+  "f0": 1669,
+  "f1": 1760,
+  "line": 24
+ }
+]

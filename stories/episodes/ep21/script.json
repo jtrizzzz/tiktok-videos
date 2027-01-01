@@ -1,0 +1,271 @@
+[
+ {
+  "text": "What if every number you said out loud turned into that many penguins?",
+  "shots": [
+   [
+    "hook_say",
+    0
+   ],
+   [
+    "hook_flood",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "My name is Priya, and I say numbers all day long.",
+  "shots": [
+   [
+    "priya_intro",
+    0
+   ],
+   [
+    "priya_blocks",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "At breakfast, I asked for two pancakes, and two penguins landed on my plate.",
+  "shots": [
+   [
+    "break_ask",
+    0
+   ],
+   [
+    "plate_penguins",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "Mom spilled her coffee, and the penguins ate my pancakes.",
+  "shots": [
+   [
+    "mom_spill",
+    0
+   ],
+   [
+    "peng_eat",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "In math class, my teacher asked what ten times ten was.",
+  "shots": [
+   [
+    "math_q",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "I said one hundred, and the whole classroom filled with penguins.",
+  "shots": [
+   [
+    "hundred_say",
+    0
+   ],
+   [
+    "class_flood",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "They slid down the hallway like a giant black and white river.",
+  "shots": [
+   [
+    "hallway",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At recess, every kid got their own penguin to ride.",
+  "shots": [
+   [
+    "recess_ride",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Everyone started calling me the Penguin Queen.",
+  "shots": [
+   [
+    "queen",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then I went on a TV quiz show for the grand prize.",
+  "shots": [
+   [
+    "quiz",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The host said, read the number on the screen out loud.",
+  "shots": [
+   [
+    "host_read",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "One million. Oops.",
+  "shots": [
+   [
+    "million_say",
+    0
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "A million penguins burst out of every TV in town.",
+  "shots": [
+   [
+    "tv_burst",
+    0
+   ],
+   [
+    "town_flood",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "They filled the streets, the park, and even the fire station.",
+  "shots": [
+   [
+    "street_flood",
+    0
+   ],
+   [
+    "fire_station",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "Everywhere they waddled, the whole town froze into ice.",
+  "shots": [
+   [
+    "town_freeze",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then the news said it spread to every country on Earth.",
+  "shots": [
+   [
+    "news_spread",
+    0
+   ],
+   [
+    "earth_ice",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "The whole planet turned into one giant ice rink.",
+  "shots": [
+   [
+    "ice_rink",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Dad whispered, just say zero.",
+  "shots": [
+   [
+    "dad_zero",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So I took a deep breath and said, zero.",
+  "shots": [
+   [
+    "breath",
+    0
+   ],
+   [
+    "zero_say",
+    7
+   ]
+  ],
+  "gap": 0.4
+ },
+ {
+  "text": "Poof! Every single penguin vanished.",
+  "shots": [
+   [
+    "poof",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then, far away at the South Pole, a little penguin said, one.",
+  "shots": [
+   [
+    "south_pole",
+    0
+   ],
+   [
+    "peng_one",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "And I popped up right next to him.",
+  "shots": [
+   [
+    "priya_pole",
+    0
+   ]
+  ],
+  "gap": 0.45
+ },
+ {
+  "text": "Turns out, penguins have the power too.",
+  "shots": [
+   [
+    "peng_power",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And now they are counting to ten.",
+  "shots": [
+   [
+    "counting",
+    0
+   ]
+  ],
+  "gap": 0.5
+ },
+ {
+  "text": "What number would you say out loud?",
+  "shots": [
+   [
+    "priya_ask",
+    0
+   ]
+  ]
+ }
+]
