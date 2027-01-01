@@ -1,0 +1,266 @@
+[
+ {
+  "shot": "hook_blow",
+  "start": 0,
+  "end": 1.09,
+  "f0": 0,
+  "f1": 33,
+  "line": 0
+ },
+ {
+  "shot": "hook_houses",
+  "start": 1.09,
+  "end": 2.482,
+  "f0": 33,
+  "f1": 74,
+  "line": 0
+ },
+ {
+  "shot": "otis_intro",
+  "start": 2.482,
+  "end": 3.722,
+  "f0": 74,
+  "f1": 112,
+  "line": 1
+ },
+ {
+  "shot": "nana_gum",
+  "start": 3.722,
+  "end": 5.616,
+  "f0": 112,
+  "f1": 168,
+  "line": 1
+ },
+ {
+  "shot": "break_blow",
+  "start": 5.616,
+  "end": 7.036,
+  "f0": 168,
+  "f1": 211,
+  "line": 2
+ },
+ {
+  "shot": "bowl_float",
+  "start": 7.036,
+  "end": 8.537,
+  "f0": 211,
+  "f1": 256,
+  "line": 2
+ },
+ {
+  "shot": "kitchen_float",
+  "start": 8.537,
+  "end": 10.597,
+  "f0": 256,
+  "f1": 318,
+  "line": 3
+ },
+ {
+  "shot": "cat_float",
+  "start": 10.597,
+  "end": 11.307,
+  "f0": 318,
+  "f1": 339,
+  "line": 3
+ },
+ {
+  "shot": "bus_blow",
+  "start": 11.307,
+  "end": 12.567,
+  "f0": 339,
+  "f1": 377,
+  "line": 4
+ },
+ {
+  "shot": "bus_float",
+  "start": 12.567,
+  "end": 14.147,
+  "f0": 377,
+  "f1": 424,
+  "line": 4
+ },
+ {
+  "shot": "bus_sky",
+  "start": 14.147,
+  "end": 15.397,
+  "f0": 424,
+  "f1": 462,
+  "line": 5
+ },
+ {
+  "shot": "wave_kids",
+  "start": 15.397,
+  "end": 16.573,
+  "f0": 462,
+  "f1": 497,
+  "line": 5
+ },
+ {
+  "shot": "class_blow",
+  "start": 16.573,
+  "end": 17.723,
+  "f0": 497,
+  "f1": 532,
+  "line": 6
+ },
+ {
+  "shot": "board_float",
+  "start": 17.723,
+  "end": 19.448,
+  "f0": 532,
+  "f1": 583,
+  "line": 6
+ },
+ {
+  "shot": "ride_pay",
+  "start": 19.448,
+  "end": 21.088,
+  "f0": 583,
+  "f1": 633,
+  "line": 7
+ },
+ {
+  "shot": "money_300",
+  "start": 21.088,
+  "end": 22.628,
+  "f0": 633,
+  "f1": 679,
+  "line": 7
+ },
+ {
+  "shot": "boss",
+  "start": 22.628,
+  "end": 24.334,
+  "f0": 679,
+  "f1": 730,
+  "line": 8
+ },
+ {
+  "shot": "hiccup",
+  "start": 24.334,
+  "end": 25.474,
+  "f0": 730,
+  "f1": 764,
+  "line": 9
+ },
+ {
+  "shot": "hic_grow",
+  "start": 25.474,
+  "end": 27.103,
+  "f0": 764,
+  "f1": 813,
+  "line": 9
+ },
+ {
+  "shot": "mega_school",
+  "start": 27.103,
+  "end": 28.463,
+  "f0": 813,
+  "f1": 854,
+  "line": 10
+ },
+ {
+  "shot": "mega_town",
+  "start": 28.463,
+  "end": 29.952,
+  "f0": 854,
+  "f1": 899,
+  "line": 10
+ },
+ {
+  "shot": "town_scoop",
+  "start": 29.952,
+  "end": 31.302,
+  "f0": 899,
+  "f1": 939,
+  "line": 11
+ },
+ {
+  "shot": "hall_lift",
+  "start": 31.302,
+  "end": 32.258,
+  "f0": 939,
+  "f1": 968,
+  "line": 11
+ },
+ {
+  "shot": "clouds",
+  "start": 32.258,
+  "end": 34.319,
+  "f0": 968,
+  "f1": 1030,
+  "line": 12
+ },
+ {
+  "shot": "planet_wrap",
+  "start": 34.319,
+  "end": 36.746,
+  "f0": 1030,
+  "f1": 1102,
+  "line": 13
+ },
+ {
+  "shot": "whale_pass",
+  "start": 36.746,
+  "end": 39.151,
+  "f0": 1102,
+  "f1": 1175,
+  "line": 14
+ },
+ {
+  "shot": "pop",
+  "start": 39.151,
+  "end": 40.86,
+  "f0": 1175,
+  "f1": 1226,
+  "line": 15
+ },
+ {
+  "shot": "fall_back",
+  "start": 40.86,
+  "end": 43.03,
+  "f0": 1226,
+  "f1": 1291,
+  "line": 16
+ },
+ {
+  "shot": "nana_laugh",
+  "start": 43.03,
+  "end": 43.92,
+  "f0": 1291,
+  "f1": 1318,
+  "line": 17
+ },
+ {
+  "shot": "nana_point",
+  "start": 43.92,
+  "end": 45.005,
+  "f0": 1318,
+  "f1": 1350,
+  "line": 17
+ },
+ {
+  "shot": "moon_bubble",
+  "start": 45.005,
+  "end": 47.054,
+  "f0": 1350,
+  "f1": 1412,
+  "line": 18
+ },
+ {
+  "shot": "nana_wink",
+  "start": 47.054,
+  "end": 48.537,
+  "f0": 1412,
+  "f1": 1456,
+  "line": 19
+ },
+ {
+  "shot": "otis_ask",
+  "start": 48.537,
+  "end": 51.423,
+  "f0": 1456,
+  "f1": 1543,
+  "line": 20
+ }
+]

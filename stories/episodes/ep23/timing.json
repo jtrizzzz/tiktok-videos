@@ -1,0 +1,1228 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.242,
+   "text": "What if every bubble you blew could carry anything away?"
+  },
+  {
+   "scene": "",
+   "start": 2.582,
+   "end": 5.376,
+   "text": "My name is Otis, and my Nana gave me one piece of magic gum."
+  },
+  {
+   "scene": "",
+   "start": 5.716,
+   "end": 8.297,
+   "text": "At breakfast, I blew a bubble, and it swallowed my cereal bowl."
+  },
+  {
+   "scene": "",
+   "start": 8.637,
+   "end": 11.067,
+   "text": "Then more bubbles grabbed Dad's pancakes, the toaster and the cat."
+  },
+  {
+   "scene": "",
+   "start": 11.407,
+   "end": 13.907,
+   "text": "At the bus stop, I blew a big one, and the school bus floated away."
+  },
+  {
+   "scene": "",
+   "start": 14.247,
+   "end": 16.333,
+   "text": "We flew to school over the rooftops, and everyone waved."
+  },
+  {
+   "scene": "",
+   "start": 16.673,
+   "end": 19.208,
+   "text": "In class, a bubble carried off the chalkboard with the big math test."
+  },
+  {
+   "scene": "",
+   "start": 19.548,
+   "end": 22.388,
+   "text": "Kids paid a dollar for a bubble ride, and I made three hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 22.728,
+   "end": 24.094,
+   "text": "Everyone called me the Bubble Boss."
+  },
+  {
+   "scene": "",
+   "start": 24.434,
+   "end": 26.853,
+   "text": "Then I got the hiccups in the middle of a giant bubble. Uh oh."
+  },
+  {
+   "scene": "",
+   "start": 27.203,
+   "end": 29.712,
+   "text": "The bubble grew bigger than the school, then bigger than the whole town."
+  },
+  {
+   "scene": "",
+   "start": 30.052,
+   "end": 32.018,
+   "text": "It scooped up every house, the park, and the town hall."
+  },
+  {
+   "scene": "",
+   "start": 32.358,
+   "end": 34.079,
+   "text": "Then it lifted our whole town above the clouds."
+  },
+  {
+   "scene": "",
+   "start": 34.419,
+   "end": 36.506,
+   "text": "It kept growing until it wrapped around the entire planet."
+  },
+  {
+   "scene": "",
+   "start": 36.846,
+   "end": 38.911,
+   "text": "Whales and airplanes floated right past my nose."
+  },
+  {
+   "scene": "",
+   "start": 39.251,
+   "end": 40.66,
+   "text": "And that's when I heard a tiny pop."
+  },
+  {
+   "scene": "",
+   "start": 40.96,
+   "end": 42.79,
+   "text": "Everything fell back to exactly where it was."
+  },
+  {
+   "scene": "",
+   "start": 43.13,
+   "end": 44.765,
+   "text": "Nana just laughed and pointed up at the Moon."
+  },
+  {
+   "scene": "",
+   "start": 45.105,
+   "end": 46.814,
+   "text": "She said, I blew that one when I was your age."
+  },
+  {
+   "scene": "",
+   "start": 47.154,
+   "end": 48.137,
+   "text": "And it still hasn't popped."
+  },
+  {
+   "scene": "",
+   "start": 48.637,
+   "end": 49.823,
+   "text": "What would you carry away in a bubble?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "bubble",
+   "t": 0.64,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.86,
+   "line": 0
+  },
+  {
+   "w": "blew",
+   "t": 0.99,
+   "line": 0
+  },
+  {
+   "w": "could",
+   "t": 1.15,
+   "line": 0
+  },
+  {
+   "w": "carry",
+   "t": 1.27,
+   "line": 0
+  },
+  {
+   "w": "anything",
+   "t": 1.58,
+   "line": 0
+  },
+  {
+   "w": "away?",
+   "t": 1.89,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.582,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.672,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.892,
+   "line": 1
+  },
+  {
+   "w": "Otis,",
+   "t": 3.032,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.572,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "t": 3.682,
+   "line": 1
+  },
+  {
+   "w": "Nana",
+   "t": 3.782,
+   "line": 1
+  },
+  {
+   "w": "gave",
+   "t": 4.012,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "t": 4.222,
+   "line": 1
+  },
+  {
+   "w": "one",
+   "t": 4.312,
+   "line": 1
+  },
+  {
+   "w": "piece",
+   "t": 4.502,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "t": 4.722,
+   "line": 1
+  },
+  {
+   "w": "magic",
+   "t": 4.792,
+   "line": 1
+  },
+  {
+   "w": "gum.",
+   "t": 5.132,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 5.716,
+   "line": 2
+  },
+  {
+   "w": "breakfast,",
+   "t": 5.806,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 6.176,
+   "line": 2
+  },
+  {
+   "w": "blew",
+   "t": 6.296,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "t": 6.466,
+   "line": 2
+  },
+  {
+   "w": "bubble,",
+   "t": 6.516,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 6.996,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "t": 7.096,
+   "line": 2
+  },
+  {
+   "w": "swallowed",
+   "t": 7.155,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 7.496,
+   "line": 2
+  },
+  {
+   "w": "cereal",
+   "t": 7.606,
+   "line": 2
+  },
+  {
+   "w": "bowl.",
+   "t": 7.995,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "t": 8.637,
+   "line": 3
+  },
+  {
+   "w": "more",
+   "t": 8.727,
+   "line": 3
+  },
+  {
+   "w": "bubbles",
+   "t": 8.837,
+   "line": 3
+  },
+  {
+   "w": "grabbed",
+   "t": 9.127,
+   "line": 3
+  },
+  {
+   "w": "Dad's",
+   "t": 9.417,
+   "line": 3
+  },
+  {
+   "w": "pancakes,",
+   "t": 9.677,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 10.207,
+   "line": 3
+  },
+  {
+   "w": "toaster",
+   "t": 10.317,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 10.657,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 10.747,
+   "line": 3
+  },
+  {
+   "w": "cat.",
+   "t": 10.807,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "t": 11.407,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 11.477,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "t": 11.537,
+   "line": 4
+  },
+  {
+   "w": "stop,",
+   "t": 11.717,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 11.987,
+   "line": 4
+  },
+  {
+   "w": "blew",
+   "t": 12.087,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 12.247,
+   "line": 4
+  },
+  {
+   "w": "big",
+   "t": 12.297,
+   "line": 4
+  },
+  {
+   "w": "one,",
+   "t": 12.467,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 12.627,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 12.737,
+   "line": 4
+  },
+  {
+   "w": "school",
+   "t": 12.887,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "t": 13.157,
+   "line": 4
+  },
+  {
+   "w": "floated",
+   "t": 13.377,
+   "line": 4
+  },
+  {
+   "w": "away.",
+   "t": 13.607,
+   "line": 4
+  },
+  {
+   "w": "We",
+   "t": 14.247,
+   "line": 5
+  },
+  {
+   "w": "flew",
+   "t": 14.307,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "t": 14.437,
+   "line": 5
+  },
+  {
+   "w": "school",
+   "t": 14.497,
+   "line": 5
+  },
+  {
+   "w": "over",
+   "t": 14.797,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 14.907,
+   "line": 5
+  },
+  {
+   "w": "rooftops,",
+   "t": 14.987,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 15.457,
+   "line": 5
+  },
+  {
+   "w": "everyone",
+   "t": 15.607,
+   "line": 5
+  },
+  {
+   "w": "waved.",
+   "t": 15.937,
+   "line": 5
+  },
+  {
+   "w": "In",
+   "t": 16.673,
+   "line": 6
+  },
+  {
+   "w": "class,",
+   "t": 16.733,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 17.093,
+   "line": 6
+  },
+  {
+   "w": "bubble",
+   "t": 17.143,
+   "line": 6
+  },
+  {
+   "w": "carried",
+   "t": 17.383,
+   "line": 6
+  },
+  {
+   "w": "off",
+   "t": 17.663,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 17.783,
+   "line": 6
+  },
+  {
+   "w": "chalkboard",
+   "t": 17.853,
+   "line": 6
+  },
+  {
+   "w": "with",
+   "t": 18.293,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 18.393,
+   "line": 6
+  },
+  {
+   "w": "big",
+   "t": 18.493,
+   "line": 6
+  },
+  {
+   "w": "math",
+   "t": 18.653,
+   "line": 6
+  },
+  {
+   "w": "test.",
+   "t": 18.883,
+   "line": 6
+  },
+  {
+   "w": "Kids",
+   "t": 19.548,
+   "line": 7
+  },
+  {
+   "w": "paid",
+   "t": 19.748,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 19.948,
+   "line": 7
+  },
+  {
+   "w": "dollar",
+   "t": 19.988,
+   "line": 7
+  },
+  {
+   "w": "for",
+   "t": 20.258,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "t": 20.358,
+   "line": 7
+  },
+  {
+   "w": "bubble",
+   "t": 20.388,
+   "line": 7
+  },
+  {
+   "w": "ride,",
+   "t": 20.648,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 21.148,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 21.258,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 21.308,
+   "line": 7
+  },
+  {
+   "w": "three",
+   "t": 21.498,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 21.708,
+   "line": 7
+  },
+  {
+   "w": "dollars.",
+   "t": 21.958,
+   "line": 7
+  },
+  {
+   "w": "Everyone",
+   "t": 22.728,
+   "line": 8
+  },
+  {
+   "w": "called",
+   "t": 23.078,
+   "line": 8
+  },
+  {
+   "w": "me",
+   "t": 23.308,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 23.408,
+   "line": 8
+  },
+  {
+   "w": "Bubble",
+   "t": 23.478,
+   "line": 8
+  },
+  {
+   "w": "Boss.",
+   "t": 23.728,
+   "line": 8
+  },
+  {
+   "w": "Then",
+   "t": 24.434,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 24.524,
+   "line": 9
+  },
+  {
+   "w": "got",
+   "t": 24.584,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 24.754,
+   "line": 9
+  },
+  {
+   "w": "hiccups",
+   "t": 24.814,
+   "line": 9
+  },
+  {
+   "w": "in",
+   "t": 25.174,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "t": 25.234,
+   "line": 9
+  },
+  {
+   "w": "middle",
+   "t": 25.294,
+   "line": 9
+  },
+  {
+   "w": "of",
+   "t": 25.474,
+   "line": 9
+  },
+  {
+   "w": "a",
+   "t": 25.534,
+   "line": 9
+  },
+  {
+   "w": "giant",
+   "t": 25.584,
+   "line": 9
+  },
+  {
+   "w": "bubble.",
+   "t": 25.924,
+   "line": 9
+  },
+  {
+   "w": "Uh",
+   "t": 26.464,
+   "line": 9
+  },
+  {
+   "w": "oh.",
+   "t": 26.584,
+   "line": 9
+  },
+  {
+   "w": "The",
+   "t": 27.203,
+   "line": 10
+  },
+  {
+   "w": "bubble",
+   "t": 27.263,
+   "line": 10
+  },
+  {
+   "w": "grew",
+   "t": 27.513,
+   "line": 10
+  },
+  {
+   "w": "bigger",
+   "t": 27.673,
+   "line": 10
+  },
+  {
+   "w": "than",
+   "t": 27.853,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 27.943,
+   "line": 10
+  },
+  {
+   "w": "school,",
+   "t": 28.003,
+   "line": 10
+  },
+  {
+   "w": "then",
+   "t": 28.523,
+   "line": 10
+  },
+  {
+   "w": "bigger",
+   "t": 28.693,
+   "line": 10
+  },
+  {
+   "w": "than",
+   "t": 28.923,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 29.013,
+   "line": 10
+  },
+  {
+   "w": "whole",
+   "t": 29.073,
+   "line": 10
+  },
+  {
+   "w": "town.",
+   "t": 29.303,
+   "line": 10
+  },
+  {
+   "w": "It",
+   "t": 30.052,
+   "line": 11
+  },
+  {
+   "w": "scooped",
+   "t": 30.122,
+   "line": 11
+  },
+  {
+   "w": "up",
+   "t": 30.342,
+   "line": 11
+  },
+  {
+   "w": "every",
+   "t": 30.452,
+   "line": 11
+  },
+  {
+   "w": "house,",
+   "t": 30.672,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 31.002,
+   "line": 11
+  },
+  {
+   "w": "park,",
+   "t": 31.092,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 31.362,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 31.452,
+   "line": 11
+  },
+  {
+   "w": "town",
+   "t": 31.512,
+   "line": 11
+  },
+  {
+   "w": "hall.",
+   "t": 31.752,
+   "line": 11
+  },
+  {
+   "w": "Then",
+   "t": 32.358,
+   "line": 12
+  },
+  {
+   "w": "it",
+   "t": 32.448,
+   "line": 12
+  },
+  {
+   "w": "lifted",
+   "t": 32.508,
+   "line": 12
+  },
+  {
+   "w": "our",
+   "t": 32.758,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 32.858,
+   "line": 12
+  },
+  {
+   "w": "town",
+   "t": 33.028,
+   "line": 12
+  },
+  {
+   "w": "above",
+   "t": 33.358,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 33.538,
+   "line": 12
+  },
+  {
+   "w": "clouds.",
+   "t": 33.608,
+   "line": 12
+  },
+  {
+   "w": "It",
+   "t": 34.419,
+   "line": 13
+  },
+  {
+   "w": "kept",
+   "t": 34.479,
+   "line": 13
+  },
+  {
+   "w": "growing",
+   "t": 34.689,
+   "line": 13
+  },
+  {
+   "w": "until",
+   "t": 35.019,
+   "line": 13
+  },
+  {
+   "w": "it",
+   "t": 35.199,
+   "line": 13
+  },
+  {
+   "w": "wrapped",
+   "t": 35.269,
+   "line": 13
+  },
+  {
+   "w": "around",
+   "t": 35.519,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 35.699,
+   "line": 13
+  },
+  {
+   "w": "entire",
+   "t": 35.769,
+   "line": 13
+  },
+  {
+   "w": "planet.",
+   "t": 36.119,
+   "line": 13
+  },
+  {
+   "w": "Whales",
+   "t": 36.846,
+   "line": 14
+  },
+  {
+   "w": "and",
+   "t": 37.066,
+   "line": 14
+  },
+  {
+   "w": "airplanes",
+   "t": 37.156,
+   "line": 14
+  },
+  {
+   "w": "floated",
+   "t": 37.626,
+   "line": 14
+  },
+  {
+   "w": "right",
+   "t": 37.926,
+   "line": 14
+  },
+  {
+   "w": "past",
+   "t": 38.156,
+   "line": 14
+  },
+  {
+   "w": "my",
+   "t": 38.416,
+   "line": 14
+  },
+  {
+   "w": "nose.",
+   "t": 38.516,
+   "line": 14
+  },
+  {
+   "w": "And",
+   "t": 39.251,
+   "line": 15
+  },
+  {
+   "w": "that's",
+   "t": 39.341,
+   "line": 15
+  },
+  {
+   "w": "when",
+   "t": 39.541,
+   "line": 15
+  },
+  {
+   "w": "I",
+   "t": 39.651,
+   "line": 15
+  },
+  {
+   "w": "heard",
+   "t": 39.771,
+   "line": 15
+  },
+  {
+   "w": "a",
+   "t": 39.941,
+   "line": 15
+  },
+  {
+   "w": "tiny",
+   "t": 39.981,
+   "line": 15
+  },
+  {
+   "w": "pop.",
+   "t": 40.331,
+   "line": 15
+  },
+  {
+   "w": "Everything",
+   "t": 40.96,
+   "line": 16
+  },
+  {
+   "w": "fell",
+   "t": 41.25,
+   "line": 16
+  },
+  {
+   "w": "back",
+   "t": 41.43,
+   "line": 16
+  },
+  {
+   "w": "to",
+   "t": 41.68,
+   "line": 16
+  },
+  {
+   "w": "exactly",
+   "t": 41.81,
+   "line": 16
+  },
+  {
+   "w": "where",
+   "t": 42.25,
+   "line": 16
+  },
+  {
+   "w": "it",
+   "t": 42.41,
+   "line": 16
+  },
+  {
+   "w": "was.",
+   "t": 42.48,
+   "line": 16
+  },
+  {
+   "w": "Nana",
+   "t": 43.13,
+   "line": 17
+  },
+  {
+   "w": "just",
+   "t": 43.319,
+   "line": 17
+  },
+  {
+   "w": "laughed",
+   "t": 43.529,
+   "line": 17
+  },
+  {
+   "w": "and",
+   "t": 43.88,
+   "line": 17
+  },
+  {
+   "w": "pointed",
+   "t": 43.98,
+   "line": 17
+  },
+  {
+   "w": "up",
+   "t": 44.22,
+   "line": 17
+  },
+  {
+   "w": "at",
+   "t": 44.33,
+   "line": 17
+  },
+  {
+   "w": "the",
+   "t": 44.389,
+   "line": 17
+  },
+  {
+   "w": "Moon.",
+   "t": 44.45,
+   "line": 17
+  },
+  {
+   "w": "She",
+   "t": 45.105,
+   "line": 18
+  },
+  {
+   "w": "said,",
+   "t": 45.215,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 45.485,
+   "line": 18
+  },
+  {
+   "w": "blew",
+   "t": 45.575,
+   "line": 18
+  },
+  {
+   "w": "that",
+   "t": 45.755,
+   "line": 18
+  },
+  {
+   "w": "one",
+   "t": 45.945,
+   "line": 18
+  },
+  {
+   "w": "when",
+   "t": 46.035,
+   "line": 18
+  },
+  {
+   "w": "I",
+   "t": 46.125,
+   "line": 18
+  },
+  {
+   "w": "was",
+   "t": 46.195,
+   "line": 18
+  },
+  {
+   "w": "your",
+   "t": 46.315,
+   "line": 18
+  },
+  {
+   "w": "age.",
+   "t": 46.405,
+   "line": 18
+  },
+  {
+   "w": "And",
+   "t": 47.154,
+   "line": 19
+  },
+  {
+   "w": "it",
+   "t": 47.244,
+   "line": 19
+  },
+  {
+   "w": "still",
+   "t": 47.314,
+   "line": 19
+  },
+  {
+   "w": "hasn't",
+   "t": 47.534,
+   "line": 19
+  },
+  {
+   "w": "popped.",
+   "t": 47.794,
+   "line": 19
+  },
+  {
+   "w": "What",
+   "t": 48.637,
+   "line": 20
+  },
+  {
+   "w": "would",
+   "t": 48.727,
+   "line": 20
+  },
+  {
+   "w": "you",
+   "t": 48.817,
+   "line": 20
+  },
+  {
+   "w": "carry",
+   "t": 48.877,
+   "line": 20
+  },
+  {
+   "w": "away",
+   "t": 49.117,
+   "line": 20
+  },
+  {
+   "w": "in",
+   "t": 49.387,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 49.457,
+   "line": 20
+  },
+  {
+   "w": "bubble?",
+   "t": 49.497,
+   "line": 20
+  }
+ ],
+ "total": 51.423
+}

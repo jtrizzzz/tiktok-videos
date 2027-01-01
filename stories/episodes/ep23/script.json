@@ -1,0 +1,23 @@
+[
+ {"text": "What if every bubble you blew could carry anything away?", "shots": [["hook_blow", 0], ["hook_houses", 6]]},
+ {"text": "My name is Otis, and my Nana gave me one piece of magic gum.", "shots": [["otis_intro", 0], ["nana_gum", 6]]},
+ {"text": "At breakfast, I blew a bubble, and it swallowed my cereal bowl.", "shots": [["break_blow", 0], ["bowl_float", 7]]},
+ {"text": "Then more bubbles grabbed Dad's pancakes, the toaster and the cat.", "shots": [["kitchen_float", 0], ["cat_float", 8]]},
+ {"text": "At the bus stop, I blew a big one, and the school bus floated away.", "shots": [["bus_blow", 0], ["bus_float", 9]]},
+ {"text": "We flew to school over the rooftops, and everyone waved.", "shots": [["bus_sky", 0], ["wave_kids", 7]]},
+ {"text": "In class, a bubble carried off the chalkboard with the big math test.", "shots": [["class_blow", 0], ["board_float", 6]]},
+ {"text": "Kids paid a dollar for a bubble ride, and I made three hundred dollars.", "shots": [["ride_pay", 0], ["money_300", 8]]},
+ {"text": "Everyone called me the Bubble Boss.", "shots": [["boss", 0]]},
+ {"text": "Then I got the hiccups in the middle of a giant bubble. Uh oh.", "shots": [["hiccup", 0], ["hic_grow", 9]], "gap": 0.35},
+ {"text": "The bubble grew bigger than the school, then bigger than the whole town.", "shots": [["mega_school", 0], ["mega_town", 7]]},
+ {"text": "It scooped up every house, the park, and the town hall.", "shots": [["town_scoop", 0], ["hall_lift", 7]]},
+ {"text": "Then it lifted our whole town above the clouds.", "shots": [["clouds", 0]]},
+ {"text": "It kept growing until it wrapped around the entire planet.", "shots": [["planet_wrap", 0]]},
+ {"text": "Whales and airplanes floated right past my nose.", "shots": [["whale_pass", 0]]},
+ {"text": "And that's when I heard a tiny pop.", "shots": [["pop", 0]], "gap": 0.3},
+ {"text": "Everything fell back to exactly where it was.", "shots": [["fall_back", 0]]},
+ {"text": "Nana just laughed and pointed up at the Moon.", "shots": [["nana_laugh", 0], ["nana_point", 4]]},
+ {"text": "She said, I blew that one when I was your age.", "shots": [["moon_bubble", 0]]},
+ {"text": "And it still hasn't popped.", "shots": [["nana_wink", 0]], "gap": 0.5},
+ {"text": "What would you carry away in a bubble?", "shots": [["otis_ask", 0]]}
+]
