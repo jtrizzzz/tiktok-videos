@@ -1,0 +1,273 @@
+[
+ {
+  "text": "What if everything you poked turned into jelly?",
+  "shots": [
+   [
+    "hook_poke",
+    0
+   ],
+   [
+    "hook_wave",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "My name is Juno, and I poke everything.",
+  "shots": [
+   [
+    "juno_intro",
+    0
+   ],
+   [
+    "poke_lamp",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "At breakfast, I poked my toast, and it turned into strawberry jelly.",
+  "shots": [
+   [
+    "break_poke",
+    0
+   ],
+   [
+    "toast_jelly",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "Then I poked the table, and Dad's eggs bounced up to the ceiling.",
+  "shots": [
+   [
+    "table_poke",
+    0
+   ],
+   [
+    "eggs_bounce",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "At the bus stop, I poked the school bus.",
+  "shots": [
+   [
+    "bus_poke",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It turned into green jelly and bounced all the way to school.",
+  "shots": [
+   [
+    "bus_jelly",
+    0
+   ],
+   [
+    "bus_bounce",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "In class, I poked Mister Plum's chair.",
+  "shots": [
+   [
+    "class_poke",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He sat down and bounced right up to the ceiling.",
+  "shots": [
+   [
+    "plum_bounce",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At recess, I poked the sandbox, and it became a giant jelly trampoline.",
+  "shots": [
+   [
+    "sandbox_poke",
+    0
+   ],
+   [
+    "trampoline",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "Kids paid a dollar a bounce, and I made five hundred dollars.",
+  "shots": [
+   [
+    "pay_bounce",
+    0
+   ],
+   [
+    "money_500",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "Everyone called me the Jelly Queen.",
+  "shots": [
+   [
+    "queen",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then I tripped, and my finger poked the ground. Oops.",
+  "shots": [
+   [
+    "trip",
+    0
+   ],
+   [
+    "ground_poke",
+    4
+   ]
+  ],
+  "gap": 0.35
+ },
+ {
+  "text": "The whole street turned to jelly, and cars bounced like popcorn.",
+  "shots": [
+   [
+    "street_jelly",
+    0
+   ],
+   [
+    "cars_pop",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "The houses, the trees, and even the town hall started jiggling.",
+  "shots": [
+   [
+    "houses_jiggle",
+    0
+   ],
+   [
+    "hall_jiggle",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "Then the jelly spread across the whole planet.",
+  "shots": [
+   [
+    "planet_jelly",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Mountains wobbled, and the oceans turned into grape jelly.",
+  "shots": [
+   [
+    "mountains_wobble",
+    0
+   ],
+   [
+    "grape_ocean",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "The Earth jiggled so hard, it bounced me all the way into space.",
+  "shots": [
+   [
+    "launch",
+    0
+   ],
+   [
+    "space_juno",
+    8
+   ]
+  ]
+ },
+ {
+  "text": "And that's when I saw it.",
+  "shots": [
+   [
+    "saw_it",
+    0
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "Our whole planet was just a jelly in a giant bowl.",
+  "shots": [
+   [
+    "bowl_reveal",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And a giant spoon was coming right at us.",
+  "shots": [
+   [
+    "spoon",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then a giant kid said, Mom, this jelly is too wobbly.",
+  "shots": [
+   [
+    "giant_kid",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So he put us back in the fridge for later.",
+  "shots": [
+   [
+    "fridge_shelf",
+    0
+   ],
+   [
+    "fridge_close",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "And that is why winter is so cold.",
+  "shots": [
+   [
+    "winter",
+    0
+   ]
+  ],
+  "gap": 0.5
+ },
+ {
+  "text": "What would you poke first?",
+  "shots": [
+   [
+    "juno_ask",
+    0
+   ]
+  ]
+ }
+]

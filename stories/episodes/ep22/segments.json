@@ -1,0 +1,298 @@
+[
+ {
+  "shot": "hook_poke",
+  "start": 0,
+  "end": 1.05,
+  "f0": 0,
+  "f1": 32,
+  "line": 0
+ },
+ {
+  "shot": "hook_wave",
+  "start": 1.05,
+  "end": 2.081,
+  "f0": 32,
+  "f1": 62,
+  "line": 0
+ },
+ {
+  "shot": "juno_intro",
+  "start": 2.081,
+  "end": 3.171,
+  "f0": 62,
+  "f1": 95,
+  "line": 1
+ },
+ {
+  "shot": "poke_lamp",
+  "start": 3.171,
+  "end": 4.162,
+  "f0": 95,
+  "f1": 125,
+  "line": 1
+ },
+ {
+  "shot": "break_poke",
+  "start": 4.162,
+  "end": 5.682,
+  "f0": 125,
+  "f1": 170,
+  "line": 2
+ },
+ {
+  "shot": "toast_jelly",
+  "start": 5.682,
+  "end": 7.25,
+  "f0": 170,
+  "f1": 218,
+  "line": 2
+ },
+ {
+  "shot": "table_poke",
+  "start": 7.25,
+  "end": 8.27,
+  "f0": 218,
+  "f1": 248,
+  "line": 3
+ },
+ {
+  "shot": "eggs_bounce",
+  "start": 8.27,
+  "end": 10.18,
+  "f0": 248,
+  "f1": 305,
+  "line": 3
+ },
+ {
+  "shot": "bus_poke",
+  "start": 10.18,
+  "end": 12.027,
+  "f0": 305,
+  "f1": 361,
+  "line": 4
+ },
+ {
+  "shot": "bus_jelly",
+  "start": 12.027,
+  "end": 13.047,
+  "f0": 361,
+  "f1": 391,
+  "line": 5
+ },
+ {
+  "shot": "bus_bounce",
+  "start": 13.047,
+  "end": 14.746,
+  "f0": 391,
+  "f1": 442,
+  "line": 5
+ },
+ {
+  "shot": "class_poke",
+  "start": 14.746,
+  "end": 16.656,
+  "f0": 442,
+  "f1": 500,
+  "line": 6
+ },
+ {
+  "shot": "plum_bounce",
+  "start": 16.656,
+  "end": 18.653,
+  "f0": 500,
+  "f1": 560,
+  "line": 7
+ },
+ {
+  "shot": "sandbox_poke",
+  "start": 18.653,
+  "end": 20.283,
+  "f0": 560,
+  "f1": 608,
+  "line": 8
+ },
+ {
+  "shot": "trampoline",
+  "start": 20.283,
+  "end": 22.15,
+  "f0": 608,
+  "f1": 665,
+  "line": 8
+ },
+ {
+  "shot": "pay_bounce",
+  "start": 22.15,
+  "end": 23.43,
+  "f0": 665,
+  "f1": 703,
+  "line": 9
+ },
+ {
+  "shot": "money_500",
+  "start": 23.43,
+  "end": 24.895,
+  "f0": 703,
+  "f1": 747,
+  "line": 9
+ },
+ {
+  "shot": "queen",
+  "start": 24.895,
+  "end": 26.606,
+  "f0": 747,
+  "f1": 798,
+  "line": 10
+ },
+ {
+  "shot": "trip",
+  "start": 26.606,
+  "end": 27.186,
+  "f0": 798,
+  "f1": 816,
+  "line": 11
+ },
+ {
+  "shot": "ground_poke",
+  "start": 27.186,
+  "end": 29.059,
+  "f0": 816,
+  "f1": 872,
+  "line": 11
+ },
+ {
+  "shot": "street_jelly",
+  "start": 29.059,
+  "end": 30.219,
+  "f0": 872,
+  "f1": 907,
+  "line": 12
+ },
+ {
+  "shot": "cars_pop",
+  "start": 30.219,
+  "end": 32.005,
+  "f0": 907,
+  "f1": 960,
+  "line": 12
+ },
+ {
+  "shot": "houses_jiggle",
+  "start": 32.005,
+  "end": 33.305,
+  "f0": 960,
+  "f1": 999,
+  "line": 13
+ },
+ {
+  "shot": "hall_jiggle",
+  "start": 33.305,
+  "end": 34.903,
+  "f0": 999,
+  "f1": 1047,
+  "line": 13
+ },
+ {
+  "shot": "planet_jelly",
+  "start": 34.903,
+  "end": 36.881,
+  "f0": 1047,
+  "f1": 1106,
+  "line": 14
+ },
+ {
+  "shot": "mountains_wobble",
+  "start": 36.881,
+  "end": 37.851,
+  "f0": 1106,
+  "f1": 1136,
+  "line": 15
+ },
+ {
+  "shot": "grape_ocean",
+  "start": 37.851,
+  "end": 39.637,
+  "f0": 1136,
+  "f1": 1189,
+  "line": 15
+ },
+ {
+  "shot": "launch",
+  "start": 39.637,
+  "end": 41.427,
+  "f0": 1189,
+  "f1": 1243,
+  "line": 16
+ },
+ {
+  "shot": "space_juno",
+  "start": 41.427,
+  "end": 42.654,
+  "f0": 1243,
+  "f1": 1280,
+  "line": 16
+ },
+ {
+  "shot": "saw_it",
+  "start": 42.654,
+  "end": 43.915,
+  "f0": 1280,
+  "f1": 1317,
+  "line": 17
+ },
+ {
+  "shot": "bowl_reveal",
+  "start": 43.915,
+  "end": 46.251,
+  "f0": 1317,
+  "f1": 1388,
+  "line": 18
+ },
+ {
+  "shot": "spoon",
+  "start": 46.251,
+  "end": 48.142,
+  "f0": 1388,
+  "f1": 1444,
+  "line": 19
+ },
+ {
+  "shot": "giant_kid",
+  "start": 48.142,
+  "end": 50.861,
+  "f0": 1444,
+  "f1": 1526,
+  "line": 20
+ },
+ {
+  "shot": "fridge_shelf",
+  "start": 50.861,
+  "end": 51.601,
+  "f0": 1526,
+  "f1": 1548,
+  "line": 21
+ },
+ {
+  "shot": "fridge_close",
+  "start": 51.601,
+  "end": 52.694,
+  "f0": 1548,
+  "f1": 1581,
+  "line": 21
+ },
+ {
+  "shot": "winter",
+  "start": 52.694,
+  "end": 54.55,
+  "f0": 1581,
+  "f1": 1637,
+  "line": 22
+ },
+ {
+  "shot": "juno_ask",
+  "start": 54.55,
+  "end": 57.157,
+  "f0": 1637,
+  "f1": 1715,
+  "line": 23
+ }
+]

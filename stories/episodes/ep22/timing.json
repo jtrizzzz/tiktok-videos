@@ -1,0 +1,1311 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 1.841,
+   "text": "What if everything you poked turned into jelly?"
+  },
+  {
+   "scene": "",
+   "start": 2.181,
+   "end": 3.922,
+   "text": "My name is Juno, and I poke everything."
+  },
+  {
+   "scene": "",
+   "start": 4.262,
+   "end": 7.01,
+   "text": "At breakfast, I poked my toast, and it turned into strawberry jelly."
+  },
+  {
+   "scene": "",
+   "start": 7.35,
+   "end": 9.94,
+   "text": "Then I poked the table, and Dad's eggs bounced up to the ceiling."
+  },
+  {
+   "scene": "",
+   "start": 10.28,
+   "end": 11.787,
+   "text": "At the bus stop, I poked the school bus."
+  },
+  {
+   "scene": "",
+   "start": 12.127,
+   "end": 14.506,
+   "text": "It turned into green jelly and bounced all the way to school."
+  },
+  {
+   "scene": "",
+   "start": 14.846,
+   "end": 16.416,
+   "text": "In class, I poked Mister Plum's chair."
+  },
+  {
+   "scene": "",
+   "start": 16.756,
+   "end": 18.413,
+   "text": "He sat down and bounced right up to the ceiling."
+  },
+  {
+   "scene": "",
+   "start": 18.753,
+   "end": 21.91,
+   "text": "At recess, I poked the sandbox, and it became a giant jelly trampoline."
+  },
+  {
+   "scene": "",
+   "start": 22.25,
+   "end": 24.655,
+   "text": "Kids paid a dollar a bounce, and I made five hundred dollars."
+  },
+  {
+   "scene": "",
+   "start": 24.995,
+   "end": 26.366,
+   "text": "Everyone called me the Jelly Queen."
+  },
+  {
+   "scene": "",
+   "start": 26.706,
+   "end": 28.809,
+   "text": "Then I tripped, and my finger poked the ground. Oops."
+  },
+  {
+   "scene": "",
+   "start": 29.159,
+   "end": 31.765,
+   "text": "The whole street turned to jelly, and cars bounced like popcorn."
+  },
+  {
+   "scene": "",
+   "start": 32.105,
+   "end": 34.663,
+   "text": "The houses, the trees, and even the town hall started jiggling."
+  },
+  {
+   "scene": "",
+   "start": 35.003,
+   "end": 36.641,
+   "text": "Then the jelly spread across the whole planet."
+  },
+  {
+   "scene": "",
+   "start": 36.981,
+   "end": 39.397,
+   "text": "Mountains wobbled, and the oceans turned into grape jelly."
+  },
+  {
+   "scene": "",
+   "start": 39.737,
+   "end": 42.414,
+   "text": "The Earth jiggled so hard, it bounced me all the way into space."
+  },
+  {
+   "scene": "",
+   "start": 42.754,
+   "end": 43.715,
+   "text": "And that's when I saw it."
+  },
+  {
+   "scene": "",
+   "start": 44.015,
+   "end": 46.011,
+   "text": "Our whole planet was just a jelly in a giant bowl."
+  },
+  {
+   "scene": "",
+   "start": 46.351,
+   "end": 47.902,
+   "text": "And a giant spoon was coming right at us."
+  },
+  {
+   "scene": "",
+   "start": 48.242,
+   "end": 50.621,
+   "text": "Then a giant kid said, Mom, this jelly is too wobbly."
+  },
+  {
+   "scene": "",
+   "start": 50.961,
+   "end": 52.454,
+   "text": "So he put us back in the fridge for later."
+  },
+  {
+   "scene": "",
+   "start": 52.794,
+   "end": 54.15,
+   "text": "And that is why winter is so cold."
+  },
+  {
+   "scene": "",
+   "start": 54.65,
+   "end": 55.557,
+   "text": "What would you poke first?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.36,
+   "line": 0
+  },
+  {
+   "w": "everything",
+   "t": 0.44,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.77,
+   "line": 0
+  },
+  {
+   "w": "poked",
+   "t": 0.84,
+   "line": 0
+  },
+  {
+   "w": "turned",
+   "t": 1.11,
+   "line": 0
+  },
+  {
+   "w": "into",
+   "t": 1.35,
+   "line": 0
+  },
+  {
+   "w": "jelly?",
+   "t": 1.48,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.181,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.271,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.461,
+   "line": 1
+  },
+  {
+   "w": "Juno,",
+   "t": 2.591,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.011,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.151,
+   "line": 1
+  },
+  {
+   "w": "poke",
+   "t": 3.231,
+   "line": 1
+  },
+  {
+   "w": "everything.",
+   "t": 3.471,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 4.262,
+   "line": 2
+  },
+  {
+   "w": "breakfast,",
+   "t": 4.342,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 4.702,
+   "line": 2
+  },
+  {
+   "w": "poked",
+   "t": 4.802,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 5.062,
+   "line": 2
+  },
+  {
+   "w": "toast,",
+   "t": 5.202,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 5.742,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "t": 5.862,
+   "line": 2
+  },
+  {
+   "w": "turned",
+   "t": 5.922,
+   "line": 2
+  },
+  {
+   "w": "into",
+   "t": 6.142,
+   "line": 2
+  },
+  {
+   "w": "strawberry",
+   "t": 6.272,
+   "line": 2
+  },
+  {
+   "w": "jelly.",
+   "t": 6.672,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "t": 7.35,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "t": 7.44,
+   "line": 3
+  },
+  {
+   "w": "poked",
+   "t": 7.51,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 7.74,
+   "line": 3
+  },
+  {
+   "w": "table,",
+   "t": 7.8,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 8.33,
+   "line": 3
+  },
+  {
+   "w": "Dad's",
+   "t": 8.45,
+   "line": 3
+  },
+  {
+   "w": "eggs",
+   "t": 8.73,
+   "line": 3
+  },
+  {
+   "w": "bounced",
+   "t": 9.03,
+   "line": 3
+  },
+  {
+   "w": "up",
+   "t": 9.31,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "t": 9.41,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.49,
+   "line": 3
+  },
+  {
+   "w": "ceiling.",
+   "t": 9.55,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "t": 10.28,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 10.35,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "t": 10.42,
+   "line": 4
+  },
+  {
+   "w": "stop,",
+   "t": 10.6,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 10.87,
+   "line": 4
+  },
+  {
+   "w": "poked",
+   "t": 10.97,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 11.18,
+   "line": 4
+  },
+  {
+   "w": "school",
+   "t": 11.24,
+   "line": 4
+  },
+  {
+   "w": "bus.",
+   "t": 11.49,
+   "line": 4
+  },
+  {
+   "w": "It",
+   "t": 12.127,
+   "line": 5
+  },
+  {
+   "w": "turned",
+   "t": 12.187,
+   "line": 5
+  },
+  {
+   "w": "into",
+   "t": 12.397,
+   "line": 5
+  },
+  {
+   "w": "green",
+   "t": 12.517,
+   "line": 5
+  },
+  {
+   "w": "jelly",
+   "t": 12.777,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 13.107,
+   "line": 5
+  },
+  {
+   "w": "bounced",
+   "t": 13.337,
+   "line": 5
+  },
+  {
+   "w": "all",
+   "t": 13.647,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 13.797,
+   "line": 5
+  },
+  {
+   "w": "way",
+   "t": 13.857,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "t": 14.017,
+   "line": 5
+  },
+  {
+   "w": "school.",
+   "t": 14.107,
+   "line": 5
+  },
+  {
+   "w": "In",
+   "t": 14.846,
+   "line": 6
+  },
+  {
+   "w": "class,",
+   "t": 14.916,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 15.246,
+   "line": 6
+  },
+  {
+   "w": "poked",
+   "t": 15.346,
+   "line": 6
+  },
+  {
+   "w": "Mister",
+   "t": 15.586,
+   "line": 6
+  },
+  {
+   "w": "Plum's",
+   "t": 15.796,
+   "line": 6
+  },
+  {
+   "w": "chair.",
+   "t": 16.086,
+   "line": 6
+  },
+  {
+   "w": "He",
+   "t": 16.756,
+   "line": 7
+  },
+  {
+   "w": "sat",
+   "t": 16.816,
+   "line": 7
+  },
+  {
+   "w": "down",
+   "t": 16.996,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 17.236,
+   "line": 7
+  },
+  {
+   "w": "bounced",
+   "t": 17.336,
+   "line": 7
+  },
+  {
+   "w": "right",
+   "t": 17.626,
+   "line": 7
+  },
+  {
+   "w": "up",
+   "t": 17.826,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "t": 17.896,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 17.966,
+   "line": 7
+  },
+  {
+   "w": "ceiling.",
+   "t": 18.026,
+   "line": 7
+  },
+  {
+   "w": "At",
+   "t": 18.753,
+   "line": 8
+  },
+  {
+   "w": "recess,",
+   "t": 18.833,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 19.193,
+   "line": 8
+  },
+  {
+   "w": "poked",
+   "t": 19.303,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 19.543,
+   "line": 8
+  },
+  {
+   "w": "sandbox,",
+   "t": 19.603,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "t": 20.343,
+   "line": 8
+  },
+  {
+   "w": "it",
+   "t": 20.443,
+   "line": 8
+  },
+  {
+   "w": "became",
+   "t": 20.503,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "t": 20.733,
+   "line": 8
+  },
+  {
+   "w": "giant",
+   "t": 20.783,
+   "line": 8
+  },
+  {
+   "w": "jelly",
+   "t": 21.153,
+   "line": 8
+  },
+  {
+   "w": "trampoline.",
+   "t": 21.403,
+   "line": 8
+  },
+  {
+   "w": "Kids",
+   "t": 22.25,
+   "line": 9
+  },
+  {
+   "w": "paid",
+   "t": 22.45,
+   "line": 9
+  },
+  {
+   "w": "a",
+   "t": 22.63,
+   "line": 9
+  },
+  {
+   "w": "dollar",
+   "t": 22.67,
+   "line": 9
+  },
+  {
+   "w": "a",
+   "t": 22.97,
+   "line": 9
+  },
+  {
+   "w": "bounce,",
+   "t": 23.01,
+   "line": 9
+  },
+  {
+   "w": "and",
+   "t": 23.49,
+   "line": 9
+  },
+  {
+   "w": "I",
+   "t": 23.59,
+   "line": 9
+  },
+  {
+   "w": "made",
+   "t": 23.63,
+   "line": 9
+  },
+  {
+   "w": "five",
+   "t": 23.79,
+   "line": 9
+  },
+  {
+   "w": "hundred",
+   "t": 24.05,
+   "line": 9
+  },
+  {
+   "w": "dollars.",
+   "t": 24.24,
+   "line": 9
+  },
+  {
+   "w": "Everyone",
+   "t": 24.995,
+   "line": 10
+  },
+  {
+   "w": "called",
+   "t": 25.345,
+   "line": 10
+  },
+  {
+   "w": "me",
+   "t": 25.575,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 25.675,
+   "line": 10
+  },
+  {
+   "w": "Jelly",
+   "t": 25.735,
+   "line": 10
+  },
+  {
+   "w": "Queen.",
+   "t": 26.005,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 26.706,
+   "line": 11
+  },
+  {
+   "w": "I",
+   "t": 26.796,
+   "line": 11
+  },
+  {
+   "w": "tripped,",
+   "t": 26.876,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 27.156,
+   "line": 11
+  },
+  {
+   "w": "my",
+   "t": 27.246,
+   "line": 11
+  },
+  {
+   "w": "finger",
+   "t": 27.356,
+   "line": 11
+  },
+  {
+   "w": "poked",
+   "t": 27.586,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 27.796,
+   "line": 11
+  },
+  {
+   "w": "ground.",
+   "t": 27.856,
+   "line": 11
+  },
+  {
+   "w": "Oops.",
+   "t": 28.466,
+   "line": 11
+  },
+  {
+   "w": "The",
+   "t": 29.159,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 29.219,
+   "line": 12
+  },
+  {
+   "w": "street",
+   "t": 29.379,
+   "line": 12
+  },
+  {
+   "w": "turned",
+   "t": 29.629,
+   "line": 12
+  },
+  {
+   "w": "to",
+   "t": 29.859,
+   "line": 12
+  },
+  {
+   "w": "jelly,",
+   "t": 29.929,
+   "line": 12
+  },
+  {
+   "w": "and",
+   "t": 30.279,
+   "line": 12
+  },
+  {
+   "w": "cars",
+   "t": 30.539,
+   "line": 12
+  },
+  {
+   "w": "bounced",
+   "t": 30.889,
+   "line": 12
+  },
+  {
+   "w": "like",
+   "t": 31.169,
+   "line": 12
+  },
+  {
+   "w": "popcorn.",
+   "t": 31.309,
+   "line": 12
+  },
+  {
+   "w": "The",
+   "t": 32.105,
+   "line": 13
+  },
+  {
+   "w": "houses,",
+   "t": 32.165,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 32.575,
+   "line": 13
+  },
+  {
+   "w": "trees,",
+   "t": 32.645,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 33.245,
+   "line": 13
+  },
+  {
+   "w": "even",
+   "t": 33.365,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 33.485,
+   "line": 13
+  },
+  {
+   "w": "town",
+   "t": 33.545,
+   "line": 13
+  },
+  {
+   "w": "hall",
+   "t": 33.775,
+   "line": 13
+  },
+  {
+   "w": "started",
+   "t": 33.985,
+   "line": 13
+  },
+  {
+   "w": "jiggling.",
+   "t": 34.285,
+   "line": 13
+  },
+  {
+   "w": "Then",
+   "t": 35.003,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 35.103,
+   "line": 14
+  },
+  {
+   "w": "jelly",
+   "t": 35.173,
+   "line": 14
+  },
+  {
+   "w": "spread",
+   "t": 35.483,
+   "line": 14
+  },
+  {
+   "w": "across",
+   "t": 35.723,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 35.973,
+   "line": 14
+  },
+  {
+   "w": "whole",
+   "t": 36.053,
+   "line": 14
+  },
+  {
+   "w": "planet.",
+   "t": 36.253,
+   "line": 14
+  },
+  {
+   "w": "Mountains",
+   "t": 36.981,
+   "line": 15
+  },
+  {
+   "w": "wobbled,",
+   "t": 37.351,
+   "line": 15
+  },
+  {
+   "w": "and",
+   "t": 37.911,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 38.031,
+   "line": 15
+  },
+  {
+   "w": "oceans",
+   "t": 38.111,
+   "line": 15
+  },
+  {
+   "w": "turned",
+   "t": 38.431,
+   "line": 15
+  },
+  {
+   "w": "into",
+   "t": 38.671,
+   "line": 15
+  },
+  {
+   "w": "grape",
+   "t": 38.801,
+   "line": 15
+  },
+  {
+   "w": "jelly.",
+   "t": 39.041,
+   "line": 15
+  },
+  {
+   "w": "The",
+   "t": 39.737,
+   "line": 16
+  },
+  {
+   "w": "Earth",
+   "t": 39.847,
+   "line": 16
+  },
+  {
+   "w": "jiggled",
+   "t": 40.017,
+   "line": 16
+  },
+  {
+   "w": "so",
+   "t": 40.297,
+   "line": 16
+  },
+  {
+   "w": "hard,",
+   "t": 40.507,
+   "line": 16
+  },
+  {
+   "w": "it",
+   "t": 41.027,
+   "line": 16
+  },
+  {
+   "w": "bounced",
+   "t": 41.127,
+   "line": 16
+  },
+  {
+   "w": "me",
+   "t": 41.377,
+   "line": 16
+  },
+  {
+   "w": "all",
+   "t": 41.487,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 41.627,
+   "line": 16
+  },
+  {
+   "w": "way",
+   "t": 41.687,
+   "line": 16
+  },
+  {
+   "w": "into",
+   "t": 41.847,
+   "line": 16
+  },
+  {
+   "w": "space.",
+   "t": 41.977,
+   "line": 16
+  },
+  {
+   "w": "And",
+   "t": 42.754,
+   "line": 17
+  },
+  {
+   "w": "that's",
+   "t": 42.854,
+   "line": 17
+  },
+  {
+   "w": "when",
+   "t": 43.074,
+   "line": 17
+  },
+  {
+   "w": "I",
+   "t": 43.204,
+   "line": 17
+  },
+  {
+   "w": "saw",
+   "t": 43.284,
+   "line": 17
+  },
+  {
+   "w": "it.",
+   "t": 43.534,
+   "line": 17
+  },
+  {
+   "w": "Our",
+   "t": 44.015,
+   "line": 18
+  },
+  {
+   "w": "whole",
+   "t": 44.105,
+   "line": 18
+  },
+  {
+   "w": "planet",
+   "t": 44.245,
+   "line": 18
+  },
+  {
+   "w": "was",
+   "t": 44.585,
+   "line": 18
+  },
+  {
+   "w": "just",
+   "t": 44.695,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 44.855,
+   "line": 18
+  },
+  {
+   "w": "jelly",
+   "t": 44.895,
+   "line": 18
+  },
+  {
+   "w": "in",
+   "t": 45.295,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 45.355,
+   "line": 18
+  },
+  {
+   "w": "giant",
+   "t": 45.395,
+   "line": 18
+  },
+  {
+   "w": "bowl.",
+   "t": 45.725,
+   "line": 18
+  },
+  {
+   "w": "And",
+   "t": 46.351,
+   "line": 19
+  },
+  {
+   "w": "a",
+   "t": 46.481,
+   "line": 19
+  },
+  {
+   "w": "giant",
+   "t": 46.511,
+   "line": 19
+  },
+  {
+   "w": "spoon",
+   "t": 46.761,
+   "line": 19
+  },
+  {
+   "w": "was",
+   "t": 47.021,
+   "line": 19
+  },
+  {
+   "w": "coming",
+   "t": 47.131,
+   "line": 19
+  },
+  {
+   "w": "right",
+   "t": 47.391,
+   "line": 19
+  },
+  {
+   "w": "at",
+   "t": 47.591,
+   "line": 19
+  },
+  {
+   "w": "us.",
+   "t": 47.691,
+   "line": 19
+  },
+  {
+   "w": "Then",
+   "t": 48.242,
+   "line": 20
+  },
+  {
+   "w": "a",
+   "t": 48.332,
+   "line": 20
+  },
+  {
+   "w": "giant",
+   "t": 48.362,
+   "line": 20
+  },
+  {
+   "w": "kid",
+   "t": 48.682,
+   "line": 20
+  },
+  {
+   "w": "said,",
+   "t": 48.832,
+   "line": 20
+  },
+  {
+   "w": "Mom,",
+   "t": 49.042,
+   "line": 20
+  },
+  {
+   "w": "this",
+   "t": 49.522,
+   "line": 20
+  },
+  {
+   "w": "jelly",
+   "t": 49.662,
+   "line": 20
+  },
+  {
+   "w": "is",
+   "t": 49.962,
+   "line": 20
+  },
+  {
+   "w": "too",
+   "t": 50.062,
+   "line": 20
+  },
+  {
+   "w": "wobbly.",
+   "t": 50.232,
+   "line": 20
+  },
+  {
+   "w": "So",
+   "t": 50.961,
+   "line": 21
+  },
+  {
+   "w": "he",
+   "t": 51.061,
+   "line": 21
+  },
+  {
+   "w": "put",
+   "t": 51.131,
+   "line": 21
+  },
+  {
+   "w": "us",
+   "t": 51.261,
+   "line": 21
+  },
+  {
+   "w": "back",
+   "t": 51.361,
+   "line": 21
+  },
+  {
+   "w": "in",
+   "t": 51.601,
+   "line": 21
+  },
+  {
+   "w": "the",
+   "t": 51.661,
+   "line": 21
+  },
+  {
+   "w": "fridge",
+   "t": 51.721,
+   "line": 21
+  },
+  {
+   "w": "for",
+   "t": 52.021,
+   "line": 21
+  },
+  {
+   "w": "later.",
+   "t": 52.111,
+   "line": 21
+  },
+  {
+   "w": "And",
+   "t": 52.794,
+   "line": 22
+  },
+  {
+   "w": "that",
+   "t": 52.884,
+   "line": 22
+  },
+  {
+   "w": "is",
+   "t": 52.984,
+   "line": 22
+  },
+  {
+   "w": "why",
+   "t": 53.074,
+   "line": 22
+  },
+  {
+   "w": "winter",
+   "t": 53.214,
+   "line": 22
+  },
+  {
+   "w": "is",
+   "t": 53.454,
+   "line": 22
+  },
+  {
+   "w": "so",
+   "t": 53.564,
+   "line": 22
+  },
+  {
+   "w": "cold.",
+   "t": 53.754,
+   "line": 22
+  },
+  {
+   "w": "What",
+   "t": 54.65,
+   "line": 23
+  },
+  {
+   "w": "would",
+   "t": 54.75,
+   "line": 23
+  },
+  {
+   "w": "you",
+   "t": 54.84,
+   "line": 23
+  },
+  {
+   "w": "poke",
+   "t": 54.92,
+   "line": 23
+  },
+  {
+   "w": "first?",
+   "t": 55.13,
+   "line": 23
+  }
+ ],
+ "total": 57.157
+}
