@@ -1,4 +1,4 @@
-// usage: node render2.js ep2 [--only i,j] [--stills t1,t2] [--force]
+// usage: node render2.js ep2 [--only i,j] [--stills t1,t2] [--force] [--stage web3]   (an episode folder holding a file named stage3 uses the 2D stage)
 const { chromium } = require('playwright'); const http = require('http'); const fs = require('fs'); const path = require('path'); const { spawn } = require('child_process');
 const ep = process.argv[2]; const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const root = __dirname; const T = JSON.parse(fs.readFileSync(path.join(root, ep, 'timing.json'))); const SC = JSON.parse(fs.readFileSync(path.join(root, ep, 'script.json')));
@@ -15,7 +15,7 @@ fs.writeFileSync(path.join(root, ep, 'segments.json'), JSON.stringify(segs.map(s
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('console', m => { if (m.type() === 'error') console.log('PAGE', m.text().slice(0, 300)); }); p.on('pageerror', e => console.log('PAGEERR', e.message));
-  await p.goto(`http://localhost:${port}/web2/index.html?ep=${ep}`); await p.waitForFunction('window.stageReady === true', null, { timeout: 120000 });
+  const stage = arg('--stage') || (fs.existsSync(path.join(root, ep, 'stage3')) ? 'web3' : 'web2'); await p.goto(`http://localhost:${port}/${stage}/index.html?ep=${ep}`); await p.waitForFunction('window.stageReady === true', null, { timeout: 120000 });
   const META = fs.existsSync(path.join(root, ep, 'meta.json')) ? JSON.parse(fs.readFileSync(path.join(root, ep, 'meta.json'))) : {};
   const red = META.red || [], green = META.green || [];
   await p.evaluate(([w, le, r, g]) => window.setWords(w, le, r, g), [T.words, T.lines.map(l => l.end), red, green]);

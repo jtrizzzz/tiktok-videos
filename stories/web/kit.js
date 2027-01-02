@@ -23,7 +23,7 @@ export function mat(color, o = {}) {
   return m;
 }
 export function box(w, h, d, m, r = 0) {
-  const g = r > 0 ? new RoundedBoxGeometry(w, h, d, 3, Math.min(r, w / 2 - .001, h / 2 - .001, d / 2 - .001)) : new THREE.BoxGeometry(w, h, d);
+  const g = r > 0 ? new RoundedBoxGeometry(w, h, d, r > .25 ? 6 : 3, Math.min(r, w / 2 - .001, h / 2 - .001, d / 2 - .001)) : new THREE.BoxGeometry(w, h, d);
   const mesh = new THREE.Mesh(g, m); mesh.castShadow = true; mesh.receiveShadow = true; return mesh;
 }
 export function cyl(rt, rb, h, m, seg = 24) {

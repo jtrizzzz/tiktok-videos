@@ -24,6 +24,7 @@ def align(y16, toks):
         return None
 audio = [np.zeros(int(SR * .25))]; t = .25; words = []; out = []; nal = 0
 for i, l in enumerate(lines):
+    if l.get('lead'): audio.append(np.zeros(int(SR * l['lead']))); t += l['lead']   # optional silence before a line (e.g. a spinning intro)
     a, sr = k.create(l['text'], voice=STYLE, speed=l.get('speed', 1.05), lang='en-us')
     a = librosa.resample(a, orig_sr=int(sr * PLAY), target_sr=SR)
     idx = np.where(np.abs(a) > .01)[0]; a = a[max(0, idx[0] - 120):idx[-1] + 360]

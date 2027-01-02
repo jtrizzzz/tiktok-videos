@@ -22,7 +22,8 @@ export function drawFace2(x, w, h, k, o = {}) {
   switch (k) {
     case 'blink': case 'sleep': case 'dream': case 'yawn': brow(L - 34, ey - 62, L + 30, ey - 64); brow(R - 30, ey - 64, R + 34, ey - 62); x.strokeStyle = ink; x.lineWidth = 12; x.beginPath(); x.arc(L, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); x.beginPath(); x.arc(R, ey - 6, 30, .15 * Math.PI, .85 * Math.PI); x.stroke(); break;
     case 'shock': eye(L, ey, 30, 44); eye(R, ey, 30, 44); brow(L - 34, ey - 88, L + 30, ey - 100); brow(R - 30, ey - 100, R + 34, ey - 88); break;
-    case 'sad': eye(L, ey + 6, 26, 34); eye(R, ey + 6, 26, 34); brow(L - 34, ey - 50, L + 30, ey - 70); brow(R - 30, ey - 70, R + 34, ey - 50); break;
+    case 'sad': case 'teary': case 'cry': eye(L, ey + 6, 26, 34); eye(R, ey + 6, 26, 34); brow(L - 34, ey - 50, L + 30, ey - 70); brow(R - 30, ey - 70, R + 34, ey - 50); break;
+    case 'calm': case 'softsmile': brow(L - 34, ey - 60, L + 30, ey - 64); brow(R - 30, ey - 64, R + 34, ey - 60); x.strokeStyle = ink; x.lineWidth = 12; x.beginPath(); x.arc(L, ey + 8, 28, 1.15 * Math.PI, 1.85 * Math.PI); x.stroke(); x.beginPath(); x.arc(R, ey + 8, 28, 1.15 * Math.PI, 1.85 * Math.PI); x.stroke(); break;
     case 'angry': eye(L, ey + 6, 26, 32); eye(R, ey + 6, 26, 32); brow(L - 36, ey - 70, L + 32, ey - 44, 18); brow(R - 32, ey - 44, R + 36, ey - 70, 18); break;
     case 'determined': eye(L, ey + 4, 26, 30); eye(R, ey + 4, 26, 30); brow(L - 36, ey - 62, L + 32, ey - 48, 18); brow(R - 32, ey - 48, R + 36, ey - 62, 18); break;
     case 'smug': eye(L, ey, 26, 26); eye(R, ey, 26, 32); brow(L - 34, ey - 50, L + 30, ey - 54); brow(R - 30, ey - 72, R + 34, ey - 62); break;
@@ -34,7 +35,8 @@ export function drawFace2(x, w, h, k, o = {}) {
     case 'talkB': mouthOpen(w / 2, my - 8, 36, 24, false); break;
     case 'chew': x.beginPath(); x.ellipse(w / 2, my, 34, 16, 0, 0, 7); x.fillStyle = '#5a1a22'; x.fill(); break;
     case 'shock': x.fillStyle = '#5a1a22'; x.beginPath(); x.ellipse(w / 2, my + 6, 30, 38, 0, 0, 7); x.fill(); break;
-    case 'sad': case 'angry': x.beginPath(); x.arc(w / 2, my + 40, 46, 1.2 * Math.PI, 1.8 * Math.PI); x.stroke(); break;
+    case 'sad': case 'angry': case 'cry': x.beginPath(); x.arc(w / 2, my + 40, 46, 1.2 * Math.PI, 1.8 * Math.PI); x.stroke(); break;
+    case 'teary': case 'softsmile': case 'calm': x.beginPath(); x.arc(w / 2, my - 40, 40, .28 * Math.PI, .72 * Math.PI); x.stroke(); break;
     case 'nervous': x.fillStyle = '#fff'; x.strokeStyle = ink; x.lineWidth = 9; x.beginPath(); x.roundRect(w / 2 - 66, my - 30, 132, 50, 18); x.fill(); x.stroke(); x.beginPath(); x.moveTo(w / 2 - 60, my - 5); x.lineTo(w / 2 + 60, my - 5); x.stroke(); for (const dx of [-30, 0, 30]) { x.beginPath(); x.moveTo(w / 2 + dx, my - 30); x.lineTo(w / 2 + dx, my + 20); x.stroke(); }
       x.fillStyle = '#7ec8ff'; x.beginPath(); x.moveTo(w * .86, h * .18); x.quadraticCurveTo(w * .93, h * .32, w * .86, h * .35); x.quadraticCurveTo(w * .79, h * .32, w * .86, h * .18); x.fill(); break;
     case 'determined': x.beginPath(); x.moveTo(w / 2 - 40, my); x.lineTo(w / 2 + 40, my - 4); x.stroke(); break;
@@ -43,6 +45,7 @@ export function drawFace2(x, w, h, k, o = {}) {
     case 'yawn': x.fillStyle = '#5a1a22'; x.beginPath(); x.ellipse(w / 2, my, 50, 74, 0, 0, 7); x.fill(); x.fillStyle = '#e8607a'; x.beginPath(); x.ellipse(w / 2, my + 44, 30, 20, 0, 0, 7); x.fill(); break;
     default: x.beginPath(); x.arc(w / 2, my - 34, 52, .22 * Math.PI, .78 * Math.PI); x.stroke();
   }
+  if (k === 'teary' || k === 'cry') { x.fillStyle = 'rgba(120,200,255,.95)'; for (const cx of [L + 6, R - 6]) { x.beginPath(); x.moveTo(cx, ey + 44); x.quadraticCurveTo(cx + 16, ey + 84, cx, ey + 96); x.quadraticCurveTo(cx - 16, ey + 84, cx, ey + 44); x.fill(); if (k === 'cry') { x.beginPath(); x.moveTo(cx, ey + 104); x.quadraticCurveTo(cx + 13, ey + 136, cx, ey + 146); x.quadraticCurveTo(cx - 13, ey + 136, cx, ey + 104); x.fill(); } } }
   if (o.blush) { x.fillStyle = 'rgba(255,110,130,.35)'; x.beginPath(); x.ellipse(L - 30, my - 30, 34, 18, 0, 0, 7); x.fill(); x.beginPath(); x.ellipse(R + 30, my - 30, 34, 18, 0, 0, 7); x.fill(); }
   if (o.glasses) { x.strokeStyle = '#222'; x.lineWidth = 10; x.beginPath(); x.arc(L, ey, 52, 0, 7); x.stroke(); x.beginPath(); x.arc(R, ey, 52, 0, 7); x.stroke(); x.beginPath(); x.moveTo(L + 52, ey); x.lineTo(R - 52, ey); x.stroke(); }
 }
@@ -53,18 +56,18 @@ export function person(o = {}) {
   const top = mat(o.top || '#3cb371', { rough: .7 });
   const pants = mat(o.pants || '#3a5a9c', { rough: .75 });
   const shoes = mat(o.shoes || '#f4f4f4', { rough: .5 });
-  const g = new THREE.Group();
+  const g = new THREE.Group(); const R = o.soft ? 2.6 : 1; // o.soft: rounder, less blocky limbs and head (In this town style)
   const hips = new THREE.Group(); hips.position.y = 2; g.add(hips);
   const legs = [];
   for (const sx of [-1, 1]) {
     const p = new THREE.Group(); p.position.set(sx * .5, 0, 0);
-    const leg = box(.95, 1.72, .95, pants, .1); leg.position.y = -.86; p.add(leg);
-    const shoe = box(1.0, .36, 1.12, shoes, .12); shoe.position.set(0, -1.84, .06); p.add(shoe);
-    const sole = box(1.02, .1, 1.14, mat('#3a3a3a')); sole.position.set(0, -1.98, .06); p.add(sole);
+    const leg = box(.95, 1.72, .95, pants, .1 * R); leg.position.y = -.86; p.add(leg);
+    const shoe = box(1.0, .36, 1.12, shoes, o.soft ? .17 : .12); shoe.position.set(0, -1.84, .06); p.add(shoe);
+    const sole = box(1.02, .1, 1.14, mat(o.sole || '#3a3a3a')); sole.position.set(0, -1.98, .06); p.add(sole);
     hips.add(p); legs.push(p);
   }
   const torso = new THREE.Group(); hips.add(torso);
-  const body = box(2, 2, 1, top, .12); body.position.y = 1; torso.add(body);
+  const body = box(2, 2, 1, top, .12 * R); body.position.y = 1; torso.add(body);
   if (o.style === 'hoodie') {
     const dark = mat(o.topDark || '#2e9a5e', { rough: .7 });
     const pocket = box(1.3, .5, .08, dark, .05); pocket.position.set(0, .5, .52); torso.add(pocket);
@@ -83,13 +86,13 @@ export function person(o = {}) {
   const arms = [];
   for (const sx of [-1, 1]) {
     const p = new THREE.Group(); p.position.set(sx * 1.5, 1.8, 0);
-    const arm = box(.9, 1.55, .9, top, .12); arm.position.y = -.68; p.add(arm);
-    const hand = box(.82, .5, .82, skin, .18); hand.position.y = -1.68; p.add(hand);
+    const arm = box(.9, 1.55, .9, top, .12 * R); arm.position.y = -.68; p.add(arm);
+    const hand = o.soft ? sphere(.44, skin, 20) : box(.82, .5, .82, skin, .18); if (o.soft) hand.scale.set(1, .8, 1); hand.position.y = -1.68; p.add(hand);
     torso.add(p); arms.push(p);
   }
   const head = new THREE.Group(); head.position.y = 2.05; torso.add(head);
   const neck = cyl(.36, .36, .25, skin, 12); neck.position.y = .05; head.add(neck);
-  const skull = box(1.5, 1.42, 1.42, skin, .2); skull.position.y = .84; head.add(skull);
+  const skull = box(1.5, 1.42, 1.42, skin, o.soft ? .38 : .2); skull.position.y = .84; head.add(skull);
   const faceTex = canvasTex(512, 512, (x, w, h) => drawFace2(x, w, h, o.face || 'smile', o));
   const face = new THREE.Mesh(new THREE.PlaneGeometry(1.32, 1.32), new THREE.MeshStandardMaterial({ map: faceTex, transparent: true, roughness: .5, polygonOffset: true, polygonOffsetFactor: -2 }));
   face.position.set(0, .82, .715); head.add(face);
@@ -292,3 +295,22 @@ export function shell(o = {}) {
 }
 export function tileTex(c1, c2, n = 8) { return canvasTex(512, 512, (x, w, h) => { const s = w / n; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { x.fillStyle = (i + j) % 2 ? c1 : c2; x.fillRect(i * s, j * s, s, s); } x.strokeStyle = 'rgba(0,0,0,.12)'; x.lineWidth = 3; for (let i = 0; i <= n; i++) { x.beginPath(); x.moveTo(i * s, 0); x.lineTo(i * s, h); x.stroke(); x.beginPath(); x.moveTo(0, i * s); x.lineTo(w, i * s); x.stroke(); } }, [4, 4]); }
 export function plankTex(c = '#d9a46c') { return canvasTex(512, 512, (x, w, h) => { const r = rng(5); x.fillStyle = c; x.fillRect(0, 0, w, h); for (let i = 0; i < 8; i++) { x.fillStyle = `rgba(${r() * 60 | 0},${r() * 30 | 0},0,${.05 + r() * .08})`; x.fillRect(0, i * 64, w, 64); x.fillStyle = 'rgba(0,0,0,.18)'; x.fillRect(0, i * 64, w, 3); x.fillRect(r() * w, i * 64, 3, 64); } }, [4, 4]); }
+
+// ---------- In this town look: warm golden hour / sunset ----------
+// sky: purple top, orange middle, peach horizon; long warm key light from low sun, cool lavender fill
+export function sunsetLook(scene, o = {}) {
+  scene.add(skyDome(o.top || '#5b4a9e', o.mid || '#ff8a5c', o.bot || '#ffd1a1', { clouds: o.clouds ?? 0, stars: o.stars || 0 }));
+  scene.fog = new THREE.Fog(o.fog || '#f4b99a', o.near ?? 140, o.far ?? 700);
+  const hemi = new THREE.HemisphereLight(o.sky || '#c9b3ff', o.gnd || '#8a6a5a', o.hemi ?? .75); scene.add(hemi);
+  const sun = new THREE.DirectionalLight(o.sunColor || '#ffb27a', o.sun ?? 3.0); const f = o.focus || [0, 0, 0];
+  const az = o.az ?? .6; sun.position.set(f[0] + Math.sin(az) * 90, f[1] + (o.elev ?? 32), f[2] + Math.cos(az) * 90); sun.target.position.set(...f); sun.castShadow = true; setShadow(sun, o.shadow || 40); scene.add(sun, sun.target);
+  return { hemi, sun };
+}
+// warm cozy interior: lamp-lit, low sun through the window
+export function cozyLook(scene, o = {}) {
+  const hemi = new THREE.HemisphereLight(o.sky || '#ffe2c4', o.gnd || '#7a5a48', o.hemi ?? .7); scene.add(hemi);
+  const key = new THREE.DirectionalLight(o.keyColor || '#ffb37a', o.key ?? 2.6); const f = o.focus || [0, 0, 0];
+  key.position.set(f[0] + (o.kx ?? -14), f[1] + (o.ky ?? 12), f[2] + (o.kz ?? 18)); key.target.position.set(...f); key.castShadow = true; setShadow(key, o.shadow || 22); scene.add(key, key.target);
+  const lamp = new THREE.PointLight(o.lampColor || '#ffc98a', o.lamp ?? 60, 40, 1.4); lamp.position.set(...(o.lampPos || [f[0] + 6, f[1] + 9, f[2] + 4])); scene.add(lamp);
+  return { hemi, key, lamp };
+}

@@ -1,0 +1,1367 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 4.111,
+   "text": "In this town, every dog gets to say one sentence out loud, just once in its whole life."
+  },
+  {
+   "scene": "",
+   "start": 4.761,
+   "end": 6.034,
+   "text": "Most dogs use it right away."
+  },
+  {
+   "scene": "",
+   "start": 6.374,
+   "end": 7.966,
+   "text": "Mister Pell's poodle said, I want bacon."
+  },
+  {
+   "scene": "",
+   "start": 8.306,
+   "end": 10.193,
+   "text": "The dog next door said, the mailman is a spy."
+  },
+  {
+   "scene": "",
+   "start": 10.843,
+   "end": 12.388,
+   "text": "But my dog Biscuit never said a word."
+  },
+  {
+   "scene": "",
+   "start": 12.988,
+   "end": 14.249,
+   "text": "Not when I lost my first tooth."
+  },
+  {
+   "scene": "",
+   "start": 14.589,
+   "end": 16.112,
+   "text": "Not when we moved to the little house by the lake."
+  },
+  {
+   "scene": "",
+   "start": 16.452,
+   "end": 18.41,
+   "text": "Not even when I cried after my first day of school."
+  },
+  {
+   "scene": "",
+   "start": 18.75,
+   "end": 20.124,
+   "text": "He just sat beside me, like always."
+  },
+  {
+   "scene": "",
+   "start": 20.774,
+   "end": 22.859,
+   "text": "I used to beg him. Come on, Biscuit. Say something."
+  },
+  {
+   "scene": "",
+   "start": 23.199,
+   "end": 24.791,
+   "text": "He would just wag his tail and lick my face."
+  },
+  {
+   "scene": "",
+   "start": 25.441,
+   "end": 27.381,
+   "text": "He slept at the foot of my bed every single night."
+  },
+  {
+   "scene": "",
+   "start": 28.031,
+   "end": 30.21,
+   "text": "Years went by. I grew taller, and Biscuit grew slower."
+  },
+  {
+   "scene": "",
+   "start": 30.55,
+   "end": 32.117,
+   "text": "His fur turned gray around his nose."
+  },
+  {
+   "scene": "",
+   "start": 32.458,
+   "end": 35.398,
+   "text": "He still met me at the bus stop every day, just a little later each time."
+  },
+  {
+   "scene": "",
+   "start": 36.148,
+   "end": 37.977,
+   "text": "This winter, he could barely climb the porch steps."
+  },
+  {
+   "scene": "",
+   "start": 38.727,
+   "end": 41.343,
+   "text": "One night by the fire, I whispered, you never used your words, buddy."
+  },
+  {
+   "scene": "",
+   "start": 42.093,
+   "end": 44.213,
+   "text": "Mom sat down next to me, with tears in her eyes."
+  },
+  {
+   "scene": "",
+   "start": 44.553,
+   "end": 46.299,
+   "text": "He did, she said. The day we brought you home."
+  },
+  {
+   "scene": "",
+   "start": 46.899,
+   "end": 49.094,
+   "text": "You would not stop crying, and nobody could calm you down."
+  },
+  {
+   "scene": "",
+   "start": 49.434,
+   "end": 51.918,
+   "text": "Then Biscuit walked up to your crib and said, I will take care of him."
+  },
+  {
+   "scene": "",
+   "start": 52.768,
+   "end": 53.976,
+   "text": "And he never needed another word."
+  },
+  {
+   "scene": "",
+   "start": 54.726,
+   "end": 56.55,
+   "text": "I looked down. Biscuit was asleep on my feet."
+  },
+  {
+   "scene": "",
+   "start": 56.89,
+   "end": 57.953,
+   "text": "Still keeping his promise."
+  },
+  {
+   "scene": "",
+   "start": 58.703,
+   "end": 59.561,
+   "text": "What would your dog say?"
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "this",
+   "t": 0.31,
+   "line": 0
+  },
+  {
+   "w": "town,",
+   "t": 0.44,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.74,
+   "line": 0
+  },
+  {
+   "w": "dog",
+   "t": 1.0,
+   "line": 0
+  },
+  {
+   "w": "gets",
+   "t": 1.29,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "t": 1.46,
+   "line": 0
+  },
+  {
+   "w": "say",
+   "t": 1.53,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "t": 1.71,
+   "line": 0
+  },
+  {
+   "w": "sentence",
+   "t": 1.9,
+   "line": 0
+  },
+  {
+   "w": "out",
+   "t": 2.25,
+   "line": 0
+  },
+  {
+   "w": "loud,",
+   "t": 2.43,
+   "line": 0
+  },
+  {
+   "w": "just",
+   "t": 3.0,
+   "line": 0
+  },
+  {
+   "w": "once",
+   "t": 3.23,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "t": 3.46,
+   "line": 0
+  },
+  {
+   "w": "its",
+   "t": 3.52,
+   "line": 0
+  },
+  {
+   "w": "whole",
+   "t": 3.61,
+   "line": 0
+  },
+  {
+   "w": "life.",
+   "t": 3.8,
+   "line": 0
+  },
+  {
+   "w": "Most",
+   "t": 4.761,
+   "line": 1
+  },
+  {
+   "w": "dogs",
+   "t": 4.931,
+   "line": 1
+  },
+  {
+   "w": "use",
+   "t": 5.251,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "t": 5.411,
+   "line": 1
+  },
+  {
+   "w": "right",
+   "t": 5.511,
+   "line": 1
+  },
+  {
+   "w": "away.",
+   "t": 5.691,
+   "line": 1
+  },
+  {
+   "w": "Mister",
+   "t": 6.374,
+   "line": 2
+  },
+  {
+   "w": "Pell's",
+   "t": 6.554,
+   "line": 2
+  },
+  {
+   "w": "poodle",
+   "t": 6.794,
+   "line": 2
+  },
+  {
+   "w": "said,",
+   "t": 7.044,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 7.264,
+   "line": 2
+  },
+  {
+   "w": "want",
+   "t": 7.374,
+   "line": 2
+  },
+  {
+   "w": "bacon.",
+   "t": 7.574,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "t": 8.306,
+   "line": 3
+  },
+  {
+   "w": "dog",
+   "t": 8.366,
+   "line": 3
+  },
+  {
+   "w": "next",
+   "t": 8.575,
+   "line": 3
+  },
+  {
+   "w": "door",
+   "t": 8.806,
+   "line": 3
+  },
+  {
+   "w": "said,",
+   "t": 8.986,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.255,
+   "line": 3
+  },
+  {
+   "w": "mailman",
+   "t": 9.316,
+   "line": 3
+  },
+  {
+   "w": "is",
+   "t": 9.655,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "t": 9.745,
+   "line": 3
+  },
+  {
+   "w": "spy.",
+   "t": 9.776,
+   "line": 3
+  },
+  {
+   "w": "But",
+   "t": 10.843,
+   "line": 4
+  },
+  {
+   "w": "my",
+   "t": 10.933,
+   "line": 4
+  },
+  {
+   "w": "dog",
+   "t": 11.013,
+   "line": 4
+  },
+  {
+   "w": "Biscuit",
+   "t": 11.283,
+   "line": 4
+  },
+  {
+   "w": "never",
+   "t": 11.623,
+   "line": 4
+  },
+  {
+   "w": "said",
+   "t": 11.843,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 12.003,
+   "line": 4
+  },
+  {
+   "w": "word.",
+   "t": 12.043,
+   "line": 4
+  },
+  {
+   "w": "Not",
+   "t": 12.988,
+   "line": 5
+  },
+  {
+   "w": "when",
+   "t": 13.118,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 13.208,
+   "line": 5
+  },
+  {
+   "w": "lost",
+   "t": 13.298,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "t": 13.538,
+   "line": 5
+  },
+  {
+   "w": "first",
+   "t": 13.658,
+   "line": 5
+  },
+  {
+   "w": "tooth.",
+   "t": 13.948,
+   "line": 5
+  },
+  {
+   "w": "Not",
+   "t": 14.589,
+   "line": 6
+  },
+  {
+   "w": "when",
+   "t": 14.709,
+   "line": 6
+  },
+  {
+   "w": "we",
+   "t": 14.799,
+   "line": 6
+  },
+  {
+   "w": "moved",
+   "t": 14.869,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 15.099,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 15.179,
+   "line": 6
+  },
+  {
+   "w": "little",
+   "t": 15.239,
+   "line": 6
+  },
+  {
+   "w": "house",
+   "t": 15.399,
+   "line": 6
+  },
+  {
+   "w": "by",
+   "t": 15.629,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 15.749,
+   "line": 6
+  },
+  {
+   "w": "lake.",
+   "t": 15.819,
+   "line": 6
+  },
+  {
+   "w": "Not",
+   "t": 16.452,
+   "line": 7
+  },
+  {
+   "w": "even",
+   "t": 16.612,
+   "line": 7
+  },
+  {
+   "w": "when",
+   "t": 16.812,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "t": 16.902,
+   "line": 7
+  },
+  {
+   "w": "cried",
+   "t": 16.972,
+   "line": 7
+  },
+  {
+   "w": "after",
+   "t": 17.312,
+   "line": 7
+  },
+  {
+   "w": "my",
+   "t": 17.502,
+   "line": 7
+  },
+  {
+   "w": "first",
+   "t": 17.612,
+   "line": 7
+  },
+  {
+   "w": "day",
+   "t": 17.902,
+   "line": 7
+  },
+  {
+   "w": "of",
+   "t": 18.032,
+   "line": 7
+  },
+  {
+   "w": "school.",
+   "t": 18.092,
+   "line": 7
+  },
+  {
+   "w": "He",
+   "t": 18.75,
+   "line": 8
+  },
+  {
+   "w": "just",
+   "t": 18.81,
+   "line": 8
+  },
+  {
+   "w": "sat",
+   "t": 18.96,
+   "line": 8
+  },
+  {
+   "w": "beside",
+   "t": 19.12,
+   "line": 8
+  },
+  {
+   "w": "me,",
+   "t": 19.41,
+   "line": 8
+  },
+  {
+   "w": "like",
+   "t": 19.52,
+   "line": 8
+  },
+  {
+   "w": "always.",
+   "t": 19.67,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 20.774,
+   "line": 9
+  },
+  {
+   "w": "used",
+   "t": 20.834,
+   "line": 9
+  },
+  {
+   "w": "to",
+   "t": 20.984,
+   "line": 9
+  },
+  {
+   "w": "beg",
+   "t": 21.044,
+   "line": 9
+  },
+  {
+   "w": "him.",
+   "t": 21.244,
+   "line": 9
+  },
+  {
+   "w": "Come",
+   "t": 21.544,
+   "line": 9
+  },
+  {
+   "w": "on,",
+   "t": 21.724,
+   "line": 9
+  },
+  {
+   "w": "Biscuit.",
+   "t": 21.944,
+   "line": 9
+  },
+  {
+   "w": "Say",
+   "t": 22.264,
+   "line": 9
+  },
+  {
+   "w": "something.",
+   "t": 22.474,
+   "line": 9
+  },
+  {
+   "w": "He",
+   "t": 23.199,
+   "line": 10
+  },
+  {
+   "w": "would",
+   "t": 23.259,
+   "line": 10
+  },
+  {
+   "w": "just",
+   "t": 23.349,
+   "line": 10
+  },
+  {
+   "w": "wag",
+   "t": 23.469,
+   "line": 10
+  },
+  {
+   "w": "his",
+   "t": 23.659,
+   "line": 10
+  },
+  {
+   "w": "tail",
+   "t": 23.779,
+   "line": 10
+  },
+  {
+   "w": "and",
+   "t": 24.029,
+   "line": 10
+  },
+  {
+   "w": "lick",
+   "t": 24.129,
+   "line": 10
+  },
+  {
+   "w": "my",
+   "t": 24.279,
+   "line": 10
+  },
+  {
+   "w": "face.",
+   "t": 24.419,
+   "line": 10
+  },
+  {
+   "w": "He",
+   "t": 25.441,
+   "line": 11
+  },
+  {
+   "w": "slept",
+   "t": 25.5,
+   "line": 11
+  },
+  {
+   "w": "at",
+   "t": 25.77,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 25.831,
+   "line": 11
+  },
+  {
+   "w": "foot",
+   "t": 25.89,
+   "line": 11
+  },
+  {
+   "w": "of",
+   "t": 26.041,
+   "line": 11
+  },
+  {
+   "w": "my",
+   "t": 26.101,
+   "line": 11
+  },
+  {
+   "w": "bed",
+   "t": 26.23,
+   "line": 11
+  },
+  {
+   "w": "every",
+   "t": 26.52,
+   "line": 11
+  },
+  {
+   "w": "single",
+   "t": 26.75,
+   "line": 11
+  },
+  {
+   "w": "night.",
+   "t": 27.081,
+   "line": 11
+  },
+  {
+   "w": "Years",
+   "t": 28.031,
+   "line": 12
+  },
+  {
+   "w": "went",
+   "t": 28.261,
+   "line": 12
+  },
+  {
+   "w": "by.",
+   "t": 28.401,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 28.801,
+   "line": 12
+  },
+  {
+   "w": "grew",
+   "t": 28.861,
+   "line": 12
+  },
+  {
+   "w": "taller,",
+   "t": 28.991,
+   "line": 12
+  },
+  {
+   "w": "and",
+   "t": 29.321,
+   "line": 12
+  },
+  {
+   "w": "Biscuit",
+   "t": 29.421,
+   "line": 12
+  },
+  {
+   "w": "grew",
+   "t": 29.681,
+   "line": 12
+  },
+  {
+   "w": "slower.",
+   "t": 29.811,
+   "line": 12
+  },
+  {
+   "w": "His",
+   "t": 30.55,
+   "line": 13
+  },
+  {
+   "w": "fur",
+   "t": 30.67,
+   "line": 13
+  },
+  {
+   "w": "turned",
+   "t": 30.87,
+   "line": 13
+  },
+  {
+   "w": "gray",
+   "t": 31.13,
+   "line": 13
+  },
+  {
+   "w": "around",
+   "t": 31.44,
+   "line": 13
+  },
+  {
+   "w": "his",
+   "t": 31.64,
+   "line": 13
+  },
+  {
+   "w": "nose.",
+   "t": 31.75,
+   "line": 13
+  },
+  {
+   "w": "He",
+   "t": 32.458,
+   "line": 14
+  },
+  {
+   "w": "still",
+   "t": 32.518,
+   "line": 14
+  },
+  {
+   "w": "met",
+   "t": 32.698,
+   "line": 14
+  },
+  {
+   "w": "me",
+   "t": 32.867,
+   "line": 14
+  },
+  {
+   "w": "at",
+   "t": 32.958,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 33.018,
+   "line": 14
+  },
+  {
+   "w": "bus",
+   "t": 33.078,
+   "line": 14
+  },
+  {
+   "w": "stop",
+   "t": 33.268,
+   "line": 14
+  },
+  {
+   "w": "every",
+   "t": 33.518,
+   "line": 14
+  },
+  {
+   "w": "day,",
+   "t": 33.758,
+   "line": 14
+  },
+  {
+   "w": "just",
+   "t": 34.228,
+   "line": 14
+  },
+  {
+   "w": "a",
+   "t": 34.428,
+   "line": 14
+  },
+  {
+   "w": "little",
+   "t": 34.458,
+   "line": 14
+  },
+  {
+   "w": "later",
+   "t": 34.618,
+   "line": 14
+  },
+  {
+   "w": "each",
+   "t": 34.868,
+   "line": 14
+  },
+  {
+   "w": "time.",
+   "t": 35.068,
+   "line": 14
+  },
+  {
+   "w": "This",
+   "t": 36.148,
+   "line": 15
+  },
+  {
+   "w": "winter,",
+   "t": 36.258,
+   "line": 15
+  },
+  {
+   "w": "he",
+   "t": 36.558,
+   "line": 15
+  },
+  {
+   "w": "could",
+   "t": 36.708,
+   "line": 15
+  },
+  {
+   "w": "barely",
+   "t": 36.818,
+   "line": 15
+  },
+  {
+   "w": "climb",
+   "t": 37.038,
+   "line": 15
+  },
+  {
+   "w": "the",
+   "t": 37.288,
+   "line": 15
+  },
+  {
+   "w": "porch",
+   "t": 37.358,
+   "line": 15
+  },
+  {
+   "w": "steps.",
+   "t": 37.598,
+   "line": 15
+  },
+  {
+   "w": "One",
+   "t": 38.727,
+   "line": 16
+  },
+  {
+   "w": "night",
+   "t": 38.867,
+   "line": 16
+  },
+  {
+   "w": "by",
+   "t": 39.037,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 39.147,
+   "line": 16
+  },
+  {
+   "w": "fire,",
+   "t": 39.207,
+   "line": 16
+  },
+  {
+   "w": "I",
+   "t": 39.517,
+   "line": 16
+  },
+  {
+   "w": "whispered,",
+   "t": 39.607,
+   "line": 16
+  },
+  {
+   "w": "you",
+   "t": 40.217,
+   "line": 16
+  },
+  {
+   "w": "never",
+   "t": 40.307,
+   "line": 16
+  },
+  {
+   "w": "used",
+   "t": 40.467,
+   "line": 16
+  },
+  {
+   "w": "your",
+   "t": 40.697,
+   "line": 16
+  },
+  {
+   "w": "words,",
+   "t": 40.787,
+   "line": 16
+  },
+  {
+   "w": "buddy.",
+   "t": 41.047,
+   "line": 16
+  },
+  {
+   "w": "Mom",
+   "t": 42.093,
+   "line": 17
+  },
+  {
+   "w": "sat",
+   "t": 42.293,
+   "line": 17
+  },
+  {
+   "w": "down",
+   "t": 42.513,
+   "line": 17
+  },
+  {
+   "w": "next",
+   "t": 42.693,
+   "line": 17
+  },
+  {
+   "w": "to",
+   "t": 42.853,
+   "line": 17
+  },
+  {
+   "w": "me,",
+   "t": 42.933,
+   "line": 17
+  },
+  {
+   "w": "with",
+   "t": 43.243,
+   "line": 17
+  },
+  {
+   "w": "tears",
+   "t": 43.363,
+   "line": 17
+  },
+  {
+   "w": "in",
+   "t": 43.673,
+   "line": 17
+  },
+  {
+   "w": "her",
+   "t": 43.743,
+   "line": 17
+  },
+  {
+   "w": "eyes.",
+   "t": 43.843,
+   "line": 17
+  },
+  {
+   "w": "He",
+   "t": 44.553,
+   "line": 18
+  },
+  {
+   "w": "did,",
+   "t": 44.633,
+   "line": 18
+  },
+  {
+   "w": "she",
+   "t": 44.863,
+   "line": 18
+  },
+  {
+   "w": "said.",
+   "t": 44.993,
+   "line": 18
+  },
+  {
+   "w": "The",
+   "t": 45.243,
+   "line": 18
+  },
+  {
+   "w": "day",
+   "t": 45.443,
+   "line": 18
+  },
+  {
+   "w": "we",
+   "t": 45.583,
+   "line": 18
+  },
+  {
+   "w": "brought",
+   "t": 45.683,
+   "line": 18
+  },
+  {
+   "w": "you",
+   "t": 45.883,
+   "line": 18
+  },
+  {
+   "w": "home.",
+   "t": 45.973,
+   "line": 18
+  },
+  {
+   "w": "You",
+   "t": 46.899,
+   "line": 19
+  },
+  {
+   "w": "would",
+   "t": 46.959,
+   "line": 19
+  },
+  {
+   "w": "not",
+   "t": 47.049,
+   "line": 19
+  },
+  {
+   "w": "stop",
+   "t": 47.159,
+   "line": 19
+  },
+  {
+   "w": "crying,",
+   "t": 47.409,
+   "line": 19
+  },
+  {
+   "w": "and",
+   "t": 47.909,
+   "line": 19
+  },
+  {
+   "w": "nobody",
+   "t": 48.019,
+   "line": 19
+  },
+  {
+   "w": "could",
+   "t": 48.319,
+   "line": 19
+  },
+  {
+   "w": "calm",
+   "t": 48.469,
+   "line": 19
+  },
+  {
+   "w": "you",
+   "t": 48.689,
+   "line": 19
+  },
+  {
+   "w": "down.",
+   "t": 48.769,
+   "line": 19
+  },
+  {
+   "w": "Then",
+   "t": 49.434,
+   "line": 20
+  },
+  {
+   "w": "Biscuit",
+   "t": 49.584,
+   "line": 20
+  },
+  {
+   "w": "walked",
+   "t": 49.904,
+   "line": 20
+  },
+  {
+   "w": "up",
+   "t": 50.104,
+   "line": 20
+  },
+  {
+   "w": "to",
+   "t": 50.224,
+   "line": 20
+  },
+  {
+   "w": "your",
+   "t": 50.284,
+   "line": 20
+  },
+  {
+   "w": "crib",
+   "t": 50.374,
+   "line": 20
+  },
+  {
+   "w": "and",
+   "t": 50.574,
+   "line": 20
+  },
+  {
+   "w": "said,",
+   "t": 50.674,
+   "line": 20
+  },
+  {
+   "w": "I",
+   "t": 51.124,
+   "line": 20
+  },
+  {
+   "w": "will",
+   "t": 51.204,
+   "line": 20
+  },
+  {
+   "w": "take",
+   "t": 51.304,
+   "line": 20
+  },
+  {
+   "w": "care",
+   "t": 51.484,
+   "line": 20
+  },
+  {
+   "w": "of",
+   "t": 51.654,
+   "line": 20
+  },
+  {
+   "w": "him.",
+   "t": 51.714,
+   "line": 20
+  },
+  {
+   "w": "And",
+   "t": 52.768,
+   "line": 21
+  },
+  {
+   "w": "he",
+   "t": 52.858,
+   "line": 21
+  },
+  {
+   "w": "never",
+   "t": 52.918,
+   "line": 21
+  },
+  {
+   "w": "needed",
+   "t": 53.128,
+   "line": 21
+  },
+  {
+   "w": "another",
+   "t": 53.388,
+   "line": 21
+  },
+  {
+   "w": "word.",
+   "t": 53.648,
+   "line": 21
+  },
+  {
+   "w": "I",
+   "t": 54.726,
+   "line": 22
+  },
+  {
+   "w": "looked",
+   "t": 54.796,
+   "line": 22
+  },
+  {
+   "w": "down.",
+   "t": 54.976,
+   "line": 22
+  },
+  {
+   "w": "Biscuit",
+   "t": 55.286,
+   "line": 22
+  },
+  {
+   "w": "was",
+   "t": 55.666,
+   "line": 22
+  },
+  {
+   "w": "asleep",
+   "t": 55.766,
+   "line": 22
+  },
+  {
+   "w": "on",
+   "t": 56.056,
+   "line": 22
+  },
+  {
+   "w": "my",
+   "t": 56.136,
+   "line": 22
+  },
+  {
+   "w": "feet.",
+   "t": 56.256,
+   "line": 22
+  },
+  {
+   "w": "Still",
+   "t": 56.89,
+   "line": 23
+  },
+  {
+   "w": "keeping",
+   "t": 57.1,
+   "line": 23
+  },
+  {
+   "w": "his",
+   "t": 57.37,
+   "line": 23
+  },
+  {
+   "w": "promise.",
+   "t": 57.47,
+   "line": 23
+  },
+  {
+   "w": "What",
+   "t": 58.703,
+   "line": 24
+  },
+  {
+   "w": "would",
+   "t": 58.813,
+   "line": 24
+  },
+  {
+   "w": "your",
+   "t": 58.913,
+   "line": 24
+  },
+  {
+   "w": "dog",
+   "t": 59.003,
+   "line": 24
+  },
+  {
+   "w": "say?",
+   "t": 59.243,
+   "line": 24
+  }
+ ],
+ "total": 61.161
+}

@@ -1,0 +1,21 @@
+[
+ {"text": "What if every stomp made things grow legs and run away?", "shots": [["hook_stomp", 0], ["hook_run", 6]]},
+ {"text": "My name is Rosie, and I stomp when I get mad.", "shots": [["rosie_intro", 0], ["rosie_mad", 6]]},
+ {"text": "At dinner, I stomped, and my broccoli grew legs and jumped off my plate.", "shots": [["dinner_stomp", 0], ["broccoli_run", 6]]},
+ {"text": "Then the toaster, the fridge and Dad's chair ran out the door, with Dad still on it.", "shots": [["kitchen_run", 0], ["chair_run", 6]]},
+ {"text": "At the bus stop, I stomped, and the school bus galloped away like a horse.", "shots": [["bus_stomp", 0], ["bus_gallop", 7]]},
+ {"text": "In class, I stomped, and every desk stampeded out into the hall.", "shots": [["class_stomp", 0], ["desk_stampede", 4]]},
+ {"text": "Kids paid me two dollars to make their homework run away.", "shots": [["pay", 0], ["homework_run", 7]]},
+ {"text": "I made four hundred dollars, and everyone called me the Stomp Queen.", "shots": [["money_400", 0], ["queen", 7]]},
+ {"text": "Then I stubbed my toe, and stomped harder than ever. Uh oh.", "shots": [["toe", 0], ["big_stomp", 6]], "gap": 0.35},
+ {"text": "Every house on my street stood up on giant legs.", "shots": [["houses_stand", 0]]},
+ {"text": "The whole town went jogging down the highway.", "shots": [["town_jog", 0]]},
+ {"text": "Then the mountains stood up and started dancing.", "shots": [["mountains_dance", 0]]},
+ {"text": "And the whole planet grew legs and went for a walk around the Sun.", "shots": [["planet_legs", 0], ["planet_walk", 7]]},
+ {"text": "I said sorry, and tiptoed all the way home.", "shots": [["tiptoe", 0]]},
+ {"text": "One by one, everything tiptoed back to where it belonged.", "shots": [["come_back", 0]]},
+ {"text": "Then my puppy Biscuit stomped his tiny paw.", "shots": [["dog_stomp", 0]], "gap": 0.3},
+ {"text": "And everything in town grew wings.", "shots": [["wings_fly", 0]]},
+ {"text": "Including my dad.", "shots": [["dad_wings", 0]], "gap": 0.5},
+ {"text": "What would you make run away?", "shots": [["rosie_ask", 0]]}
+]

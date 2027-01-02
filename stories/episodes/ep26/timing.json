@@ -1,0 +1,1305 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 1.55,
+   "end": 2.75,
+   "text": "When will you be born this time?"
+  },
+  {
+   "scene": "",
+   "start": 2.9,
+   "end": 4.903,
+   "text": "Nineteen oh nine. In Boston, Massachusetts."
+  },
+  {
+   "scene": "",
+   "start": 5.203,
+   "end": 7.757,
+   "text": "You're ten years old, and you live in the North End, right by the harbor."
+  },
+  {
+   "scene": "",
+   "start": 8.097,
+   "end": 10.518,
+   "text": "At the end of your street stands the biggest tank you have ever seen."
+  },
+  {
+   "scene": "",
+   "start": 10.858,
+   "end": 13.3,
+   "text": "It holds more than two million gallons of sticky brown molasses."
+  },
+  {
+   "scene": "",
+   "start": 13.64,
+   "end": 14.546,
+   "text": "And it leaks. A lot."
+  },
+  {
+   "scene": "",
+   "start": 14.886,
+   "end": 17.591,
+   "text": "So the kids on your street scoop up the drips with sticks, like free candy."
+  },
+  {
+   "scene": "",
+   "start": 17.931,
+   "end": 19.526,
+   "text": "At night, the grown ups hear it groan and creak."
+  },
+  {
+   "scene": "",
+   "start": 19.866,
+   "end": 23.366,
+   "text": "But the company has a fix. They paint the whole tank brown, so nobody can see the leaks."
+  },
+  {
+   "scene": "",
+   "start": 23.706,
+   "end": 26.569,
+   "text": "January fifteenth, nineteen nineteen. It's strangely warm outside."
+  },
+  {
+   "scene": "",
+   "start": 26.909,
+   "end": 28.914,
+   "text": "At twelve forty, you hear a sound like a machine gun."
+  },
+  {
+   "scene": "",
+   "start": 29.254,
+   "end": 30.623,
+   "text": "The rivets are shooting out of the tank."
+  },
+  {
+   "scene": "",
+   "start": 30.963,
+   "end": 33.623,
+   "text": "Then a wave of molasses, twenty five feet tall, pours down your street."
+  },
+  {
+   "scene": "",
+   "start": 33.963,
+   "end": 35.277,
+   "text": "It moves faster than you can run."
+  },
+  {
+   "scene": "",
+   "start": 35.617,
+   "end": 38.396,
+   "text": "It smashes houses and bends the steel of the elevated train tracks."
+  },
+  {
+   "scene": "",
+   "start": 38.736,
+   "end": 40.278,
+   "text": "You climb a fire escape, just in time."
+  },
+  {
+   "scene": "",
+   "start": 40.618,
+   "end": 42.587,
+   "text": "In the cold air, the molasses turns as thick as glue."
+  },
+  {
+   "scene": "",
+   "start": 42.927,
+   "end": 45.889,
+   "text": "Rescuers wade through it for days. Twenty one people never make it home."
+  },
+  {
+   "scene": "",
+   "start": 46.389,
+   "end": 47.546,
+   "text": "The company blames a bomb."
+  },
+  {
+   "scene": "",
+   "start": 47.886,
+   "end": 50.339,
+   "text": "But the truth comes out. The tank was never properly tested."
+  },
+  {
+   "scene": "",
+   "start": 50.679,
+   "end": 52.146,
+   "text": "The harbor stays brown until summer."
+  },
+  {
+   "scene": "",
+   "start": 52.486,
+   "end": 54.888,
+   "text": "And for decades, on hot days, your street still smells sweet."
+  },
+  {
+   "scene": "",
+   "start": 55.388,
+   "end": 56.585,
+   "text": "Where will you be born next time?"
+  }
+ ],
+ "words": [
+  {
+   "w": "When",
+   "t": 1.55,
+   "line": 0
+  },
+  {
+   "w": "will",
+   "t": 1.65,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 1.75,
+   "line": 0
+  },
+  {
+   "w": "be",
+   "t": 1.82,
+   "line": 0
+  },
+  {
+   "w": "born",
+   "t": 1.93,
+   "line": 0
+  },
+  {
+   "w": "this",
+   "t": 2.26,
+   "line": 0
+  },
+  {
+   "w": "time?",
+   "t": 2.4,
+   "line": 0
+  },
+  {
+   "w": "Nineteen",
+   "t": 2.9,
+   "line": 1
+  },
+  {
+   "w": "oh",
+   "t": 3.16,
+   "line": 1
+  },
+  {
+   "w": "nine.",
+   "t": 3.22,
+   "line": 1
+  },
+  {
+   "w": "In",
+   "t": 3.71,
+   "line": 1
+  },
+  {
+   "w": "Boston,",
+   "t": 3.83,
+   "line": 1
+  },
+  {
+   "w": "Massachusetts.",
+   "t": 4.21,
+   "line": 1
+  },
+  {
+   "w": "You're",
+   "t": 5.203,
+   "line": 2
+  },
+  {
+   "w": "ten",
+   "t": 5.293,
+   "line": 2
+  },
+  {
+   "w": "years",
+   "t": 5.473,
+   "line": 2
+  },
+  {
+   "w": "old,",
+   "t": 5.673,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 5.893,
+   "line": 2
+  },
+  {
+   "w": "you",
+   "t": 5.983,
+   "line": 2
+  },
+  {
+   "w": "live",
+   "t": 6.063,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "t": 6.203,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 6.263,
+   "line": 2
+  },
+  {
+   "w": "North",
+   "t": 6.323,
+   "line": 2
+  },
+  {
+   "w": "End,",
+   "t": 6.543,
+   "line": 2
+  },
+  {
+   "w": "right",
+   "t": 7.003,
+   "line": 2
+  },
+  {
+   "w": "by",
+   "t": 7.243,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "t": 7.353,
+   "line": 2
+  },
+  {
+   "w": "harbor.",
+   "t": 7.413,
+   "line": 2
+  },
+  {
+   "w": "At",
+   "t": 8.097,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.157,
+   "line": 3
+  },
+  {
+   "w": "end",
+   "t": 8.267,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "t": 8.397,
+   "line": 3
+  },
+  {
+   "w": "your",
+   "t": 8.457,
+   "line": 3
+  },
+  {
+   "w": "street",
+   "t": 8.547,
+   "line": 3
+  },
+  {
+   "w": "stands",
+   "t": 8.947,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.227,
+   "line": 3
+  },
+  {
+   "w": "biggest",
+   "t": 9.307,
+   "line": 3
+  },
+  {
+   "w": "tank",
+   "t": 9.607,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "t": 9.827,
+   "line": 3
+  },
+  {
+   "w": "have",
+   "t": 9.897,
+   "line": 3
+  },
+  {
+   "w": "ever",
+   "t": 9.987,
+   "line": 3
+  },
+  {
+   "w": "seen.",
+   "t": 10.157,
+   "line": 3
+  },
+  {
+   "w": "It",
+   "t": 10.858,
+   "line": 4
+  },
+  {
+   "w": "holds",
+   "t": 10.918,
+   "line": 4
+  },
+  {
+   "w": "more",
+   "t": 11.128,
+   "line": 4
+  },
+  {
+   "w": "than",
+   "t": 11.278,
+   "line": 4
+  },
+  {
+   "w": "two",
+   "t": 11.408,
+   "line": 4
+  },
+  {
+   "w": "million",
+   "t": 11.598,
+   "line": 4
+  },
+  {
+   "w": "gallons",
+   "t": 11.878,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "t": 12.278,
+   "line": 4
+  },
+  {
+   "w": "sticky",
+   "t": 12.338,
+   "line": 4
+  },
+  {
+   "w": "brown",
+   "t": 12.598,
+   "line": 4
+  },
+  {
+   "w": "molasses.",
+   "t": 12.808,
+   "line": 4
+  },
+  {
+   "w": "And",
+   "t": 13.64,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "t": 13.73,
+   "line": 5
+  },
+  {
+   "w": "leaks.",
+   "t": 13.8,
+   "line": 5
+  },
+  {
+   "w": "A",
+   "t": 14.07,
+   "line": 5
+  },
+  {
+   "w": "lot.",
+   "t": 14.16,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "t": 14.886,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 14.966,
+   "line": 6
+  },
+  {
+   "w": "kids",
+   "t": 15.026,
+   "line": 6
+  },
+  {
+   "w": "on",
+   "t": 15.236,
+   "line": 6
+  },
+  {
+   "w": "your",
+   "t": 15.316,
+   "line": 6
+  },
+  {
+   "w": "street",
+   "t": 15.406,
+   "line": 6
+  },
+  {
+   "w": "scoop",
+   "t": 15.646,
+   "line": 6
+  },
+  {
+   "w": "up",
+   "t": 15.846,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 15.936,
+   "line": 6
+  },
+  {
+   "w": "drips",
+   "t": 16.006,
+   "line": 6
+  },
+  {
+   "w": "with",
+   "t": 16.246,
+   "line": 6
+  },
+  {
+   "w": "sticks,",
+   "t": 16.376,
+   "line": 6
+  },
+  {
+   "w": "like",
+   "t": 16.896,
+   "line": 6
+  },
+  {
+   "w": "free",
+   "t": 17.036,
+   "line": 6
+  },
+  {
+   "w": "candy.",
+   "t": 17.206,
+   "line": 6
+  },
+  {
+   "w": "At",
+   "t": 17.931,
+   "line": 7
+  },
+  {
+   "w": "night,",
+   "t": 18.001,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 18.201,
+   "line": 7
+  },
+  {
+   "w": "grown",
+   "t": 18.271,
+   "line": 7
+  },
+  {
+   "w": "ups",
+   "t": 18.511,
+   "line": 7
+  },
+  {
+   "w": "hear",
+   "t": 18.641,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "t": 18.771,
+   "line": 7
+  },
+  {
+   "w": "groan",
+   "t": 18.831,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 19.121,
+   "line": 7
+  },
+  {
+   "w": "creak.",
+   "t": 19.231,
+   "line": 7
+  },
+  {
+   "w": "But",
+   "t": 19.866,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 19.996,
+   "line": 8
+  },
+  {
+   "w": "company",
+   "t": 20.056,
+   "line": 8
+  },
+  {
+   "w": "has",
+   "t": 20.326,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "t": 20.446,
+   "line": 8
+  },
+  {
+   "w": "fix.",
+   "t": 20.486,
+   "line": 8
+  },
+  {
+   "w": "They",
+   "t": 21.096,
+   "line": 8
+  },
+  {
+   "w": "paint",
+   "t": 21.196,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 21.386,
+   "line": 8
+  },
+  {
+   "w": "whole",
+   "t": 21.446,
+   "line": 8
+  },
+  {
+   "w": "tank",
+   "t": 21.606,
+   "line": 8
+  },
+  {
+   "w": "brown,",
+   "t": 21.846,
+   "line": 8
+  },
+  {
+   "w": "so",
+   "t": 22.236,
+   "line": 8
+  },
+  {
+   "w": "nobody",
+   "t": 22.356,
+   "line": 8
+  },
+  {
+   "w": "can",
+   "t": 22.676,
+   "line": 8
+  },
+  {
+   "w": "see",
+   "t": 22.816,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "t": 22.976,
+   "line": 8
+  },
+  {
+   "w": "leaks.",
+   "t": 23.036,
+   "line": 8
+  },
+  {
+   "w": "January",
+   "t": 23.706,
+   "line": 9
+  },
+  {
+   "w": "fifteenth,",
+   "t": 24.006,
+   "line": 9
+  },
+  {
+   "w": "nineteen",
+   "t": 24.406,
+   "line": 9
+  },
+  {
+   "w": "nineteen.",
+   "t": 24.676,
+   "line": 9
+  },
+  {
+   "w": "It's",
+   "t": 25.266,
+   "line": 9
+  },
+  {
+   "w": "strangely",
+   "t": 25.386,
+   "line": 9
+  },
+  {
+   "w": "warm",
+   "t": 25.796,
+   "line": 9
+  },
+  {
+   "w": "outside.",
+   "t": 26.076,
+   "line": 9
+  },
+  {
+   "w": "At",
+   "t": 26.909,
+   "line": 10
+  },
+  {
+   "w": "twelve",
+   "t": 26.979,
+   "line": 10
+  },
+  {
+   "w": "forty,",
+   "t": 27.219,
+   "line": 10
+  },
+  {
+   "w": "you",
+   "t": 27.609,
+   "line": 10
+  },
+  {
+   "w": "hear",
+   "t": 27.669,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 27.799,
+   "line": 10
+  },
+  {
+   "w": "sound",
+   "t": 27.839,
+   "line": 10
+  },
+  {
+   "w": "like",
+   "t": 28.159,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "t": 28.289,
+   "line": 10
+  },
+  {
+   "w": "machine",
+   "t": 28.319,
+   "line": 10
+  },
+  {
+   "w": "gun.",
+   "t": 28.639,
+   "line": 10
+  },
+  {
+   "w": "The",
+   "t": 29.254,
+   "line": 11
+  },
+  {
+   "w": "rivets",
+   "t": 29.334,
+   "line": 11
+  },
+  {
+   "w": "are",
+   "t": 29.654,
+   "line": 11
+  },
+  {
+   "w": "shooting",
+   "t": 29.754,
+   "line": 11
+  },
+  {
+   "w": "out",
+   "t": 30.104,
+   "line": 11
+  },
+  {
+   "w": "of",
+   "t": 30.244,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 30.304,
+   "line": 11
+  },
+  {
+   "w": "tank.",
+   "t": 30.374,
+   "line": 11
+  },
+  {
+   "w": "Then",
+   "t": 30.963,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 31.053,
+   "line": 12
+  },
+  {
+   "w": "wave",
+   "t": 31.083,
+   "line": 12
+  },
+  {
+   "w": "of",
+   "t": 31.273,
+   "line": 12
+  },
+  {
+   "w": "molasses,",
+   "t": 31.333,
+   "line": 12
+  },
+  {
+   "w": "twenty",
+   "t": 31.863,
+   "line": 12
+  },
+  {
+   "w": "five",
+   "t": 32.133,
+   "line": 12
+  },
+  {
+   "w": "feet",
+   "t": 32.343,
+   "line": 12
+  },
+  {
+   "w": "tall,",
+   "t": 32.513,
+   "line": 12
+  },
+  {
+   "w": "pours",
+   "t": 32.773,
+   "line": 12
+  },
+  {
+   "w": "down",
+   "t": 33.083,
+   "line": 12
+  },
+  {
+   "w": "your",
+   "t": 33.233,
+   "line": 12
+  },
+  {
+   "w": "street.",
+   "t": 33.323,
+   "line": 12
+  },
+  {
+   "w": "It",
+   "t": 33.963,
+   "line": 13
+  },
+  {
+   "w": "moves",
+   "t": 34.033,
+   "line": 13
+  },
+  {
+   "w": "faster",
+   "t": 34.283,
+   "line": 13
+  },
+  {
+   "w": "than",
+   "t": 34.633,
+   "line": 13
+  },
+  {
+   "w": "you",
+   "t": 34.753,
+   "line": 13
+  },
+  {
+   "w": "can",
+   "t": 34.833,
+   "line": 13
+  },
+  {
+   "w": "run.",
+   "t": 34.963,
+   "line": 13
+  },
+  {
+   "w": "It",
+   "t": 35.617,
+   "line": 14
+  },
+  {
+   "w": "smashes",
+   "t": 35.687,
+   "line": 14
+  },
+  {
+   "w": "houses",
+   "t": 36.047,
+   "line": 14
+  },
+  {
+   "w": "and",
+   "t": 36.497,
+   "line": 14
+  },
+  {
+   "w": "bends",
+   "t": 36.627,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 36.857,
+   "line": 14
+  },
+  {
+   "w": "steel",
+   "t": 36.937,
+   "line": 14
+  },
+  {
+   "w": "of",
+   "t": 37.257,
+   "line": 14
+  },
+  {
+   "w": "the",
+   "t": 37.317,
+   "line": 14
+  },
+  {
+   "w": "elevated",
+   "t": 37.417,
+   "line": 14
+  },
+  {
+   "w": "train",
+   "t": 37.787,
+   "line": 14
+  },
+  {
+   "w": "tracks.",
+   "t": 38.027,
+   "line": 14
+  },
+  {
+   "w": "You",
+   "t": 38.736,
+   "line": 15
+  },
+  {
+   "w": "climb",
+   "t": 38.806,
+   "line": 15
+  },
+  {
+   "w": "a",
+   "t": 38.986,
+   "line": 15
+  },
+  {
+   "w": "fire",
+   "t": 39.016,
+   "line": 15
+  },
+  {
+   "w": "escape,",
+   "t": 39.306,
+   "line": 15
+  },
+  {
+   "w": "just",
+   "t": 39.626,
+   "line": 15
+  },
+  {
+   "w": "in",
+   "t": 39.836,
+   "line": 15
+  },
+  {
+   "w": "time.",
+   "t": 39.926,
+   "line": 15
+  },
+  {
+   "w": "In",
+   "t": 40.618,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 40.678,
+   "line": 16
+  },
+  {
+   "w": "cold",
+   "t": 40.738,
+   "line": 16
+  },
+  {
+   "w": "air,",
+   "t": 40.988,
+   "line": 16
+  },
+  {
+   "w": "the",
+   "t": 41.218,
+   "line": 16
+  },
+  {
+   "w": "molasses",
+   "t": 41.298,
+   "line": 16
+  },
+  {
+   "w": "turns",
+   "t": 41.698,
+   "line": 16
+  },
+  {
+   "w": "as",
+   "t": 41.968,
+   "line": 16
+  },
+  {
+   "w": "thick",
+   "t": 42.078,
+   "line": 16
+  },
+  {
+   "w": "as",
+   "t": 42.228,
+   "line": 16
+  },
+  {
+   "w": "glue.",
+   "t": 42.308,
+   "line": 16
+  },
+  {
+   "w": "Rescuers",
+   "t": 42.927,
+   "line": 17
+  },
+  {
+   "w": "wade",
+   "t": 43.367,
+   "line": 17
+  },
+  {
+   "w": "through",
+   "t": 43.567,
+   "line": 17
+  },
+  {
+   "w": "it",
+   "t": 43.747,
+   "line": 17
+  },
+  {
+   "w": "for",
+   "t": 43.827,
+   "line": 17
+  },
+  {
+   "w": "days.",
+   "t": 43.917,
+   "line": 17
+  },
+  {
+   "w": "Twenty",
+   "t": 44.467,
+   "line": 17
+  },
+  {
+   "w": "one",
+   "t": 44.697,
+   "line": 17
+  },
+  {
+   "w": "people",
+   "t": 44.867,
+   "line": 17
+  },
+  {
+   "w": "never",
+   "t": 45.137,
+   "line": 17
+  },
+  {
+   "w": "make",
+   "t": 45.357,
+   "line": 17
+  },
+  {
+   "w": "it",
+   "t": 45.527,
+   "line": 17
+  },
+  {
+   "w": "home.",
+   "t": 45.597,
+   "line": 17
+  },
+  {
+   "w": "The",
+   "t": 46.389,
+   "line": 18
+  },
+  {
+   "w": "company",
+   "t": 46.449,
+   "line": 18
+  },
+  {
+   "w": "blames",
+   "t": 46.819,
+   "line": 18
+  },
+  {
+   "w": "a",
+   "t": 47.119,
+   "line": 18
+  },
+  {
+   "w": "bomb.",
+   "t": 47.169,
+   "line": 18
+  },
+  {
+   "w": "But",
+   "t": 47.886,
+   "line": 19
+  },
+  {
+   "w": "the",
+   "t": 48.066,
+   "line": 19
+  },
+  {
+   "w": "truth",
+   "t": 48.206,
+   "line": 19
+  },
+  {
+   "w": "comes",
+   "t": 48.476,
+   "line": 19
+  },
+  {
+   "w": "out.",
+   "t": 48.606,
+   "line": 19
+  },
+  {
+   "w": "The",
+   "t": 48.906,
+   "line": 19
+  },
+  {
+   "w": "tank",
+   "t": 49.006,
+   "line": 19
+  },
+  {
+   "w": "was",
+   "t": 49.266,
+   "line": 19
+  },
+  {
+   "w": "never",
+   "t": 49.386,
+   "line": 19
+  },
+  {
+   "w": "properly",
+   "t": 49.596,
+   "line": 19
+  },
+  {
+   "w": "tested.",
+   "t": 49.946,
+   "line": 19
+  },
+  {
+   "w": "The",
+   "t": 50.679,
+   "line": 20
+  },
+  {
+   "w": "harbor",
+   "t": 50.739,
+   "line": 20
+  },
+  {
+   "w": "stays",
+   "t": 50.969,
+   "line": 20
+  },
+  {
+   "w": "brown",
+   "t": 51.249,
+   "line": 20
+  },
+  {
+   "w": "until",
+   "t": 51.589,
+   "line": 20
+  },
+  {
+   "w": "summer.",
+   "t": 51.819,
+   "line": 20
+  },
+  {
+   "w": "And",
+   "t": 52.486,
+   "line": 21
+  },
+  {
+   "w": "for",
+   "t": 52.686,
+   "line": 21
+  },
+  {
+   "w": "decades,",
+   "t": 52.756,
+   "line": 21
+  },
+  {
+   "w": "on",
+   "t": 53.016,
+   "line": 21
+  },
+  {
+   "w": "hot",
+   "t": 53.116,
+   "line": 21
+  },
+  {
+   "w": "days,",
+   "t": 53.326,
+   "line": 21
+  },
+  {
+   "w": "your",
+   "t": 53.736,
+   "line": 21
+  },
+  {
+   "w": "street",
+   "t": 53.836,
+   "line": 21
+  },
+  {
+   "w": "still",
+   "t": 54.056,
+   "line": 21
+  },
+  {
+   "w": "smells",
+   "t": 54.246,
+   "line": 21
+  },
+  {
+   "w": "sweet.",
+   "t": 54.576,
+   "line": 21
+  },
+  {
+   "w": "Where",
+   "t": 55.388,
+   "line": 22
+  },
+  {
+   "w": "will",
+   "t": 55.478,
+   "line": 22
+  },
+  {
+   "w": "you",
+   "t": 55.568,
+   "line": 22
+  },
+  {
+   "w": "be",
+   "t": 55.628,
+   "line": 22
+  },
+  {
+   "w": "born",
+   "t": 55.728,
+   "line": 22
+  },
+  {
+   "w": "next",
+   "t": 56.028,
+   "line": 22
+  },
+  {
+   "w": "time?",
+   "t": 56.238,
+   "line": 22
+  }
+ ],
+ "total": 58.185
+}

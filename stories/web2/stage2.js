@@ -50,7 +50,7 @@ window.setupShot = async (set, shot, seg) => {
   bloom.strength = .25; bloom.radius = .45; bloom.threshold = 1.0; renderer.toneMappingExposure = .92;
   const g = grade.uniforms; g.vig.value = .16; g.grain.value = .012; g.fade.value = 0; g.flash.value = 0; g.sat.value = 1.18; g.contrast.value = 1.07; g.warm.value = .3; g.vig.value = .22;
   const I = makeInfo(seg);
-  const ov = { counter: null, pops: [], speed: 0, flash: 0 };
+  const ov = { counter: null, pops: [], speed: 0, flash: 0, bubbles: [] };
   const c = { project: (x, y, z) => window.project(x, y, z), scene, camera, fx: { bloom, grade: g, renderer }, I, THREE, ov, cam: (keys, t, shake = 0) => camKeys(camera, keys, t, shake) };
   const update = SHOTS[shot](c);
   // HQ lighting: less flat fill, stronger key, so shapes get real light and shade (auto-exposure rebalances brightness)
@@ -91,6 +91,16 @@ function stroked(txt, x, y, size, fill, sw = 18) {
   ctx2.lineWidth = sw; ctx2.strokeStyle = '#000'; ctx2.strokeText(txt, x, y); ctx2.fillStyle = fill; ctx2.fillText(txt, x, y);
 }
 function drawOverlay(ov, absT) {
+  // floating dust motes or falling snow in front of the camera (In this town look); ov.dust = { n, snow, color, seed }
+  if (ov.dust) { const D = ov.dust, n = D.n || 60; let s = (D.seed || 7) * 7919; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    ctx2.save(); ctx2.globalCompositeOperation = 'lighter';
+    for (let i = 0; i < n; i++) { const x0 = r(), y0 = r(), z = .35 + r() * .65, ph = r() * 6.28, sp = D.snow ? .05 + .06 * z : .006 + .01 * r();
+      let x = x0 + (D.snow ? Math.sin(absT * .7 + ph) * .02 + absT * .01 : Math.sin(absT * .35 + ph) * .03), y = y0 + (D.snow ? absT * sp : -absT * sp + Math.sin(absT * .5 + ph * 2) * .01);
+      x = ((x % 1) + 1) % 1; y = ((y % 1) + 1) % 1; const rad = (D.snow ? 4 + 9 * z : 2.5 + 7 * z * z) * (D.size || 1); const tw = D.snow ? 1 : .55 + .45 * Math.sin(absT * 1.7 + ph);
+      const g = ctx2.createRadialGradient(x * W, y * H, 0, x * W, y * H, rad * 2.2); const col = D.color || (D.snow ? '255,255,255' : '255,228,180');
+      g.addColorStop(0, `rgba(${col},${(D.snow ? .85 : .7) * tw * z})`); g.addColorStop(.45, `rgba(${col},${(D.snow ? .55 : .35) * tw * z})`); g.addColorStop(1, `rgba(${col},0)`);
+      ctx2.fillStyle = g; ctx2.beginPath(); ctx2.arc(x * W, y * H, rad * 2.2, 0, 6.29); ctx2.fill(); }
+    ctx2.restore(); }
   if (ov.speed > 0) {
     let s = Math.floor(absT * 20) * 7.13; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
     ctx2.save(); ctx2.translate(W / 2, H / 2); ctx2.fillStyle = `rgba(255,255,255,${.75 * ov.speed})`;
@@ -105,6 +115,16 @@ function drawOverlay(ov, absT) {
     stroked(txt, 0, 6, 104, dir > 0 ? '#7dff7a' : dir < 0 ? '#ff5a4f' : '#ffd84a', 16);
     ctx2.restore();
   }
+  // speech bubbles: { text, x, y (tail tip, 0..1), age } - white rounded bubble, dark text, soft pop in
+  for (const b of ov.bubbles || []) { if (b.age < 0) continue; const s = b.age < .18 ? lerp(.6, 1.04, b.age / .18) : b.age < .26 ? lerp(1.04, 1, (b.age - .18) / .08) : 1;
+    ctx2.save(); ctx2.globalAlpha = smooth(0, .12, b.age); ctx2.font = `700 ${b.size || 64}px Fredoka`; const lines = b.text.split('\n'); const tw = Math.max(...lines.map(l => ctx2.measureText(l).width)); const lh = (b.size || 64) * 1.15;
+    const bw = tw + 80, bh = lines.length * lh + 50; let cx = clamp(b.x * W, bw / 2 + 30, W - bw / 2 - 30); const ty = b.y * H, by = ty - 46 - bh;
+    ctx2.translate(b.x * W, ty); ctx2.scale(s, s); ctx2.translate(-b.x * W, -ty);
+    ctx2.shadowColor = 'rgba(40,20,30,.35)'; ctx2.shadowBlur = 24; ctx2.shadowOffsetY = 8; ctx2.fillStyle = '#fffdf7';
+    ctx2.beginPath(); ctx2.roundRect(cx - bw / 2, by, bw, bh, 40); ctx2.fill();
+    ctx2.beginPath(); const tx = clamp(b.x * W, cx - bw / 2 + 50, cx + bw / 2 - 50); ctx2.moveTo(tx - 26, by + bh - 2); ctx2.lineTo(b.x * W, ty); ctx2.lineTo(tx + 22, by + bh - 2); ctx2.fill();
+    ctx2.shadowColor = 'transparent'; ctx2.fillStyle = '#2a1c24'; ctx2.textAlign = 'center'; ctx2.textBaseline = 'middle';
+    lines.forEach((l, i) => ctx2.fillText(l, cx, by + 25 + lh * (i + .5))); ctx2.restore(); }
   for (const p of ov.pops) {
     const a = p.age; if (a < 0 || a > 1.1) continue;
     const s = a < .12 ? lerp(.3, 1.15, a / .12) : a < .2 ? lerp(1.15, 1, (a - .12) / .08) : 1;
@@ -115,6 +135,7 @@ function drawOverlay(ov, absT) {
 }
 function drawCaption(absT) {
   if (CAPTION_MODE === 'line') return drawLineCaption(absT);
+  if (CAPTION_MODE === 'soft') return drawSoftCaption(absT);
   let i = -1; for (let k = 0; k < words.length; k++) if (words[k].t <= absT) i = k;
   if (i < 0) return; const w = words[i], next = words[i + 1];
   const end = next && next.line === w.line ? next.t : lineEnds[w.line] + .2; if (absT > end) return;
@@ -126,6 +147,18 @@ function drawCaption(absT) {
   ctx2.textAlign = 'center'; ctx2.textBaseline = 'middle'; ctx2.lineJoin = 'round'; ctx2.lineWidth = 22; ctx2.strokeStyle = '#000'; ctx2.strokeText(txt, 0, 0);
   ctx2.shadowColor = 'transparent'; ctx2.fillStyle = RED.has(key) ? '#ff5a4f' : GREEN.has(key) ? '#7dff7a' : '#d8ec32'; ctx2.fillText(txt, 0, 0);
   ctx2.restore();
+}
+// In this town captions: one word at a time, clean white with a dark outline, a soft fade in, no colors or bounce
+function drawSoftCaption(absT) {
+  let i = -1; for (let k = 0; k < words.length; k++) if (words[k].t <= absT) i = k;
+  if (i < 0) return; const w = words[i], next = words[i + 1];
+  const end = next && next.line === w.line ? next.t : lineEnds[w.line] + .25; if (absT > end) return;
+  const txt = w.w.replace(/[.,!?;:"]+$/g, '').replace(/^["]+/, ''); const age = absT - w.t;
+  ctx2.save(); ctx2.globalAlpha = smooth(0, .06, age); ctx2.translate(W / 2, H * .62);
+  let size = 104; ctx2.font = `700 ${size}px Fredoka`; while (ctx2.measureText(txt).width > W * .8) { size -= 6; ctx2.font = `700 ${size}px Fredoka`; }
+  ctx2.textAlign = 'center'; ctx2.textBaseline = 'middle'; ctx2.lineJoin = 'round';
+  ctx2.shadowColor = 'rgba(0,0,0,.45)'; ctx2.shadowBlur = 18; ctx2.shadowOffsetY = 4; ctx2.lineWidth = 14; ctx2.strokeStyle = '#1a1216'; ctx2.strokeText(txt, 0, 0);
+  ctx2.shadowColor = 'transparent'; ctx2.fillStyle = '#ffffff'; ctx2.fillText(txt, 0, 0); ctx2.restore();
 }
 // whole-sentence captions (pet series): the full line appears at its start, wrapped to fit, emphasis words in gold
 function drawLineCaption(absT) {
@@ -146,7 +179,7 @@ const v3 = new THREE.Vector3();
 window.project = (x, y, z) => { v3.set(x, y, z).project(cur.camera); return [(v3.x + 1) / 2, (1 - v3.y) / 2]; };
 window.renderFrame = (lt, absT, q = .92) => {
   grade.uniforms.time.value = absT;
-  const ov = cur.ov; ov.counter = null; ov.pops = []; ov.speed = 0; ov.flash = 0;
+  const ov = cur.ov; ov.counter = null; ov.pops = []; ov.speed = 0; ov.flash = 0; ov.bubbles = [];
   cur.update(lt); setFocus();
   grade.uniforms.flash.value = Math.max(grade.uniforms.flash.value * 0, ov.flash);
   composer.render(); ctx2.drawImage(glc, 0, 0); drawOverlay(ov, absT); drawCaption(absT);
@@ -165,7 +198,7 @@ function lumaStats() {
 }
 const _tv = new THREE.Vector3();
 function setFocus() { const cam = cur.camera, T = cam.userData.target; if (!T) return; const d = cur.c.focusDist ?? cam.position.distanceTo(_tv.set(T[0], T[1], T[2])); bokeh.uniforms.focus.value = d; }
-function renderAt(c, t) { const g = c.fx.grade; cur.ov.counter = null; cur.ov.pops = []; cur.ov.speed = 0; cur.ov.flash = 0; cur.update(t); setFocus(); g.flash.value = 0; const f = g.fade.value; g.fade.value = 0; composer.render(); g.fade.value = f; return lumaStats(); }
+function renderAt(c, t) { const g = c.fx.grade; cur.ov.counter = null; cur.ov.pops = []; cur.ov.speed = 0; cur.ov.flash = 0; cur.ov.bubbles = []; cur.update(t); setFocus(); g.flash.value = 0; const f = g.fade.value; g.fade.value = 0; composer.render(); g.fade.value = f; return lumaStats(); }
 function autoExpose(c) {
   if (c.autoExposure === false) return renderer.toneMappingExposure;
   let e = renderer.toneMappingExposure; const ts = [c.I.dur * .25, c.I.dur * .75];

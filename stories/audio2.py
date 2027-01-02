@@ -58,6 +58,31 @@ pad = sum(np.sin(2 * np.pi * hz(m) * t + .3 * np.sin(2 * np.pi * .3 * t)) for m 
 pad = lp(pad, 1200) * .05 * np.clip((t - t_dark) / 1.2, 0, 1) * (t > t_dark)
 sub = np.sin(2 * np.pi * hz(36) * t) * .08 * np.clip((t - t_dark) / 2, 0, 1) * (t > t_dark)
 mus += pad + sub
+# ---------- tender mode (In this town): soft piano arpeggios and a warm pad, no scratch, no cut whooshes ----------
+TENDER = CFG.get('music') == 'tender'
+if TENDER:
+    mus = np.zeros(N); bt = 60 / 74
+    chords = [(57, [57, 60, 64, 69]), (53, [53, 57, 60, 65]), (48, [48, 52, 55, 60]), (55, [55, 59, 62, 67])]  # Am F C G
+    def piano(f, d=2.2):
+        n = int(d * SR); a = np.arange(n) / SR
+        x = sum(np.sin(2 * np.pi * f * k * a) * (.6 ** (k - 1)) * np.exp(-a * (1.6 + k * .9)) for k in (1, 2, 3, 4))
+        return x * np.minimum(1, a / .006)
+    t_ret = line_start(CFG['music_return']) - .3 if CFG.get('music_return') else dur + 1
+    def alive(x): return x < t_dark - .3 or x >= t_ret
+    tt = 0.0; bi = 0; mel = [76, 74, 72, 71, 72, 74, 76, 79]
+    while tt < dur:
+        root, ch = chords[bi % 4]
+        if alive(tt): place(mus, piano(hz(root - 12), 3.2), tt, .5)
+        for k in range(8):
+            tb = tt + k * bt / 2
+            if tb < dur and alive(tb): place(mus, piano(hz(ch[[0, 1, 2, 3, 2, 1, 2, 3][k]] + 12), 1.6), tb, .16)
+        if bi % 2 == 1 and alive(tt + bt * 2): place(mus, piano(hz(mel[bi % 8]), 2.5), tt + bt * 2, .2)
+        tt += bt * 4; bi += 1
+    padT = sum(np.sin(2 * np.pi * hz(m) * t + .4 * np.sin(2 * np.pi * .21 * t)) for m in (45, 52, 57, 60, 64))
+    mus += lp(padT, 900) * .035 * np.clip(t / 2, 0, 1)
+    mus = lp(mus, 5000)
+    # gentle dip before the twist, then the piano comes back for the ending
+    g = np.ones(N); g[(t > t_dark - .3) & (t < t_ret)] = .25; g = np.convolve(g, np.ones(int(.8 * SR)) / int(.8 * SR), 'same'); mus *= g
 
 # ---------- sfx ----------
 fx = np.zeros(N)
@@ -89,12 +114,16 @@ def poof(at, g=.45):
     n = int(.32 * SR); a = np.arange(n) / SR; f = 300 + 1500 * (a / .32) ** .6
     tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-a / .09); nz = bp(rng.standard_normal(n), 1500, 7000) * np.exp(-a / .05)
     place(fx, (.7 * tone + .5 * nz) * np.minimum(1, a / .003), at, g)
-for s in SG[1:]: whoosh(s['start'] - .12)
+for s in SG[1:]:
+    if not TENDER: whoosh(s['start'] - .12)
 # episode sound events from sfx.json:
 #  {"type": "ding|buzzer|boing|click|scratch|boom|ticks|clicks", "word": "plus", "occ": "all" or index, "shot": "name", "offset": 0, "gain": 0.5}
 #  word events fire at that word's time (limited to the shot's time range if "shot" is given);
 #  shot-only events fire at shot start + offset; "ticks" and "clicks" fill the whole shot.
-FX = {'poof': poof, 'ding': ding, 'buzzer': buzzer, 'boing': boing, 'click': click, 'scratch': scratch, 'boom': boom}
+def chime(at, g=.3):
+    for f, dl in ((hz(84), 0), (hz(91), .09), (hz(96), .18)):
+        n = int(1.6 * SR); a = np.arange(n) / SR; place(fx, (np.sin(2 * np.pi * f * a) + .2 * np.sin(2 * np.pi * 2.01 * f * a)) * np.exp(-a / .5) * np.minimum(1, a / .004), at + dl, g * .6)
+FX = {'chime': chime, 'poof': poof, 'ding': ding, 'buzzer': buzzer, 'boing': boing, 'click': click, 'scratch': scratch, 'boom': boom}
 for e in CFG.get('events', []):
     s = shot(e['shot']) if e.get('shot') else None
     g = e.get('gain')
@@ -110,8 +139,8 @@ for e in CFG.get('events', []):
     for x in ts:
         at = x + e.get('offset', 0)
         FX[e['type']](at, g) if g is not None else FX[e['type']](at)
-if t_dark < dur: scratch(t_dark)
-boom(T['lines'][-1]['end'] + .15, .5)
+if t_dark < dur and not TENDER: scratch(t_dark)
+if not TENDER: boom(T['lines'][-1]['end'] + .15, .5)
 
 # ---------- voice & mix ----------
 import librosa
@@ -121,7 +150,7 @@ v = hp(v, 90); v = v / np.max(np.abs(v)) * .9
 v = v + .25 * bp(v, 2500, 6000)
 vo = np.zeros(N); vo[:min(N, len(v))] = v[:N]
 env = np.convolve(np.abs(vo), np.ones(int(.1 * SR)) / int(.1 * SR), 'same'); duck = 1 - .45 * np.clip(env / .07, 0, 1)
-mix = vo + mus * duck * .42 + fx * .5
+mix = vo + mus * duck * (.55 if TENDER else .42) + fx * .5
 mix = np.tanh(mix * 1.05) / np.tanh(1.05)
 mix *= np.clip((dur + .4 - t) / .5, 0, 1)
 sf.write(f'{ep}/mix.wav', np.stack([mix, mix], 1)[:int((dur + .2) * SR)], SR)

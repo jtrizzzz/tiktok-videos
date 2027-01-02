@@ -1,0 +1,9 @@
+{"music": "tender", "music_stop": "One night by the fire", "music_return": "Then Biscuit walked up",
+ "events": [
+  {"type": "chime", "word": "once", "gain": 0.25},
+  {"type": "chime", "word": "bacon", "gain": 0.2},
+  {"type": "chime", "word": "spy", "gain": 0.2},
+  {"type": "chime", "word": "tooth", "gain": 0.15},
+  {"type": "chime", "word": "him", "shot": "crib_promise", "gain": 0.3},
+  {"type": "chime", "word": "promise", "gain": 0.25}
+ ]}

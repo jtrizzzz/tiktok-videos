@@ -1,0 +1,234 @@
+[
+ {
+  "shot": "hook_stomp",
+  "start": 0,
+  "end": 1.21,
+  "f0": 0,
+  "f1": 36,
+  "line": 0
+ },
+ {
+  "shot": "hook_run",
+  "start": 1.21,
+  "end": 2.599,
+  "f0": 36,
+  "f1": 78,
+  "line": 0
+ },
+ {
+  "shot": "rosie_intro",
+  "start": 2.599,
+  "end": 3.759,
+  "f0": 78,
+  "f1": 113,
+  "line": 1
+ },
+ {
+  "shot": "rosie_mad",
+  "start": 3.759,
+  "end": 4.98,
+  "f0": 113,
+  "f1": 149,
+  "line": 1
+ },
+ {
+  "shot": "dinner_stomp",
+  "start": 4.98,
+  "end": 6.23,
+  "f0": 149,
+  "f1": 187,
+  "line": 2
+ },
+ {
+  "shot": "broccoli_run",
+  "start": 6.23,
+  "end": 8.166,
+  "f0": 187,
+  "f1": 245,
+  "line": 2
+ },
+ {
+  "shot": "kitchen_run",
+  "start": 8.166,
+  "end": 9.156,
+  "f0": 245,
+  "f1": 275,
+  "line": 3
+ },
+ {
+  "shot": "chair_run",
+  "start": 9.156,
+  "end": 11.672,
+  "f0": 275,
+  "f1": 350,
+  "line": 3
+ },
+ {
+  "shot": "bus_stomp",
+  "start": 11.672,
+  "end": 13.042,
+  "f0": 350,
+  "f1": 391,
+  "line": 4
+ },
+ {
+  "shot": "bus_gallop",
+  "start": 13.042,
+  "end": 14.902,
+  "f0": 391,
+  "f1": 447,
+  "line": 4
+ },
+ {
+  "shot": "class_stomp",
+  "start": 14.902,
+  "end": 16.002,
+  "f0": 447,
+  "f1": 480,
+  "line": 5
+ },
+ {
+  "shot": "desk_stampede",
+  "start": 16.002,
+  "end": 17.963,
+  "f0": 480,
+  "f1": 539,
+  "line": 5
+ },
+ {
+  "shot": "pay",
+  "start": 17.963,
+  "end": 19.223,
+  "f0": 539,
+  "f1": 577,
+  "line": 6
+ },
+ {
+  "shot": "homework_run",
+  "start": 19.223,
+  "end": 20.5,
+  "f0": 577,
+  "f1": 615,
+  "line": 6
+ },
+ {
+  "shot": "money_400",
+  "start": 20.5,
+  "end": 22.17,
+  "f0": 615,
+  "f1": 665,
+  "line": 7
+ },
+ {
+  "shot": "queen",
+  "start": 22.17,
+  "end": 23.452,
+  "f0": 665,
+  "f1": 704,
+  "line": 7
+ },
+ {
+  "shot": "toe",
+  "start": 23.452,
+  "end": 24.352,
+  "f0": 704,
+  "f1": 731,
+  "line": 8
+ },
+ {
+  "shot": "big_stomp",
+  "start": 24.352,
+  "end": 26.106,
+  "f0": 731,
+  "f1": 783,
+  "line": 8
+ },
+ {
+  "shot": "houses_stand",
+  "start": 26.106,
+  "end": 28.411,
+  "f0": 783,
+  "f1": 852,
+  "line": 9
+ },
+ {
+  "shot": "town_jog",
+  "start": 28.411,
+  "end": 30.448,
+  "f0": 852,
+  "f1": 913,
+  "line": 10
+ },
+ {
+  "shot": "mountains_dance",
+  "start": 30.448,
+  "end": 32.402,
+  "f0": 913,
+  "f1": 972,
+  "line": 11
+ },
+ {
+  "shot": "planet_legs",
+  "start": 32.402,
+  "end": 33.802,
+  "f0": 972,
+  "f1": 1014,
+  "line": 12
+ },
+ {
+  "shot": "planet_walk",
+  "start": 33.802,
+  "end": 35.246,
+  "f0": 1014,
+  "f1": 1057,
+  "line": 12
+ },
+ {
+  "shot": "tiptoe",
+  "start": 35.246,
+  "end": 37.363,
+  "f0": 1057,
+  "f1": 1121,
+  "line": 13
+ },
+ {
+  "shot": "come_back",
+  "start": 37.363,
+  "end": 40.02,
+  "f0": 1121,
+  "f1": 1201,
+  "line": 14
+ },
+ {
+  "shot": "dog_stomp",
+  "start": 40.02,
+  "end": 42.054,
+  "f0": 1201,
+  "f1": 1262,
+  "line": 15
+ },
+ {
+  "shot": "wings_fly",
+  "start": 42.054,
+  "end": 43.844,
+  "f0": 1262,
+  "f1": 1315,
+  "line": 16
+ },
+ {
+  "shot": "dad_wings",
+  "start": 43.844,
+  "end": 45.259,
+  "f0": 1315,
+  "f1": 1358,
+  "line": 17
+ },
+ {
+  "shot": "rosie_ask",
+  "start": 45.259,
+  "end": 48.007,
+  "f0": 1358,
+  "f1": 1440,
+  "line": 18
+ }
+]

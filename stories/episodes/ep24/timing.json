@@ -1,0 +1,1106 @@
+{
+ "lines": [
+  {
+   "scene": "",
+   "start": 0.25,
+   "end": 2.359,
+   "text": "What if every stomp made things grow legs and run away?"
+  },
+  {
+   "scene": "",
+   "start": 2.699,
+   "end": 4.74,
+   "text": "My name is Rosie, and I stomp when I get mad."
+  },
+  {
+   "scene": "",
+   "start": 5.08,
+   "end": 7.926,
+   "text": "At dinner, I stomped, and my broccoli grew legs and jumped off my plate."
+  },
+  {
+   "scene": "",
+   "start": 8.266,
+   "end": 11.432,
+   "text": "Then the toaster, the fridge and Dad's chair ran out the door, with Dad still on it."
+  },
+  {
+   "scene": "",
+   "start": 11.772,
+   "end": 14.662,
+   "text": "At the bus stop, I stomped, and the school bus galloped away like a horse."
+  },
+  {
+   "scene": "",
+   "start": 15.002,
+   "end": 17.723,
+   "text": "In class, I stomped, and every desk stampeded out into the hall."
+  },
+  {
+   "scene": "",
+   "start": 18.063,
+   "end": 20.26,
+   "text": "Kids paid me two dollars to make their homework run away."
+  },
+  {
+   "scene": "",
+   "start": 20.6,
+   "end": 23.212,
+   "text": "I made four hundred dollars, and everyone called me the Stomp Queen."
+  },
+  {
+   "scene": "",
+   "start": 23.552,
+   "end": 25.855,
+   "text": "Then I stubbed my toe, and stomped harder than ever. Uh oh."
+  },
+  {
+   "scene": "",
+   "start": 26.206,
+   "end": 28.171,
+   "text": "Every house on my street stood up on giant legs."
+  },
+  {
+   "scene": "",
+   "start": 28.511,
+   "end": 30.208,
+   "text": "The whole town went jogging down the highway."
+  },
+  {
+   "scene": "",
+   "start": 30.548,
+   "end": 32.162,
+   "text": "Then the mountains stood up and started dancing."
+  },
+  {
+   "scene": "",
+   "start": 32.502,
+   "end": 35.006,
+   "text": "And the whole planet grew legs and went for a walk around the Sun."
+  },
+  {
+   "scene": "",
+   "start": 35.346,
+   "end": 37.123,
+   "text": "I said sorry, and tiptoed all the way home."
+  },
+  {
+   "scene": "",
+   "start": 37.463,
+   "end": 39.78,
+   "text": "One by one, everything tiptoed back to where it belonged."
+  },
+  {
+   "scene": "",
+   "start": 40.12,
+   "end": 41.854,
+   "text": "Then my puppy Biscuit stomped his tiny paw."
+  },
+  {
+   "scene": "",
+   "start": 42.154,
+   "end": 43.604,
+   "text": "And everything in town grew wings."
+  },
+  {
+   "scene": "",
+   "start": 43.944,
+   "end": 44.859,
+   "text": "Including my dad."
+  },
+  {
+   "scene": "",
+   "start": 45.359,
+   "end": 46.407,
+   "text": "What would you make run away?"
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "t": 0.34,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "t": 0.4,
+   "line": 0
+  },
+  {
+   "w": "stomp",
+   "t": 0.61,
+   "line": 0
+  },
+  {
+   "w": "made",
+   "t": 0.89,
+   "line": 0
+  },
+  {
+   "w": "things",
+   "t": 1.07,
+   "line": 0
+  },
+  {
+   "w": "grow",
+   "t": 1.27,
+   "line": 0
+  },
+  {
+   "w": "legs",
+   "t": 1.44,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "t": 1.82,
+   "line": 0
+  },
+  {
+   "w": "run",
+   "t": 1.91,
+   "line": 0
+  },
+  {
+   "w": "away?",
+   "t": 2.05,
+   "line": 0
+  },
+  {
+   "w": "My",
+   "t": 2.699,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "t": 2.779,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "t": 2.979,
+   "line": 1
+  },
+  {
+   "w": "Rosie,",
+   "t": 3.099,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "t": 3.639,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 3.739,
+   "line": 1
+  },
+  {
+   "w": "stomp",
+   "t": 3.819,
+   "line": 1
+  },
+  {
+   "w": "when",
+   "t": 4.149,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "t": 4.239,
+   "line": 1
+  },
+  {
+   "w": "get",
+   "t": 4.279,
+   "line": 1
+  },
+  {
+   "w": "mad.",
+   "t": 4.419,
+   "line": 1
+  },
+  {
+   "w": "At",
+   "t": 5.08,
+   "line": 2
+  },
+  {
+   "w": "dinner,",
+   "t": 5.16,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "t": 5.37,
+   "line": 2
+  },
+  {
+   "w": "stomped,",
+   "t": 5.47,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 6.06,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 6.18,
+   "line": 2
+  },
+  {
+   "w": "broccoli",
+   "t": 6.29,
+   "line": 2
+  },
+  {
+   "w": "grew",
+   "t": 6.6,
+   "line": 2
+  },
+  {
+   "w": "legs",
+   "t": 6.75,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "t": 7.05,
+   "line": 2
+  },
+  {
+   "w": "jumped",
+   "t": 7.16,
+   "line": 2
+  },
+  {
+   "w": "off",
+   "t": 7.37,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "t": 7.49,
+   "line": 2
+  },
+  {
+   "w": "plate.",
+   "t": 7.63,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "t": 8.266,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.406,
+   "line": 3
+  },
+  {
+   "w": "toaster,",
+   "t": 8.466,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 8.766,
+   "line": 3
+  },
+  {
+   "w": "fridge",
+   "t": 8.846,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "t": 9.126,
+   "line": 3
+  },
+  {
+   "w": "Dad's",
+   "t": 9.216,
+   "line": 3
+  },
+  {
+   "w": "chair",
+   "t": 9.516,
+   "line": 3
+  },
+  {
+   "w": "ran",
+   "t": 9.726,
+   "line": 3
+  },
+  {
+   "w": "out",
+   "t": 9.896,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "t": 9.996,
+   "line": 3
+  },
+  {
+   "w": "door,",
+   "t": 10.066,
+   "line": 3
+  },
+  {
+   "w": "with",
+   "t": 10.536,
+   "line": 3
+  },
+  {
+   "w": "Dad",
+   "t": 10.646,
+   "line": 3
+  },
+  {
+   "w": "still",
+   "t": 10.916,
+   "line": 3
+  },
+  {
+   "w": "on",
+   "t": 11.146,
+   "line": 3
+  },
+  {
+   "w": "it.",
+   "t": 11.296,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "t": 11.772,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 11.842,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "t": 11.912,
+   "line": 4
+  },
+  {
+   "w": "stop,",
+   "t": 12.092,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "t": 12.342,
+   "line": 4
+  },
+  {
+   "w": "stomped,",
+   "t": 12.412,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "t": 12.982,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 13.102,
+   "line": 4
+  },
+  {
+   "w": "school",
+   "t": 13.162,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "t": 13.402,
+   "line": 4
+  },
+  {
+   "w": "galloped",
+   "t": 13.622,
+   "line": 4
+  },
+  {
+   "w": "away",
+   "t": 13.962,
+   "line": 4
+  },
+  {
+   "w": "like",
+   "t": 14.152,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 14.282,
+   "line": 4
+  },
+  {
+   "w": "horse.",
+   "t": 14.322,
+   "line": 4
+  },
+  {
+   "w": "In",
+   "t": 15.002,
+   "line": 5
+  },
+  {
+   "w": "class,",
+   "t": 15.062,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "t": 15.382,
+   "line": 5
+  },
+  {
+   "w": "stomped,",
+   "t": 15.472,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "t": 16.062,
+   "line": 5
+  },
+  {
+   "w": "every",
+   "t": 16.182,
+   "line": 5
+  },
+  {
+   "w": "desk",
+   "t": 16.392,
+   "line": 5
+  },
+  {
+   "w": "stampeded",
+   "t": 16.642,
+   "line": 5
+  },
+  {
+   "w": "out",
+   "t": 17.102,
+   "line": 5
+  },
+  {
+   "w": "into",
+   "t": 17.272,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "t": 17.392,
+   "line": 5
+  },
+  {
+   "w": "hall.",
+   "t": 17.462,
+   "line": 5
+  },
+  {
+   "w": "Kids",
+   "t": 18.063,
+   "line": 6
+  },
+  {
+   "w": "paid",
+   "t": 18.263,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "t": 18.463,
+   "line": 6
+  },
+  {
+   "w": "two",
+   "t": 18.543,
+   "line": 6
+  },
+  {
+   "w": "dollars",
+   "t": 18.693,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "t": 19.073,
+   "line": 6
+  },
+  {
+   "w": "make",
+   "t": 19.153,
+   "line": 6
+  },
+  {
+   "w": "their",
+   "t": 19.283,
+   "line": 6
+  },
+  {
+   "w": "homework",
+   "t": 19.393,
+   "line": 6
+  },
+  {
+   "w": "run",
+   "t": 19.783,
+   "line": 6
+  },
+  {
+   "w": "away.",
+   "t": 19.923,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "t": 20.6,
+   "line": 7
+  },
+  {
+   "w": "made",
+   "t": 20.65,
+   "line": 7
+  },
+  {
+   "w": "four",
+   "t": 20.8,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "t": 21.0,
+   "line": 7
+  },
+  {
+   "w": "dollars,",
+   "t": 21.19,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 21.78,
+   "line": 7
+  },
+  {
+   "w": "everyone",
+   "t": 21.89,
+   "line": 7
+  },
+  {
+   "w": "called",
+   "t": 22.23,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "t": 22.46,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "t": 22.54,
+   "line": 7
+  },
+  {
+   "w": "Stomp",
+   "t": 22.6,
+   "line": 7
+  },
+  {
+   "w": "Queen.",
+   "t": 22.87,
+   "line": 7
+  },
+  {
+   "w": "Then",
+   "t": 23.552,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "t": 23.642,
+   "line": 8
+  },
+  {
+   "w": "stubbed",
+   "t": 23.712,
+   "line": 8
+  },
+  {
+   "w": "my",
+   "t": 23.952,
+   "line": 8
+  },
+  {
+   "w": "toe,",
+   "t": 24.082,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "t": 24.312,
+   "line": 8
+  },
+  {
+   "w": "stomped",
+   "t": 24.412,
+   "line": 8
+  },
+  {
+   "w": "harder",
+   "t": 24.672,
+   "line": 8
+  },
+  {
+   "w": "than",
+   "t": 24.872,
+   "line": 8
+  },
+  {
+   "w": "ever.",
+   "t": 24.982,
+   "line": 8
+  },
+  {
+   "w": "Uh",
+   "t": 25.482,
+   "line": 8
+  },
+  {
+   "w": "oh.",
+   "t": 25.612,
+   "line": 8
+  },
+  {
+   "w": "Every",
+   "t": 26.206,
+   "line": 9
+  },
+  {
+   "w": "house",
+   "t": 26.386,
+   "line": 9
+  },
+  {
+   "w": "on",
+   "t": 26.616,
+   "line": 9
+  },
+  {
+   "w": "my",
+   "t": 26.675,
+   "line": 9
+  },
+  {
+   "w": "street",
+   "t": 26.796,
+   "line": 9
+  },
+  {
+   "w": "stood",
+   "t": 27.096,
+   "line": 9
+  },
+  {
+   "w": "up",
+   "t": 27.285,
+   "line": 9
+  },
+  {
+   "w": "on",
+   "t": 27.416,
+   "line": 9
+  },
+  {
+   "w": "giant",
+   "t": 27.535,
+   "line": 9
+  },
+  {
+   "w": "legs.",
+   "t": 27.846,
+   "line": 9
+  },
+  {
+   "w": "The",
+   "t": 28.511,
+   "line": 10
+  },
+  {
+   "w": "whole",
+   "t": 28.571,
+   "line": 10
+  },
+  {
+   "w": "town",
+   "t": 28.721,
+   "line": 10
+  },
+  {
+   "w": "went",
+   "t": 29.071,
+   "line": 10
+  },
+  {
+   "w": "jogging",
+   "t": 29.221,
+   "line": 10
+  },
+  {
+   "w": "down",
+   "t": 29.601,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "t": 29.751,
+   "line": 10
+  },
+  {
+   "w": "highway.",
+   "t": 29.811,
+   "line": 10
+  },
+  {
+   "w": "Then",
+   "t": 30.548,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "t": 30.638,
+   "line": 11
+  },
+  {
+   "w": "mountains",
+   "t": 30.698,
+   "line": 11
+  },
+  {
+   "w": "stood",
+   "t": 31.068,
+   "line": 11
+  },
+  {
+   "w": "up",
+   "t": 31.238,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 31.388,
+   "line": 11
+  },
+  {
+   "w": "started",
+   "t": 31.518,
+   "line": 11
+  },
+  {
+   "w": "dancing.",
+   "t": 31.768,
+   "line": 11
+  },
+  {
+   "w": "And",
+   "t": 32.502,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 32.592,
+   "line": 12
+  },
+  {
+   "w": "whole",
+   "t": 32.652,
+   "line": 12
+  },
+  {
+   "w": "planet",
+   "t": 32.782,
+   "line": 12
+  },
+  {
+   "w": "grew",
+   "t": 33.072,
+   "line": 12
+  },
+  {
+   "w": "legs",
+   "t": 33.252,
+   "line": 12
+  },
+  {
+   "w": "and",
+   "t": 33.742,
+   "line": 12
+  },
+  {
+   "w": "went",
+   "t": 33.862,
+   "line": 12
+  },
+  {
+   "w": "for",
+   "t": 34.002,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 34.132,
+   "line": 12
+  },
+  {
+   "w": "walk",
+   "t": 34.172,
+   "line": 12
+  },
+  {
+   "w": "around",
+   "t": 34.442,
+   "line": 12
+  },
+  {
+   "w": "the",
+   "t": 34.652,
+   "line": 12
+  },
+  {
+   "w": "Sun.",
+   "t": 34.712,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "t": 35.346,
+   "line": 13
+  },
+  {
+   "w": "said",
+   "t": 35.396,
+   "line": 13
+  },
+  {
+   "w": "sorry,",
+   "t": 35.596,
+   "line": 13
+  },
+  {
+   "w": "and",
+   "t": 35.956,
+   "line": 13
+  },
+  {
+   "w": "tiptoed",
+   "t": 36.066,
+   "line": 13
+  },
+  {
+   "w": "all",
+   "t": 36.456,
+   "line": 13
+  },
+  {
+   "w": "the",
+   "t": 36.606,
+   "line": 13
+  },
+  {
+   "w": "way",
+   "t": 36.666,
+   "line": 13
+  },
+  {
+   "w": "home.",
+   "t": 36.836,
+   "line": 13
+  },
+  {
+   "w": "One",
+   "t": 37.463,
+   "line": 14
+  },
+  {
+   "w": "by",
+   "t": 37.633,
+   "line": 14
+  },
+  {
+   "w": "one,",
+   "t": 37.793,
+   "line": 14
+  },
+  {
+   "w": "everything",
+   "t": 38.143,
+   "line": 14
+  },
+  {
+   "w": "tiptoed",
+   "t": 38.463,
+   "line": 14
+  },
+  {
+   "w": "back",
+   "t": 38.863,
+   "line": 14
+  },
+  {
+   "w": "to",
+   "t": 39.033,
+   "line": 14
+  },
+  {
+   "w": "where",
+   "t": 39.143,
+   "line": 14
+  },
+  {
+   "w": "it",
+   "t": 39.263,
+   "line": 14
+  },
+  {
+   "w": "belonged.",
+   "t": 39.343,
+   "line": 14
+  },
+  {
+   "w": "Then",
+   "t": 40.12,
+   "line": 15
+  },
+  {
+   "w": "my",
+   "t": 40.21,
+   "line": 15
+  },
+  {
+   "w": "puppy",
+   "t": 40.31,
+   "line": 15
+  },
+  {
+   "w": "Biscuit",
+   "t": 40.58,
+   "line": 15
+  },
+  {
+   "w": "stomped",
+   "t": 40.9,
+   "line": 15
+  },
+  {
+   "w": "his",
+   "t": 41.16,
+   "line": 15
+  },
+  {
+   "w": "tiny",
+   "t": 41.26,
+   "line": 15
+  },
+  {
+   "w": "paw.",
+   "t": 41.53,
+   "line": 15
+  },
+  {
+   "w": "And",
+   "t": 42.154,
+   "line": 16
+  },
+  {
+   "w": "everything",
+   "t": 42.244,
+   "line": 16
+  },
+  {
+   "w": "in",
+   "t": 42.594,
+   "line": 16
+  },
+  {
+   "w": "town",
+   "t": 42.664,
+   "line": 16
+  },
+  {
+   "w": "grew",
+   "t": 43.014,
+   "line": 16
+  },
+  {
+   "w": "wings.",
+   "t": 43.204,
+   "line": 16
+  },
+  {
+   "w": "Including",
+   "t": 43.944,
+   "line": 17
+  },
+  {
+   "w": "my",
+   "t": 44.324,
+   "line": 17
+  },
+  {
+   "w": "dad.",
+   "t": 44.494,
+   "line": 17
+  },
+  {
+   "w": "What",
+   "t": 45.359,
+   "line": 18
+  },
+  {
+   "w": "would",
+   "t": 45.459,
+   "line": 18
+  },
+  {
+   "w": "you",
+   "t": 45.569,
+   "line": 18
+  },
+  {
+   "w": "make",
+   "t": 45.649,
+   "line": 18
+  },
+  {
+   "w": "run",
+   "t": 45.849,
+   "line": 18
+  },
+  {
+   "w": "away?",
+   "t": 46.019,
+   "line": 18
+  }
+ ],
+ "total": 48.007
+}

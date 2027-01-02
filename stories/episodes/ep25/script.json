@@ -1,0 +1,244 @@
+[
+ {
+  "text": "In this town, every dog gets to say one sentence out loud, just once in its whole life.",
+  "shots": [
+   [
+    "town_open",
+    0
+   ],
+   [
+    "dogs_street",
+    9
+   ]
+  ],
+  "gap": 0.65
+ },
+ {
+  "text": "Most dogs use it right away.",
+  "shots": [
+   [
+    "dogs_yard",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Mister Pell's poodle said, I want bacon.",
+  "shots": [
+   [
+    "poodle",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The dog next door said, the mailman is a spy.",
+  "shots": [
+   [
+    "spy_dog",
+    0
+   ]
+  ],
+  "gap": 0.65
+ },
+ {
+  "text": "But my dog Biscuit never said a word.",
+  "shots": [
+   [
+    "biscuit_intro",
+    0
+   ]
+  ],
+  "gap": 0.6
+ },
+ {
+  "text": "Not when I lost my first tooth.",
+  "shots": [
+   [
+    "tooth",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Not when we moved to the little house by the lake.",
+  "shots": [
+   [
+    "lake_move",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Not even when I cried after my first day of school.",
+  "shots": [
+   [
+    "school_cry",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He just sat beside me, like always.",
+  "shots": [
+   [
+    "step_sit",
+    0
+   ]
+  ],
+  "gap": 0.65
+ },
+ {
+  "text": "I used to beg him. Come on, Biscuit. Say something.",
+  "shots": [
+   [
+    "beg",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He would just wag his tail and lick my face.",
+  "shots": [
+   [
+    "lick",
+    0
+   ]
+  ],
+  "gap": 0.65
+ },
+ {
+  "text": "He slept at the foot of my bed every single night.",
+  "shots": [
+   [
+    "bed_night",
+    0
+   ]
+  ],
+  "gap": 0.65
+ },
+ {
+  "text": "Years went by. I grew taller, and Biscuit grew slower.",
+  "shots": [
+   [
+    "dock_years",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "His fur turned gray around his nose.",
+  "shots": [
+   [
+    "gray_nose",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He still met me at the bus stop every day, just a little later each time.",
+  "shots": [
+   [
+    "bus_stop",
+    0
+   ]
+  ],
+  "gap": 0.75
+ },
+ {
+  "text": "This winter, he could barely climb the porch steps.",
+  "shots": [
+   [
+    "porch_snow",
+    0
+   ]
+  ],
+  "gap": 0.75
+ },
+ {
+  "text": "One night by the fire, I whispered, you never used your words, buddy.",
+  "shots": [
+   [
+    "fire_whisper",
+    0
+   ]
+  ],
+  "gap": 0.75
+ },
+ {
+  "text": "Mom sat down next to me, with tears in her eyes.",
+  "shots": [
+   [
+    "mom_sits",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "He did, she said. The day we brought you home.",
+  "shots": [
+   [
+    "mom_tells",
+    0
+   ]
+  ],
+  "gap": 0.6
+ },
+ {
+  "text": "You would not stop crying, and nobody could calm you down.",
+  "shots": [
+   [
+    "nursery",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then Biscuit walked up to your crib and said, I will take care of him.",
+  "shots": [
+   [
+    "crib_promise",
+    0
+   ]
+  ],
+  "gap": 0.85
+ },
+ {
+  "text": "And he never needed another word.",
+  "shots": [
+   [
+    "mom_smile",
+    0
+   ]
+  ],
+  "gap": 0.75
+ },
+ {
+  "text": "I looked down. Biscuit was asleep on my feet.",
+  "shots": [
+   [
+    "asleep_feet",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Still keeping his promise.",
+  "shots": [
+   [
+    "promise_end",
+    0
+   ]
+  ],
+  "gap": 0.75
+ },
+ {
+  "text": "What would your dog say?",
+  "shots": [
+   [
+    "ask",
+    0
+   ]
+  ]
+ }
+]

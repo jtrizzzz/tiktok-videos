@@ -1,0 +1,222 @@
+[
+ {
+  "text": "When will you be born this time?",
+  "shots": [
+   [
+    "intro_wheel",
+    0
+   ]
+  ],
+  "gap": 0.15,
+  "lead": 1.3
+ },
+ {
+  "text": "Nineteen oh nine. In Boston, Massachusetts.",
+  "shots": [
+   [
+    "intro_land",
+    0
+   ],
+   [
+    "globe_zoom",
+    3
+   ]
+  ],
+  "gap": 0.3
+ },
+ {
+  "text": "You're ten years old, and you live in the North End, right by the harbor.",
+  "shots": [
+   [
+    "kid_intro",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At the end of your street stands the biggest tank you have ever seen.",
+  "shots": [
+   [
+    "tank_reveal",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It holds more than two million gallons of sticky brown molasses.",
+  "shots": [
+   [
+    "tank_gallons",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And it leaks. A lot.",
+  "shots": [
+   [
+    "leak",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "So the kids on your street scoop up the drips with sticks, like free candy.",
+  "shots": [
+   [
+    "kids_drip",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At night, the grown ups hear it groan and creak.",
+  "shots": [
+   [
+    "night_groan",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "But the company has a fix. They paint the whole tank brown, so nobody can see the leaks.",
+  "shots": [
+   [
+    "paint_brown",
+    0
+   ],
+   [
+    "painted",
+    10
+   ]
+  ]
+ },
+ {
+  "text": "January fifteenth, nineteen nineteen. It's strangely warm outside.",
+  "shots": [
+   [
+    "warm_day",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "At twelve forty, you hear a sound like a machine gun.",
+  "shots": [
+   [
+    "rat_tat",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The rivets are shooting out of the tank.",
+  "shots": [
+   [
+    "rivets",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Then a wave of molasses, twenty five feet tall, pours down your street.",
+  "shots": [
+   [
+    "wave",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It moves faster than you can run.",
+  "shots": [
+   [
+    "run",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "It smashes houses and bends the steel of the elevated train tracks.",
+  "shots": [
+   [
+    "smash",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "You climb a fire escape, just in time.",
+  "shots": [
+   [
+    "climb",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "In the cold air, the molasses turns as thick as glue.",
+  "shots": [
+   [
+    "glue",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "Rescuers wade through it for days. Twenty one people never make it home.",
+  "shots": [
+   [
+    "rescuers",
+    0
+   ]
+  ],
+  "gap": 0.5
+ },
+ {
+  "text": "The company blames a bomb.",
+  "shots": [
+   [
+    "blame",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "But the truth comes out. The tank was never properly tested.",
+  "shots": [
+   [
+    "court",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "The harbor stays brown until summer.",
+  "shots": [
+   [
+    "harbor",
+    0
+   ]
+  ]
+ },
+ {
+  "text": "And for decades, on hot days, your street still smells sweet.",
+  "shots": [
+   [
+    "sweet_end",
+    0
+   ]
+  ],
+  "gap": 0.5
+ },
+ {
+  "text": "Where will you be born next time?",
+  "shots": [
+   [
+    "outro",
+    0
+   ]
+  ]
+ }
+]

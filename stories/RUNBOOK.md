@@ -157,3 +157,35 @@ Lesson (ep20, wilder premises): pick a rule whose chaos can climb room, school, 
 Lesson (ep21, crowds): use instanced flocks (one InstancedMesh per part) for hundreds to thousands of extras, keep crowds out of the last few units before the camera so no blurry blobs block the subject, clamp pops below the counter pill, and run stills in two batches because one browser crashes after about 25 heavy shots.
 Lesson (ep22, crisp jelly): keep jelly emissive low (glow .05 or less) and turn off fog and depth of field on wide shots or everything goes pastel and soft; never put the camera inside a glass bowl; place poke targets from the real fingertip (tipTo) and check which way a character faces before framing.
 Lesson (ep23, bubbles and framing): soap bubbles look crisp as a fresnel ShaderMaterial (clear centre, iridescent rim) plus a camera-facing highlight decal; frame lip bubbles from a three-quarter angle so they never cover the face, and for up-looking shots keep the camera below the look point so faces stay above the caption.
+Lesson (ep24, legs and crispness): one reusable gag rig (addLegs with knee, sock and sneaker) lets every object from broccoli to the planet join the chaos; default aperture .0012 plus dof off on wide shots keeps frames crisp, and in portrait a side door and a far subject rarely fit one frame, so pan the camera with keyframes instead.
+
+## In this town style (James, January 2, 2027)
+
+James asked to switch to In this town story videos like two reference Shorts he sent: make them sappy and sad with a twist at the
+end, raise the quality, less blocky characters, more pizzazz, fewer choppy cuts. What the references look like:
+- Hook "In this town, ..." states one strange town rule; first-person narrator; warm everyday moments with a parent, grandparent,
+  pet or friend; a sad turn; a twist at the end that reframes everything; soft closing line. 60 to 90 seconds.
+- Warm golden hour and sunset grade (orange, pink, purple skies), long soft shadows, gentle floating dust motes or snowflakes in
+  front of the camera in every shot, cozy detailed kitchens and bedrooms, suburban street with porches, pine trees, lamp posts,
+  a lake with a dock, a bait shop; winter snow variants.
+- Slow smooth camera moves, 2 to 4 seconds per shot, push-ins and slow orbits, cross-dissolves on emotional beats, no speed lines or
+  shouty pop words; tender piano and pad music that drops out before the twist; single-word white captions with a dark outline.
+- Engine for this style (built in ep25, reuse and improve it): web2/town2.js has sunsetStreet, lakeHouse (o.snow, o.lit),
+  room (cozy shell, o.night), fireplace (tick(t) flickers), sofa, crib, baby (setCry), pine/snowPine, lamp, moveBox, the rounded
+  dog (sit, lie, walk, wag, eyes, breathe, o.gray, o.poodle), the TOWN cast (soft: true rounder people), move() for one slow eased
+  camera move per shot, dips() for fades to black, bubble() speech bubbles, warmGrade(). kit2.js has sunsetLook, cozyLook, faces
+  teary, cry, calm, softsmile. stage2.js has CAPTION_MODE 'soft' (white words, dark outline), c.ov.dust = { n, snow } for motes or
+  snow, c.ov.bubbles. audio2.py has "music": "tender" in sfx.json (piano and pad, no whooshes or scratch) with music_stop as a
+  soft dip before the twist and music_return to bring the piano back, plus a chime sound. Start from episodes/ep25.
+Lesson (ep25, In this town): one shot per line of 2 to 3 seconds with a slow eased push or orbit reads far smoother than two cuts per line; keep the camera in front of sofas and trees, turn the dog toward the camera in close shots, and use dark soles on seated characters so the feet do not read as white boxes.
+
+## History niche (James, January 2, 2027) - work in progress
+James switched again to second-person history stories like two reference Shorts he sent: the hook is a night sky with
+"When will you be born this time?", a curved ruler wheel of years with era icons spinning fast and settling on the year under an
+eyeball pin, then a globe zooming to the place with the year and city, then "You're ten..." told in second person with a time
+bar at the top (time of day or date), rich hand-drawn 2D illustrations, serif captions with gold key words, and a dark twist.
+Be inspired, never copy their stories or drawings. The 2D pipeline: web3/stage3.js (same API as stage2; an episode folder with a
+file named stage3 renders on it), web3/draw.js (inked shapes, backgrounds, timeBar, introWheel, globe, person with moods), and a
+"lead" field in script.json to add silence before a line so the intro spins before the voice. Pilot: episodes/ep26 (1919 Boston
+molasses flood). Still to do before posting: far richer illustrations (detailed rooms and streets, more props, better hands and
+poses, textures), parallax layers and motion inside every shot, and checking every frame by eye.
